@@ -1,12 +1,12 @@
 {
   "metadata": {
-    "exported_at": "2026-11-28T19:32:54.624981",
+    "exported_at": "2026-11-28T23:33:01.119198",
     "total_games": 13817,
-    "version": "20261128_193254",
+    "version": "20261128_233301",
     "statistics": {
       "total_games": 13817,
-      "available_games": 8215,
-      "unavailable_games": 5602,
+      "available_games": 8213,
+      "unavailable_games": 5604,
       "by_console": {
         "PS2": 2038,
         "PS4": 1746,
@@ -30,16 +30,16 @@
       "daily_summary": {
         "new_games": 3,
         "price_changes": 0,
-        "availability_changes": 70,
-        "unchanged": 55177,
+        "availability_changes": 74,
+        "unchanged": 68987,
         "errors": 0
       }
     }
   },
   "statistics": {
     "total_games": 13817,
-    "available_games": 8215,
-    "unavailable_games": 5602,
+    "available_games": 8213,
+    "unavailable_games": 5604,
     "by_console": {
       "PS2": 2038,
       "PS4": 1746,
@@ -63,8 +63,8 @@
     "daily_summary": {
       "new_games": 3,
       "price_changes": 0,
-      "availability_changes": 70,
-      "unchanged": 55177,
+      "availability_changes": 74,
+      "unchanged": 68987,
       "errors": 0
     }
   },
@@ -20703,15 +20703,16 @@
       "current_price": 3.5,
       "cash_price": 0.5,
       "exchange_price": 1.1,
-      "ecom_quantity": 7,
-      "collection_quantity": 7,
+      "ecom_quantity": 6,
+      "collection_quantity": 6,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
         "IT Ecommerce",
         "Reggio Emilia San Pietro",
         "Parma Repubblica",
-        "The Wow Side"
+        "The Wow Side",
+        "Merlata Bloom"
       ],
       "is_available": 1,
       "condition": null,
@@ -23264,8 +23265,8 @@
       "current_price": 5.0,
       "cash_price": 1.5,
       "exchange_price": 2.0,
-      "ecom_quantity": 0,
-      "collection_quantity": 0,
+      "ecom_quantity": 1,
+      "collection_quantity": 1,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -23277,16 +23278,15 @@
         "Gran Roma",
         "La Romanina",
         "The Wow Side",
-        "Le Corti Venete",
-        "Merlata Bloom"
+        "Le Corti Venete"
       ],
-      "is_available": 0,
+      "is_available": 1,
       "condition": null,
       "url": "https://it.webuy.com/product-detail/?id=5030917070884",
       "first_seen": "2026-11-04",
       "last_updated": "2026-11-28",
       "last_price_change": null,
-      "last_availability_change": "2026-11-27",
+      "last_availability_change": "2026-11-28",
       "image_url": null,
       "box_id": "5030917070884",
       "price_history_30d": [
@@ -61598,14 +61598,15 @@
       "current_price": 28.0,
       "cash_price": 14.0,
       "exchange_price": 18.0,
-      "ecom_quantity": 10,
-      "collection_quantity": 10,
+      "ecom_quantity": 9,
+      "collection_quantity": 9,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
-        "Parma Repubblica"
+        "Parma Repubblica",
+        "Merlata Bloom"
       ],
       "is_available": 1,
       "condition": null,
@@ -132736,8 +132737,8 @@
       "current_price": 6.0,
       "cash_price": 1.2,
       "exchange_price": 2.0,
-      "ecom_quantity": 17,
-      "collection_quantity": 17,
+      "ecom_quantity": 16,
+      "collection_quantity": 16,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -133385,8 +133386,8 @@
       "current_price": 6.0,
       "cash_price": 1.2,
       "exchange_price": 2.0,
-      "ecom_quantity": 20,
-      "collection_quantity": 20,
+      "ecom_quantity": 19,
+      "collection_quantity": 19,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -166165,8 +166166,8 @@
       "current_price": 4.0,
       "cash_price": 1.0,
       "exchange_price": 1.6,
-      "ecom_quantity": 43,
-      "collection_quantity": 43,
+      "ecom_quantity": 42,
+      "collection_quantity": 42,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -189475,8 +189476,8 @@
       "current_price": 8.0,
       "cash_price": 2.0,
       "exchange_price": 4.0,
-      "ecom_quantity": 1,
-      "collection_quantity": 1,
+      "ecom_quantity": 0,
+      "collection_quantity": 0,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -189488,15 +189489,16 @@
         "Gran Roma",
         "La Romanina",
         "The Wow Side",
-        "Le Corti Venete"
+        "Le Corti Venete",
+        "Merlata Bloom"
       ],
-      "is_available": 1,
+      "is_available": 0,
       "condition": null,
       "url": "https://it.webuy.com/product-detail/?id=5030947059088",
       "first_seen": "2026-11-04",
       "last_updated": "2026-11-28",
       "last_price_change": "2026-11-10",
-      "last_availability_change": "2026-11-12",
+      "last_availability_change": "2026-11-28",
       "image_url": null,
       "box_id": "5030947059088",
       "price_history_30d": [
@@ -190550,8 +190552,8 @@
       "current_price": 5.0,
       "cash_price": 1.5,
       "exchange_price": 2.0,
-      "ecom_quantity": 6,
-      "collection_quantity": 6,
+      "ecom_quantity": 5,
+      "collection_quantity": 5,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -251507,8 +251509,8 @@
       "current_price": 15.0,
       "cash_price": 6.0,
       "exchange_price": 8.0,
-      "ecom_quantity": 28,
-      "collection_quantity": 28,
+      "ecom_quantity": 27,
+      "collection_quantity": 27,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -287263,8 +287265,8 @@
       "current_price": 25.0,
       "cash_price": 12.0,
       "exchange_price": 16.0,
-      "ecom_quantity": 22,
-      "collection_quantity": 22,
+      "ecom_quantity": 21,
+      "collection_quantity": 21,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -307801,8 +307803,8 @@
       "current_price": 48.0,
       "cash_price": 24.0,
       "exchange_price": 32.0,
-      "ecom_quantity": 10,
-      "collection_quantity": 10,
+      "ecom_quantity": 9,
+      "collection_quantity": 9,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -337882,8 +337884,8 @@
       "current_price": 12.0,
       "cash_price": 2.0,
       "exchange_price": 4.0,
-      "ecom_quantity": 1,
-      "collection_quantity": 1,
+      "ecom_quantity": 0,
+      "collection_quantity": 0,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -337895,15 +337897,16 @@
         "Gran Roma",
         "La Romanina",
         "The Wow Side",
-        "Le Corti Venete"
+        "Le Corti Venete",
+        "Merlata Bloom"
       ],
-      "is_available": 1,
+      "is_available": 0,
       "condition": null,
       "url": "https://it.webuy.com/product-detail/?id=5055277008391",
       "first_seen": "2026-11-04",
       "last_updated": "2026-11-28",
       "last_price_change": null,
-      "last_availability_change": "2026-11-27",
+      "last_availability_change": "2026-11-28",
       "image_url": null,
       "box_id": "5055277008391",
       "price_history_30d": [
@@ -377809,8 +377812,8 @@
       "current_price": 35.0,
       "cash_price": 17.0,
       "exchange_price": 23.0,
-      "ecom_quantity": 37,
-      "collection_quantity": 37,
+      "ecom_quantity": 36,
+      "collection_quantity": 36,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -404873,8 +404876,8 @@
       "current_price": 15.0,
       "cash_price": 4.0,
       "exchange_price": 8.0,
-      "ecom_quantity": 10,
-      "collection_quantity": 10,
+      "ecom_quantity": 9,
+      "collection_quantity": 9,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -408754,8 +408757,8 @@
       "current_price": 5.0,
       "cash_price": 1.5,
       "exchange_price": 2.0,
-      "ecom_quantity": 2,
-      "collection_quantity": 2,
+      "ecom_quantity": 3,
+      "collection_quantity": 3,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -408764,7 +408767,6 @@
         "Reggio Emilia San Pietro",
         "Milano Viale Tunisia",
         "La Romanina",
-        "The Wow Side",
         "Le Corti Venete",
         "Merlata Bloom"
       ],
@@ -498892,8 +498894,8 @@
       "current_price": 25.0,
       "cash_price": 7.0,
       "exchange_price": 12.0,
-      "ecom_quantity": 1,
-      "collection_quantity": 1,
+      "ecom_quantity": 0,
+      "collection_quantity": 0,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -498907,7 +498909,7 @@
         "The Wow Side",
         "Le Corti Venete"
       ],
-      "is_available": 1,
+      "is_available": 0,
       "condition": null,
       "url": "https://it.webuy.com/product-detail/?id=3391891978064",
       "first_seen": "2026-11-04",
@@ -529183,8 +529185,8 @@
       "current_price": 5.0,
       "cash_price": 2.0,
       "exchange_price": 2.0,
-      "ecom_quantity": 18,
-      "collection_quantity": 18,
+      "ecom_quantity": 17,
+      "collection_quantity": 17,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -533977,8 +533979,8 @@
       "current_price": 4.0,
       "cash_price": 1.0,
       "exchange_price": 1.6,
-      "ecom_quantity": 8,
-      "collection_quantity": 8,
+      "ecom_quantity": 7,
+      "collection_quantity": 7,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -534014,8 +534016,8 @@
       "current_price": 2.0,
       "cash_price": 0.3,
       "exchange_price": 0.6,
-      "ecom_quantity": 24,
-      "collection_quantity": 24,
+      "ecom_quantity": 23,
+      "collection_quantity": 23,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -534048,8 +534050,8 @@
       "current_price": 1.0,
       "cash_price": 0.01,
       "exchange_price": 0.1,
-      "ecom_quantity": 23,
-      "collection_quantity": 23,
+      "ecom_quantity": 22,
+      "collection_quantity": 22,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -534117,8 +534119,8 @@
       "current_price": 1.0,
       "cash_price": 0.01,
       "exchange_price": 0.1,
-      "ecom_quantity": 44,
-      "collection_quantity": 44,
+      "ecom_quantity": 43,
+      "collection_quantity": 43,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -534250,8 +534252,8 @@
       "current_price": 3.0,
       "cash_price": 0.7,
       "exchange_price": 1.2,
-      "ecom_quantity": 37,
-      "collection_quantity": 37,
+      "ecom_quantity": 36,
+      "collection_quantity": 36,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -545155,8 +545157,8 @@
       "current_price": 3.0,
       "cash_price": 0.1,
       "exchange_price": 0.3,
-      "ecom_quantity": 9,
-      "collection_quantity": 9,
+      "ecom_quantity": 8,
+      "collection_quantity": 8,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -545273,8 +545275,8 @@
       "current_price": 2.0,
       "cash_price": 0.3,
       "exchange_price": 0.6,
-      "ecom_quantity": 6,
-      "collection_quantity": 6,
+      "ecom_quantity": 5,
+      "collection_quantity": 5,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",

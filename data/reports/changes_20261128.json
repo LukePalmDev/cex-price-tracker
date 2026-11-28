@@ -1,15 +1,15 @@
 {
   "metadata": {
-    "generated_at": "2026-11-28T19:32:54.384391",
+    "generated_at": "2026-11-28T23:33:00.890618",
     "date": "2026-11-28",
-    "duration_sec": 161.5,
-    "total_scraped": 55250
+    "duration_sec": 172.5,
+    "total_scraped": 69064
   },
   "summary": {
     "new_games": 3,
     "price_changes": 0,
-    "availability_changes": 70,
-    "unchanged": 55177,
+    "availability_changes": 74,
+    "unchanged": 68987,
     "errors": 0
   },
   "new_games": [
@@ -523,6 +523,34 @@
       "console": "Switch",
       "new_status": "Esaurito",
       "old_status": "Disponibile"
+    },
+    {
+      "game_id": 1645,
+      "title": "Naruto Shippuden: Ultimate Ninja Storm Revolution Samurai Edition W/Statue",
+      "console": "Xbox 360",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 5922,
+      "title": "Medal Of Honor - Airborne",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 6552,
+      "title": "Sega Rally",
+      "console": "PSP",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 11417,
+      "title": "Call Of Duty: Modern Warfare - Mobilized",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
     }
   ],
   "errors": []
