@@ -1,18 +1,61 @@
 {
   "metadata": {
-    "generated_at": "2026-11-29T15:18:27.070163",
+    "generated_at": "2026-11-29T19:56:49.604036",
     "date": "2026-11-29",
-    "duration_sec": 171.9,
-    "total_scraped": 27628
+    "duration_sec": 188.2,
+    "total_scraped": 41449
   },
   "summary": {
-    "new_games": 0,
+    "new_games": 7,
     "price_changes": 0,
-    "availability_changes": 41,
-    "unchanged": 27587,
+    "availability_changes": 82,
+    "unchanged": 41360,
     "errors": 0
   },
-  "new_games": [],
+  "new_games": [
+    {
+      "game_id": 13818,
+      "title": "Elite Dangerous (Senza DLC)",
+      "console": "Xbox One",
+      "price": 10
+    },
+    {
+      "game_id": 13819,
+      "title": "Maskmaker",
+      "console": "PS4",
+      "price": 4
+    },
+    {
+      "game_id": 13820,
+      "title": "Bluey's Quest For The Gold Pen",
+      "console": "PS4",
+      "price": 25
+    },
+    {
+      "game_id": 13821,
+      "title": "Football Manager 27",
+      "console": "PS5",
+      "price": 48
+    },
+    {
+      "game_id": 13822,
+      "title": "Hollow Knight",
+      "console": "PS5",
+      "price": 38
+    },
+    {
+      "game_id": 13823,
+      "title": "Margot's Word Brain",
+      "console": "Wii",
+      "price": 1
+    },
+    {
+      "game_id": 13824,
+      "title": "Bluey's Quest for the Gold Pen",
+      "console": "Switch",
+      "price": 25
+    }
+  ],
   "price_changes": [],
   "availability_changes": [
     {
@@ -301,6 +344,293 @@
       "console": "Switch",
       "new_status": "Disponibile",
       "old_status": "Esaurito"
+    },
+    {
+      "game_id": 121,
+      "title": "Delta Force Black Hawk Down",
+      "console": "Xbox",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 372,
+      "title": "Prince Of Persia - Sands Of Time",
+      "console": "Xbox",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 374,
+      "title": "Prince Of Persia Spirito Guerriero",
+      "console": "Xbox",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 423,
+      "title": "Second Sight",
+      "console": "Xbox",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1377,
+      "title": "Advanced Strike Fighters",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 2352,
+      "title": "Railway Empire Complete Collection",
+      "console": "Xbox One",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 2811,
+      "title": "Dragon Ball: Sparking! Zero",
+      "console": "Xbox Series",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 2927,
+      "title": "Trepang2",
+      "console": "Xbox Series",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 3974,
+      "title": "Arcade, The",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4297,
+      "title": "Hard Hitter 2",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4156,
+      "title": "DNA - Dark Native Apostle",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4186,
+      "title": "Ecco The Dolphin",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4212,
+      "title": "Fast And The Furious, The",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4754,
+      "title": "Suffering, The: Ties That Bind",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 5808,
+      "title": "Dragonball Z: Battle Of Z",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 5865,
+      "title": "Guitar Hero Van Halen",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 5931,
+      "title": "Mlb 11: The Show (Move Compatible)",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 5115,
+      "title": "Eternal Sonata",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6079,
+      "title": "Transformers Devastation",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6130,
+      "title": "50 Cent - Bulletproof",
+      "console": "PSP",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6345,
+      "title": "Juiced 2 Hot Import Nights",
+      "console": "PSP",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6411,
+      "title": "Metal Slug XX",
+      "console": "PSP",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6412,
+      "title": "Miami Vice The Game",
+      "console": "PSP",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6552,
+      "title": "Sega Rally",
+      "console": "PSP",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6683,
+      "title": "World Of Pool",
+      "console": "PSP",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 7978,
+      "title": "Grid (2019)",
+      "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6979,
+      "title": "Elden Ring Collector's Ed. w/Statua, Artbook e Steelbook (senza DLC)",
+      "console": "PS4",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 7055,
+      "title": "Five Nights at Freddy's: Into the Pit",
+      "console": "PS4",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 8661,
+      "title": "Farming Simulator 25",
+      "console": "PS5",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 8766,
+      "title": "Hubris (PSVR2)",
+      "console": "PS5",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 9049,
+      "title": "Rustler",
+      "console": "PS5",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9344,
+      "title": "FIFA 2006",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 10267,
+      "title": "WWE Smackdown VS Raw 2012",
+      "console": "Wii",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 10705,
+      "title": "Sing Party + Microfono",
+      "console": "Wii U",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 11531,
+      "title": "Giulia Passione Ginnastica",
+      "console": "DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 11032,
+      "title": "Madagascar Kartz",
+      "console": "DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 11731,
+      "title": "My Farm Around The World",
+      "console": "DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 11862,
+      "title": "Sonic & Sega All Star Racing",
+      "console": "DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 12124,
+      "title": "Generator Rex: Agente Di Providence",
+      "console": "3DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 12461,
+      "title": "Bomb Rush Cyberfunk",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 12683,
+      "title": "Legend of Zelda: Skyward Sword HD",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
     }
   ],
   "errors": []
