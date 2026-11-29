@@ -1,15 +1,15 @@
 {
   "metadata": {
-    "generated_at": "2026-11-29T19:56:49.604036",
+    "generated_at": "2026-11-29T23:55:04.806456",
     "date": "2026-11-29",
-    "duration_sec": 188.2,
-    "total_scraped": 41449
+    "duration_sec": 161.1,
+    "total_scraped": 55270
   },
   "summary": {
     "new_games": 7,
     "price_changes": 0,
-    "availability_changes": 82,
-    "unchanged": 41360,
+    "availability_changes": 84,
+    "unchanged": 55179,
     "errors": 0
   },
   "new_games": [
@@ -628,6 +628,20 @@
     {
       "game_id": 12683,
       "title": "Legend of Zelda: Skyward Sword HD",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 5044,
+      "title": "Dead Or Alive 5",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13351,
+      "title": "Metal Gear Solid Master Collection Vol. 1",
       "console": "Switch",
       "new_status": "Esaurito",
       "old_status": "Disponibile"
