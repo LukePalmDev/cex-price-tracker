@@ -1,19 +1,1372 @@
 {
   "metadata": {
-    "generated_at": "2026-12-01T00:58:29.402094",
+    "generated_at": "2026-12-01T08:28:55.731110",
     "date": "2026-12-01",
-    "duration_sec": 159.5,
-    "total_scraped": 13821
+    "duration_sec": 157.9,
+    "total_scraped": 27642
   },
   "summary": {
     "new_games": 0,
-    "price_changes": 0,
-    "availability_changes": 5,
-    "unchanged": 13816,
+    "price_changes": 169,
+    "availability_changes": 10,
+    "unchanged": 27463,
     "errors": 0
   },
   "new_games": [],
-  "price_changes": [],
+  "price_changes": [
+    {
+      "game_id": 7716,
+      "title": "8 Bit Armies",
+      "console": "PS4",
+      "new_price": 6,
+      "old_price": 4.0,
+      "variation_pct": 50.0
+    },
+    {
+      "game_id": 6741,
+      "title": "Arcadegeddon",
+      "console": "PS4",
+      "new_price": 8,
+      "old_price": 5.0,
+      "variation_pct": 60.0
+    },
+    {
+      "game_id": 6750,
+      "title": "Assassin's Creed Chronicles Pack",
+      "console": "PS4",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 6756,
+      "title": "Assassin's Creed Syndicate",
+      "console": "PS4",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 7768,
+      "title": "Atari Flashback Classics Collection Vol.1",
+      "console": "PS4",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 7769,
+      "title": "Atari Flashback Classics Collection Vol.2",
+      "console": "PS4",
+      "new_price": 8,
+      "old_price": 5.0,
+      "variation_pct": 60.0
+    },
+    {
+      "game_id": 7786,
+      "title": "Bards Tale IV, The",
+      "console": "PS4",
+      "new_price": 8,
+      "old_price": 5.0,
+      "variation_pct": 60.0
+    },
+    {
+      "game_id": 6782,
+      "title": "Batman: Return To Arkham Asylum",
+      "console": "PS4",
+      "new_price": 8,
+      "old_price": 6.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 6784,
+      "title": "Battlefield 1",
+      "console": "PS4",
+      "new_price": 4,
+      "old_price": 6.0,
+      "variation_pct": -33.33
+    },
+    {
+      "game_id": 6821,
+      "title": "Call of Duty: Black Ops 3",
+      "console": "PS4",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 6827,
+      "title": "Call of Duty: Infinite Warfare",
+      "console": "PS4",
+      "new_price": 4,
+      "old_price": 6.0,
+      "variation_pct": -33.33
+    },
+    {
+      "game_id": 6851,
+      "title": "Cobra Kai: The Karate Kid Saga Continues",
+      "console": "PS4",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 6879,
+      "title": "Dark Pictures Anthology, The: Man Of Medan",
+      "console": "PS4",
+      "new_price": 5,
+      "old_price": 8.0,
+      "variation_pct": -37.5
+    },
+    {
+      "game_id": 6897,
+      "title": "Dead Island Only (No Riptide/Retro DLC)",
+      "console": "PS4",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 6904,
+      "title": "Deformers",
+      "console": "PS4",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 6907,
+      "title": "Destiny",
+      "console": "PS4",
+      "new_price": 3,
+      "old_price": 4.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 6910,
+      "title": "Destroy All Humans!",
+      "console": "PS4",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 6913,
+      "title": "Devil May Cry - Definitive Edition",
+      "console": "PS4",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 6922,
+      "title": "Dimmi Chi Sei! (Playlink)",
+      "console": "PS4",
+      "new_price": 3.5,
+      "old_price": 5.0,
+      "variation_pct": -30.0
+    },
+    {
+      "game_id": 6942,
+      "title": "Doom VFR (PSVR)",
+      "console": "PS4",
+      "new_price": 8,
+      "old_price": 12.0,
+      "variation_pct": -33.33
+    },
+    {
+      "game_id": 6951,
+      "title": "Dragon Quest Heroes: L'Albero del Mondo E Le Radici Del Male",
+      "console": "PS4",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 13707,
+      "title": "Dungeons 2",
+      "console": "PS4",
+      "new_price": 6,
+      "old_price": 4.0,
+      "variation_pct": 50.0
+    },
+    {
+      "game_id": 7024,
+      "title": "Farming Simulator 19 (Senza DLC)",
+      "console": "PS4",
+      "new_price": 8,
+      "old_price": 5.0,
+      "variation_pct": 60.0
+    },
+    {
+      "game_id": 7027,
+      "title": "Farpoint (Game Only) PSVR",
+      "console": "PS4",
+      "new_price": 3.5,
+      "old_price": 5.0,
+      "variation_pct": -30.0
+    },
+    {
+      "game_id": 7030,
+      "title": "Fia European Truck Racing Championship",
+      "console": "PS4",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 7046,
+      "title": "Final Fantasy XII - The Zodiac Age",
+      "console": "PS4",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 7059,
+      "title": "Frantics (Playlink)",
+      "console": "PS4",
+      "new_price": 5,
+      "old_price": 8.0,
+      "variation_pct": -37.5
+    },
+    {
+      "game_id": 7965,
+      "title": "Ghost Song",
+      "console": "PS4",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 7073,
+      "title": "Gigantosaurus: Il Gioco",
+      "console": "PS4",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 7077,
+      "title": "God Of War (2018) Senza DLC",
+      "console": "PS4",
+      "new_price": 8,
+      "old_price": 12.0,
+      "variation_pct": -33.33
+    },
+    {
+      "game_id": 7078,
+      "title": "God of War 3 - Remastered",
+      "console": "PS4",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 7087,
+      "title": "Gravel",
+      "console": "PS4",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 7117,
+      "title": "Horizon Zero Dawn - Complete Edition",
+      "console": "PS4",
+      "new_price": 6,
+      "old_price": 10.0,
+      "variation_pct": -40.0
+    },
+    {
+      "game_id": 7125,
+      "title": "Hunting Simulator 2",
+      "console": "PS4",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 7151,
+      "title": "Just Cause 4",
+      "console": "PS4",
+      "new_price": 4,
+      "old_price": 6.0,
+      "variation_pct": -33.33
+    },
+    {
+      "game_id": 7156,
+      "title": "Just Dance 2018",
+      "console": "PS4",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 8025,
+      "title": "Kromaia Omega",
+      "console": "PS4",
+      "new_price": 8,
+      "old_price": 5.0,
+      "variation_pct": 60.0
+    },
+    {
+      "game_id": 7200,
+      "title": "LEGO Gli Incredibili (No Minifig)",
+      "console": "PS4",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 7210,
+      "title": "Lego Ninjago Il Film Videogame",
+      "console": "PS4",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 8047,
+      "title": "Lost Child, The",
+      "console": "PS4",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 7242,
+      "title": "Madden NFL 23",
+      "console": "PS4",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 8057,
+      "title": "Madden NFL 25",
+      "console": "PS4",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 7244,
+      "title": "Mafia III/3",
+      "console": "PS4",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 7253,
+      "title": "Mato Anomalies",
+      "console": "PS4",
+      "new_price": 8,
+      "old_price": 6.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 7258,
+      "title": "Metal Gear Solid V: The Phantom Pain",
+      "console": "PS4",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 7260,
+      "title": "Metro Exodus (Senza DLC)",
+      "console": "PS4",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 7273,
+      "title": "Mirror's Edge Catalyst",
+      "console": "PS4",
+      "new_price": 6,
+      "old_price": 10.0,
+      "variation_pct": -40.0
+    },
+    {
+      "game_id": 7275,
+      "title": "Monopoly: Family Fun Pack",
+      "console": "PS4",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 7282,
+      "title": "Monster Hunter World: Iceborne",
+      "console": "PS4",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 7284,
+      "title": "Monster Truck Championship",
+      "console": "PS4",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 7287,
+      "title": "Mortal Kombat X",
+      "console": "PS4",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 7301,
+      "title": "MotoGP 22",
+      "console": "PS4",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 7310,
+      "title": "MX vs ATV: All Out",
+      "console": "PS4",
+      "new_price": 8,
+      "old_price": 5.0,
+      "variation_pct": 60.0
+    },
+    {
+      "game_id": 7326,
+      "title": "Naruto to Boruto: Shinobi Striker",
+      "console": "PS4",
+      "new_price": 3.5,
+      "old_price": 5.0,
+      "variation_pct": -30.0
+    },
+    {
+      "game_id": 7332,
+      "title": "NBA 2K15",
+      "console": "PS4",
+      "new_price": 3.5,
+      "old_price": 5.0,
+      "variation_pct": -30.0
+    },
+    {
+      "game_id": 7349,
+      "title": "Need For Speed (2015)",
+      "console": "PS4",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 7361,
+      "title": "Ni No Kuni II - Il Destino di un Regno",
+      "console": "PS4",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 7392,
+      "title": "Owlboy",
+      "console": "PS4",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 7393,
+      "title": "Oxide Room 104",
+      "console": "PS4",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 7415,
+      "title": "Playstation VR Worlds (PSVR)",
+      "console": "PS4",
+      "new_price": 5,
+      "old_price": 8.0,
+      "variation_pct": -37.5
+    },
+    {
+      "game_id": 7424,
+      "title": "Pro Evolution Soccer 2016",
+      "console": "PS4",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 7428,
+      "title": "Pro Fishing Simulator",
+      "console": "PS4",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 7430,
+      "title": "Project CARS",
+      "console": "PS4",
+      "new_price": 8,
+      "old_price": 5.0,
+      "variation_pct": 60.0
+    },
+    {
+      "game_id": 7446,
+      "title": "Ratchet & Clank (2016)",
+      "console": "PS4",
+      "new_price": 5,
+      "old_price": 8.0,
+      "variation_pct": -37.5
+    },
+    {
+      "game_id": 7467,
+      "title": "Ride",
+      "console": "PS4",
+      "new_price": 5,
+      "old_price": 8.0,
+      "variation_pct": -37.5
+    },
+    {
+      "game_id": 7491,
+      "title": "Saints Row IV Re-Elected (Senza DLC)",
+      "console": "PS4",
+      "new_price": 4,
+      "old_price": 6.0,
+      "variation_pct": -33.33
+    },
+    {
+      "game_id": 8203,
+      "title": "Samurai Warriors: Spirit Of Sanada",
+      "console": "PS4",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 7514,
+      "title": "Sherlock Holmes: The Devil's Daughter",
+      "console": "PS4",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 7522,
+      "title": "Singstar Frozen",
+      "console": "PS4",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 7555,
+      "title": "Spike Volleyball",
+      "console": "PS4",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 7596,
+      "title": "Tales of Arise",
+      "console": "PS4",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 7607,
+      "title": "Tennis World Tour",
+      "console": "PS4",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 7613,
+      "title": "Terra Di Mezzo: Lombra Di Mordor GOTY Ed.",
+      "console": "PS4",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 7656,
+      "title": "Trials Fusion",
+      "console": "PS4",
+      "new_price": 8,
+      "old_price": 5.0,
+      "variation_pct": 60.0
+    },
+    {
+      "game_id": 8318,
+      "title": "TT Isle of Men Ride On The Edge 3",
+      "console": "PS4",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 7670,
+      "title": "UFC",
+      "console": "PS4",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 13709,
+      "title": "Wolfenstein: Cyberpilot (PSVR)",
+      "console": "PS4",
+      "new_price": 8,
+      "old_price": 6.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 13723,
+      "title": "WWE 2K18",
+      "console": "PS4",
+      "new_price": 6,
+      "old_price": 10.0,
+      "variation_pct": -40.0
+    },
+    {
+      "game_id": 13724,
+      "title": "WWE 2K19 (Senza DLC)",
+      "console": "PS4",
+      "new_price": 8,
+      "old_price": 5.0,
+      "variation_pct": 60.0
+    },
+    {
+      "game_id": 13725,
+      "title": "WWE 2K20 (Senza DLC)",
+      "console": "PS4",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 13726,
+      "title": "Xcom 2",
+      "console": "PS4",
+      "new_price": 8,
+      "old_price": 6.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 6716,
+      "title": "A.O.T 2",
+      "console": "PS4",
+      "new_price": 35,
+      "old_price": 42.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 7721,
+      "title": "A.O.T.2 Final Battle",
+      "console": "PS4",
+      "new_price": 80,
+      "old_price": 75.0,
+      "variation_pct": 6.67
+    },
+    {
+      "game_id": 6733,
+      "title": "Among The Sleep",
+      "console": "PS4",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 6742,
+      "title": "Arcania - The Complete Tale",
+      "console": "PS4",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 6749,
+      "title": "Assassin's Creed 4: Black Flag",
+      "console": "PS4",
+      "new_price": 15,
+      "old_price": 20.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 6751,
+      "title": "Assassin's Creed III/3 Remastered",
+      "console": "PS4",
+      "new_price": 25,
+      "old_price": 30.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 6752,
+      "title": "Assassin's Creed Odyssey (Senza DLC)",
+      "console": "PS4",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 6754,
+      "title": "Assassin's Creed Origins + Odyssey Double Pack (Senza DLC)",
+      "console": "PS4",
+      "new_price": 25,
+      "old_price": 28.0,
+      "variation_pct": -10.71
+    },
+    {
+      "game_id": 6757,
+      "title": "Assassin's Creed Syndicate - Charing Cross Ed. W/Statue",
+      "console": "PS4",
+      "new_price": 65,
+      "old_price": 60.0,
+      "variation_pct": 8.33
+    },
+    {
+      "game_id": 6762,
+      "title": "Assetto Corsa",
+      "console": "PS4",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 6804,
+      "title": "Bloodborne Game Of The Year Edition",
+      "console": "PS4",
+      "new_price": 25,
+      "old_price": 28.0,
+      "variation_pct": -10.71
+    },
+    {
+      "game_id": 7810,
+      "title": "Bloodstained: Ritual of the Night",
+      "console": "PS4",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 6808,
+      "title": "Borderlands: The Handsome Collection",
+      "console": "PS4",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 6825,
+      "title": "Call of Duty: Black Ops Cold War (Senza DLC)",
+      "console": "PS4",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 6833,
+      "title": "Call of Duty: WWII (Senza DLC)",
+      "console": "PS4",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 6859,
+      "title": "Cooking Mama: Cookstar",
+      "console": "PS4",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 6875,
+      "title": "Curious Tale of The Stolen Pets, The (PSVR)",
+      "console": "PS4",
+      "new_price": 25,
+      "old_price": 30.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 6876,
+      "title": "Cyberpunk 2077 (2 Disc)",
+      "console": "PS4",
+      "new_price": 28,
+      "old_price": 25.0,
+      "variation_pct": 12.0
+    },
+    {
+      "game_id": 6881,
+      "title": "Dark Souls II",
+      "console": "PS4",
+      "new_price": 20,
+      "old_price": 25.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 6892,
+      "title": "Days Gone (Senza DLC)",
+      "console": "PS4",
+      "new_price": 20,
+      "old_price": 22.0,
+      "variation_pct": -9.09
+    },
+    {
+      "game_id": 6902,
+      "title": "Deadpool",
+      "console": "PS4",
+      "new_price": 120,
+      "old_price": 115.0,
+      "variation_pct": 4.35
+    },
+    {
+      "game_id": 6911,
+      "title": "Detroit - Become Human",
+      "console": "PS4",
+      "new_price": 20,
+      "old_price": 25.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 6932,
+      "title": "Disney Classic Games Collection: The Jungle Book, Aladdin & The Lion King",
+      "console": "PS4",
+      "new_price": 18,
+      "old_price": 20.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 6941,
+      "title": "Doom Eternal (Senza DLC)",
+      "console": "PS4",
+      "new_price": 18,
+      "old_price": 22.0,
+      "variation_pct": -18.18
+    },
+    {
+      "game_id": 6979,
+      "title": "Elden Ring Collector's Ed. w/Statua, Artbook e Steelbook (senza DLC)",
+      "console": "PS4",
+      "new_price": 200,
+      "old_price": 195.0,
+      "variation_pct": 2.56
+    },
+    {
+      "game_id": 6983,
+      "title": "Elder Scrolls V: Skyrim Special Edition",
+      "console": "PS4",
+      "new_price": 22,
+      "old_price": 20.0,
+      "variation_pct": 10.0
+    },
+    {
+      "game_id": 6985,
+      "title": "Elex II",
+      "console": "PS4",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 7003,
+      "title": "F1 2020",
+      "console": "PS4",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 7004,
+      "title": "F1 2021",
+      "console": "PS4",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 7005,
+      "title": "F1 22",
+      "console": "PS4",
+      "new_price": 15,
+      "old_price": 20.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 7006,
+      "title": "F1 23",
+      "console": "PS4",
+      "new_price": 30,
+      "old_price": 28.0,
+      "variation_pct": 7.14
+    },
+    {
+      "game_id": 7029,
+      "title": "Fate/Extella Link",
+      "console": "PS4",
+      "new_price": 20,
+      "old_price": 18.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 7043,
+      "title": "Final Fantasy VII Remake",
+      "console": "PS4",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 7055,
+      "title": "Five Nights at Freddy's: Into the Pit",
+      "console": "PS4",
+      "new_price": 28,
+      "old_price": 25.0,
+      "variation_pct": 12.0
+    },
+    {
+      "game_id": 7056,
+      "title": "Five Nights at Freddy's: Security Breach",
+      "console": "PS4",
+      "new_price": 30,
+      "old_price": 28.0,
+      "variation_pct": 7.14
+    },
+    {
+      "game_id": 7079,
+      "title": "God of War Ragnarok (2 Disc)",
+      "console": "PS4",
+      "new_price": 25,
+      "old_price": 30.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 7081,
+      "title": "Gran Turismo 7 (2 Disc) Senza DLC",
+      "console": "PS4",
+      "new_price": 32,
+      "old_price": 38.0,
+      "variation_pct": -15.79
+    },
+    {
+      "game_id": 7085,
+      "title": "Grand Theft Auto V",
+      "console": "PS4",
+      "new_price": 20,
+      "old_price": 18.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 7086,
+      "title": "Grand Theft Auto: The Trilogy - Definitive Edition",
+      "console": "PS4",
+      "new_price": 28,
+      "old_price": 25.0,
+      "variation_pct": 12.0
+    },
+    {
+      "game_id": 7089,
+      "title": "Gravity Rush Remastered",
+      "console": "PS4",
+      "new_price": 45,
+      "old_price": 42.0,
+      "variation_pct": 7.14
+    },
+    {
+      "game_id": 7988,
+      "title": "Gundam Versus",
+      "console": "PS4",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 7094,
+      "title": "Hades",
+      "console": "PS4",
+      "new_price": 32,
+      "old_price": 30.0,
+      "variation_pct": 6.67
+    },
+    {
+      "game_id": 7103,
+      "title": "Hello Neighbor",
+      "console": "PS4",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 7111,
+      "title": "Hitman La Prima Stagione - Day-One",
+      "console": "PS4",
+      "new_price": 25,
+      "old_price": 28.0,
+      "variation_pct": -10.71
+    },
+    {
+      "game_id": 7114,
+      "title": "Hollow Knight",
+      "console": "PS4",
+      "new_price": 35,
+      "old_price": 32.0,
+      "variation_pct": 9.38
+    },
+    {
+      "game_id": 7116,
+      "title": "Horizon Forbidden West (2 Disc) Senza DLC",
+      "console": "PS4",
+      "new_price": 22,
+      "old_price": 25.0,
+      "variation_pct": -12.0
+    },
+    {
+      "game_id": 7147,
+      "title": "Jump Force (Senza DLC) Offline",
+      "console": "PS4",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 7179,
+      "title": "L.A. Noire",
+      "console": "PS4",
+      "new_price": 25,
+      "old_price": 30.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 7181,
+      "title": "Labyrinth of Galleria: The Moon Society",
+      "console": "PS4",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 7202,
+      "title": "LEGO Hobbit",
+      "console": "PS4",
+      "new_price": 20,
+      "old_price": 18.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 7212,
+      "title": "LEGO Star Wars: La Saga Degli Skywalker",
+      "console": "PS4",
+      "new_price": 20,
+      "old_price": 22.0,
+      "variation_pct": -9.09
+    },
+    {
+      "game_id": 7221,
+      "title": "Life is Strange 2 (Senza DLC)",
+      "console": "PS4",
+      "new_price": 18,
+      "old_price": 20.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 7228,
+      "title": "Little Nightmares 2",
+      "console": "PS4",
+      "new_price": 18,
+      "old_price": 22.0,
+      "variation_pct": -18.18
+    },
+    {
+      "game_id": 8063,
+      "title": "Mass Effect: Legendary Edition (2 Disc)",
+      "console": "PS4",
+      "new_price": 58,
+      "old_price": 45.0,
+      "variation_pct": 28.89
+    },
+    {
+      "game_id": 7262,
+      "title": "Mia Amica Peppa Pig, La",
+      "console": "PS4",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 7267,
+      "title": "Minecraft Dungeons: Hero Edition",
+      "console": "PS4",
+      "new_price": 15,
+      "old_price": 20.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 7270,
+      "title": "Minecraft Story Mode - Stagioni 2",
+      "console": "PS4",
+      "new_price": 30,
+      "old_price": 28.0,
+      "variation_pct": 7.14
+    },
+    {
+      "game_id": 8081,
+      "title": "Moonlighter",
+      "console": "PS4",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 7286,
+      "title": "Mortal Kombat 11 Ultimate",
+      "console": "PS4",
+      "new_price": 20,
+      "old_price": 22.0,
+      "variation_pct": -9.09
+    },
+    {
+      "game_id": 8085,
+      "title": "Mortal Shell: Complete Edition GOTY",
+      "console": "PS4",
+      "new_price": 28,
+      "old_price": 25.0,
+      "variation_pct": 12.0
+    },
+    {
+      "game_id": 7322,
+      "title": "Naruto Shippuden Ultimate Ninja Storm Trilogy",
+      "console": "PS4",
+      "new_price": 18,
+      "old_price": 22.0,
+      "variation_pct": -18.18
+    },
+    {
+      "game_id": 7355,
+      "title": "Neverwinter Nights Enhanced Edition",
+      "console": "PS4",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 7388,
+      "title": "Outward",
+      "console": "PS4",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 7389,
+      "title": "Overcooked",
+      "console": "PS4",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 7396,
+      "title": "Payday 2: The Big Score",
+      "console": "PS4",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 7398,
+      "title": "Persona 3 Reload",
+      "console": "PS4",
+      "new_price": 40,
+      "old_price": 38.0,
+      "variation_pct": 5.26
+    },
+    {
+      "game_id": 8147,
+      "title": "Poison Control",
+      "console": "PS4",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 7432,
+      "title": "Project Cars 3",
+      "console": "PS4",
+      "new_price": 18,
+      "old_price": 20.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 7438,
+      "title": "Quarry, The",
+      "console": "PS4",
+      "new_price": 20,
+      "old_price": 25.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 7449,
+      "title": "Red Dead Redemption",
+      "console": "PS4",
+      "new_price": 35,
+      "old_price": 40.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 7453,
+      "title": "Resident Evil 2",
+      "console": "PS4",
+      "new_price": 20,
+      "old_price": 25.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 7458,
+      "title": "Resident Evil 6",
+      "console": "PS4",
+      "new_price": 20,
+      "old_price": 25.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 7460,
+      "title": "Resident Evil 7: Biohazard - Gold Edition",
+      "console": "PS4",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 8200,
+      "title": "Saint Seiya Soldiers' Soul",
+      "console": "PS4",
+      "new_price": 90,
+      "old_price": 85.0,
+      "variation_pct": 5.88
+    },
+    {
+      "game_id": 7512,
+      "title": "Shenmue I & II",
+      "console": "PS4",
+      "new_price": 28,
+      "old_price": 25.0,
+      "variation_pct": 12.0
+    },
+    {
+      "game_id": 7519,
+      "title": "Sims 4 Plus Cani & Gatti, The",
+      "console": "PS4",
+      "new_price": 20,
+      "old_price": 18.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 7527,
+      "title": "Sleeping Dogs Definitive Edition",
+      "console": "PS4",
+      "new_price": 15,
+      "old_price": 20.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 7539,
+      "title": "SnowRunner",
+      "console": "PS4",
+      "new_price": 28,
+      "old_price": 25.0,
+      "variation_pct": 12.0
+    },
+    {
+      "game_id": 8241,
+      "title": "Sonic Superstars",
+      "console": "PS4",
+      "new_price": 20,
+      "old_price": 18.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 7553,
+      "title": "Spider-Man (2018) Senza DLC",
+      "console": "PS4",
+      "new_price": 20,
+      "old_price": 25.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 7554,
+      "title": "Spider-Man: Miles Morales (Senza DLC)",
+      "console": "PS4",
+      "new_price": 22,
+      "old_price": 28.0,
+      "variation_pct": -21.43
+    },
+    {
+      "game_id": 7614,
+      "title": "Terraria",
+      "console": "PS4",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 7672,
+      "title": "UFC 3",
+      "console": "PS4",
+      "new_price": 20,
+      "old_price": 25.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 7695,
+      "title": "Victor Vran: Overkill Edition",
+      "console": "PS4",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 13735,
+      "title": "Wipeout Omega Collection",
+      "console": "PS4",
+      "new_price": 25,
+      "old_price": 22.0,
+      "variation_pct": 13.64
+    },
+    {
+      "game_id": 13743,
+      "title": "Wolfenstein: The Old Blood",
+      "console": "PS4",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 13716,
+      "title": "WRC 10",
+      "console": "PS4",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 13813,
+      "title": "Zero Tolerance - Strictly Limited",
+      "console": "PS4",
+      "new_price": 30,
+      "old_price": 28.0,
+      "variation_pct": 7.14
+    }
+  ],
   "availability_changes": [
     {
       "game_id": 788,
@@ -47,6 +1400,41 @@
       "game_id": 13375,
       "title": "Namco Museum Arcade Pac",
       "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 2394,
+      "title": "Saints Row The Third Remastered",
+      "console": "Xbox One",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 2705,
+      "title": "Mortal Shell: Enhanced Edition",
+      "console": "Xbox CrossGen",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 6112,
+      "title": "Wolverine Le Origini",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 6780,
+      "title": "Batman Arkham Knight Comic Edition Game Of The Year w/ Comic, Poster",
+      "console": "PS4",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 10755,
+      "title": "Ace Attorney Investigations Miles Edgeworth",
+      "console": "DS",
       "new_status": "Esaurito",
       "old_status": "Disponibile"
     }

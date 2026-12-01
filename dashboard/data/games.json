@@ -1,12 +1,12 @@
 {
   "metadata": {
-    "exported_at": "2026-12-01T00:58:29.627389",
+    "exported_at": "2026-12-01T08:28:55.967894",
     "total_games": 13824,
-    "version": "20261201_005829",
+    "version": "20261201_082855",
     "statistics": {
       "total_games": 13824,
-      "available_games": 8208,
-      "unavailable_games": 5616,
+      "available_games": 8203,
+      "unavailable_games": 5621,
       "by_console": {
         "PS2": 2038,
         "PS4": 1748,
@@ -25,21 +25,21 @@
         "Xbox Series": 177,
         "Wii U": 159
       },
-      "average_price": 14.0,
+      "average_price": 13.99,
       "last_update": "2026-12-01",
       "daily_summary": {
         "new_games": 0,
-        "price_changes": 0,
-        "availability_changes": 5,
-        "unchanged": 13816,
+        "price_changes": 169,
+        "availability_changes": 10,
+        "unchanged": 27463,
         "errors": 0
       }
     }
   },
   "statistics": {
     "total_games": 13824,
-    "available_games": 8208,
-    "unavailable_games": 5616,
+    "available_games": 8203,
+    "unavailable_games": 5621,
     "by_console": {
       "PS2": 2038,
       "PS4": 1748,
@@ -58,13 +58,13 @@
       "Xbox Series": 177,
       "Wii U": 159
     },
-    "average_price": 14.0,
+    "average_price": 13.99,
     "last_update": "2026-12-01",
     "daily_summary": {
       "new_games": 0,
-      "price_changes": 0,
-      "availability_changes": 5,
-      "unchanged": 13816,
+      "price_changes": 169,
+      "availability_changes": 10,
+      "unchanged": 27463,
       "errors": 0
     }
   },
@@ -17098,8 +17098,8 @@
       "current_price": 48.0,
       "cash_price": 14.0,
       "exchange_price": 24.0,
-      "ecom_quantity": 1,
-      "collection_quantity": 1,
+      "ecom_quantity": 0,
+      "collection_quantity": 0,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -17113,13 +17113,13 @@
         "Le Corti Venete",
         "Merlata Bloom"
       ],
-      "is_available": 1,
+      "is_available": 0,
       "condition": null,
       "url": "https://it.webuy.com/product-detail/?id=5055060942192",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
       "last_price_change": null,
-      "last_availability_change": "2026-11-21",
+      "last_availability_change": "2026-12-01",
       "image_url": null,
       "box_id": "5055060942192",
       "price_history_30d": [
@@ -134218,8 +134218,8 @@
       "current_price": 35.0,
       "cash_price": 7.0,
       "exchange_price": 12.0,
-      "ecom_quantity": 2,
-      "collection_quantity": 2,
+      "ecom_quantity": 1,
+      "collection_quantity": 1,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -212731,8 +212731,8 @@
       "current_price": 42.0,
       "cash_price": 12.0,
       "exchange_price": 21.0,
-      "ecom_quantity": 1,
-      "collection_quantity": 1,
+      "ecom_quantity": 0,
+      "collection_quantity": 0,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -212746,13 +212746,13 @@
         "Le Corti Venete",
         "Merlata Bloom"
       ],
-      "is_available": 1,
+      "is_available": 0,
       "condition": null,
       "url": "https://it.webuy.com/product-detail/?id=5030917065774",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
       "last_price_change": "2026-11-10",
-      "last_availability_change": "2026-11-30",
+      "last_availability_change": "2026-12-01",
       "image_url": null,
       "box_id": "5030917065774",
       "price_history_30d": [
@@ -214244,9 +214244,9 @@
       "title": "8 Bit Armies",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 4.0,
-      "cash_price": 1.0,
-      "exchange_price": 1.6,
+      "current_price": 6.0,
+      "cash_price": 1.5,
+      "exchange_price": 2.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -214268,18 +214268,23 @@
       "url": "https://it.webuy.com/product-detail/?id=8718591185045",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "8718591185045",
       "price_history_30d": [
+        {
+          "old_price": 4.0,
+          "new_price": 6.0,
+          "changed_at": "2026-12-01 08:28:14"
+        },
         {
           "old_price": null,
           "new_price": 4.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 50.0
     },
     {
       "id": 7717,
@@ -214531,9 +214536,9 @@
       "title": "A.O.T 2",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 42.0,
-      "cash_price": 16.0,
-      "exchange_price": 23.0,
+      "current_price": 35.0,
+      "cash_price": 14.0,
+      "exchange_price": 19.0,
       "ecom_quantity": 10,
       "collection_quantity": 10,
       "out_of_stock_stores": [
@@ -214549,27 +214554,32 @@
       "url": "https://it.webuy.com/product-detail/?id=5060327534300",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5060327534300",
       "price_history_30d": [
+        {
+          "old_price": 42.0,
+          "new_price": 35.0,
+          "changed_at": "2026-12-01 08:28:19"
+        },
         {
           "old_price": null,
           "new_price": 42.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -16.67
     },
     {
       "id": 7721,
       "title": "A.O.T.2 Final Battle",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 75.0,
-      "cash_price": 43.0,
-      "exchange_price": 52.0,
+      "current_price": 80.0,
+      "cash_price": 46.0,
+      "exchange_price": 56.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -214591,18 +214601,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5060327535369",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-27",
       "image_url": null,
       "box_id": "5060327535369",
       "price_history_30d": [
+        {
+          "old_price": 75.0,
+          "new_price": 80.0,
+          "changed_at": "2026-12-01 08:28:19"
+        },
         {
           "old_price": null,
           "new_price": 75.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 6.67
     },
     {
       "id": 6721,
@@ -216403,9 +216418,9 @@
       "title": "Among The Sleep",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 15.0,
-      "cash_price": 6.0,
-      "exchange_price": 8.0,
+      "current_price": 18.0,
+      "cash_price": 7.0,
+      "exchange_price": 9.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -216427,18 +216442,23 @@
       "url": "https://it.webuy.com/product-detail/?id=8718591182839",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-21",
       "image_url": null,
       "box_id": "8718591182839",
       "price_history_30d": [
+        {
+          "old_price": 15.0,
+          "new_price": 18.0,
+          "changed_at": "2026-12-01 08:28:19"
+        },
         {
           "old_price": null,
           "new_price": 15.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 20.0
     },
     {
       "id": 6734,
@@ -216900,9 +216920,9 @@
       "title": "Arcadegeddon",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 5.0,
-      "cash_price": 2.0,
-      "exchange_price": 2.0,
+      "current_price": 8.0,
+      "cash_price": 3.0,
+      "exchange_price": 4.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -216924,27 +216944,32 @@
       "url": "https://it.webuy.com/product-detail/?id=5060760887810",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-30",
       "image_url": null,
       "box_id": "5060760887810",
       "price_history_30d": [
+        {
+          "old_price": 5.0,
+          "new_price": 8.0,
+          "changed_at": "2026-12-01 08:28:14"
+        },
         {
           "old_price": null,
           "new_price": 5.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 60.0
     },
     {
       "id": 6742,
       "title": "Arcania - The Complete Tale",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 12.0,
-      "cash_price": 4.0,
-      "exchange_price": 6.0,
+      "current_price": 15.0,
+      "cash_price": 6.0,
+      "exchange_price": 8.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -216966,18 +216991,23 @@
       "url": "https://it.webuy.com/product-detail/?id=9006113007890",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-05",
       "image_url": null,
       "box_id": "9006113007890",
       "price_history_30d": [
+        {
+          "old_price": 12.0,
+          "new_price": 15.0,
+          "changed_at": "2026-12-01 08:28:19"
+        },
         {
           "old_price": null,
           "new_price": 12.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 25.0
     },
     {
       "id": 7752,
@@ -217514,9 +217544,9 @@
       "title": "Assassin's Creed 4: Black Flag",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 20.0,
-      "cash_price": 8.0,
-      "exchange_price": 11.0,
+      "current_price": 15.0,
+      "cash_price": 6.0,
+      "exchange_price": 8.0,
       "ecom_quantity": 45,
       "collection_quantity": 45,
       "out_of_stock_stores": [
@@ -217529,27 +217559,32 @@
       "url": "https://it.webuy.com/product-detail/?id=3307215715222",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3307215715222",
       "price_history_30d": [
+        {
+          "old_price": 20.0,
+          "new_price": 15.0,
+          "changed_at": "2026-12-01 08:28:19"
+        },
         {
           "old_price": null,
           "new_price": 20.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -25.0
     },
     {
       "id": 6750,
       "title": "Assassin's Creed Chronicles Pack",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 12.0,
+      "current_price": 10.0,
       "cash_price": 4.0,
-      "exchange_price": 6.0,
+      "exchange_price": 5.0,
       "ecom_quantity": 13,
       "collection_quantity": 13,
       "out_of_stock_stores": [
@@ -217564,27 +217599,32 @@
       "url": "https://it.webuy.com/product-detail/?id=3307215916278",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3307215916278",
       "price_history_30d": [
+        {
+          "old_price": 12.0,
+          "new_price": 10.0,
+          "changed_at": "2026-12-01 08:28:14"
+        },
         {
           "old_price": null,
           "new_price": 12.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -16.67
     },
     {
       "id": 6751,
       "title": "Assassin's Creed III/3 Remastered",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 30.0,
-      "cash_price": 12.0,
-      "exchange_price": 16.0,
+      "current_price": 25.0,
+      "cash_price": 10.0,
+      "exchange_price": 13.0,
       "ecom_quantity": 8,
       "collection_quantity": 8,
       "out_of_stock_stores": [
@@ -217601,27 +217641,32 @@
       "url": "https://it.webuy.com/product-detail/?id=3307216111641",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3307216111641",
       "price_history_30d": [
+        {
+          "old_price": 30.0,
+          "new_price": 25.0,
+          "changed_at": "2026-12-01 08:28:19"
+        },
         {
           "old_price": null,
           "new_price": 30.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -16.67
     },
     {
       "id": 6752,
       "title": "Assassin's Creed Odyssey (Senza DLC)",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 18.0,
-      "cash_price": 7.0,
-      "exchange_price": 9.0,
+      "current_price": 15.0,
+      "cash_price": 6.0,
+      "exchange_price": 8.0,
       "ecom_quantity": 47,
       "collection_quantity": 47,
       "out_of_stock_stores": [
@@ -217634,18 +217679,23 @@
       "url": "https://it.webuy.com/product-detail/?id=3307216063933",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3307216063933",
       "price_history_30d": [
+        {
+          "old_price": 18.0,
+          "new_price": 15.0,
+          "changed_at": "2026-12-01 08:28:19"
+        },
         {
           "old_price": null,
           "new_price": 18.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -16.67
     },
     {
       "id": 7759,
@@ -217727,9 +217777,9 @@
       "title": "Assassin's Creed Origins + Odyssey Double Pack (Senza DLC)",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 28.0,
-      "cash_price": 11.0,
-      "exchange_price": 15.0,
+      "current_price": 25.0,
+      "cash_price": 10.0,
+      "exchange_price": 13.0,
       "ecom_quantity": 11,
       "collection_quantity": 11,
       "out_of_stock_stores": [
@@ -217745,18 +217795,23 @@
       "url": "https://it.webuy.com/product-detail/?id=3307216141693",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3307216141693",
       "price_history_30d": [
+        {
+          "old_price": 28.0,
+          "new_price": 25.0,
+          "changed_at": "2026-12-01 08:28:19"
+        },
         {
           "old_price": null,
           "new_price": 28.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -10.71
     },
     {
       "id": 7760,
@@ -217843,9 +217898,9 @@
       "title": "Assassin's Creed Syndicate",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 8.0,
-      "cash_price": 3.0,
-      "exchange_price": 4.0,
+      "current_price": 10.0,
+      "cash_price": 4.0,
+      "exchange_price": 5.0,
       "ecom_quantity": 24,
       "collection_quantity": 24,
       "out_of_stock_stores": [
@@ -217858,27 +217913,32 @@
       "url": "https://it.webuy.com/product-detail/?id=3307215893241",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3307215893241",
       "price_history_30d": [
+        {
+          "old_price": 8.0,
+          "new_price": 10.0,
+          "changed_at": "2026-12-01 08:28:14"
+        },
         {
           "old_price": null,
           "new_price": 8.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 25.0
     },
     {
       "id": 6757,
       "title": "Assassin's Creed Syndicate - Charing Cross Ed. W/Statue",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 60.0,
-      "cash_price": 24.0,
-      "exchange_price": 33.0,
+      "current_price": 65.0,
+      "cash_price": 26.0,
+      "exchange_price": 35.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -217900,18 +217960,23 @@
       "url": "https://it.webuy.com/product-detail/?id=3307215893753",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-29",
       "image_url": null,
       "box_id": "3307215893753",
       "price_history_30d": [
+        {
+          "old_price": 60.0,
+          "new_price": 65.0,
+          "changed_at": "2026-12-01 08:28:19"
+        },
         {
           "old_price": null,
           "new_price": 60.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 8.33
     },
     {
       "id": 6758,
@@ -218224,9 +218289,9 @@
       "title": "Assetto Corsa",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 18.0,
-      "cash_price": 7.0,
-      "exchange_price": 9.0,
+      "current_price": 15.0,
+      "cash_price": 6.0,
+      "exchange_price": 8.0,
       "ecom_quantity": 36,
       "collection_quantity": 36,
       "out_of_stock_stores": [
@@ -218239,18 +218304,23 @@
       "url": "https://it.webuy.com/product-detail/?id=8023171037141",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "8023171037141",
       "price_history_30d": [
+        {
+          "old_price": 18.0,
+          "new_price": 15.0,
+          "changed_at": "2026-12-01 08:28:19"
+        },
         {
           "old_price": null,
           "new_price": 18.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -16.67
     },
     {
       "id": 6763,
@@ -218613,9 +218683,9 @@
       "title": "Atari Flashback Classics Collection Vol.1",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 8.0,
-      "cash_price": 3.0,
-      "exchange_price": 4.0,
+      "current_price": 10.0,
+      "cash_price": 4.0,
+      "exchange_price": 5.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -218637,27 +218707,32 @@
       "url": "https://it.webuy.com/product-detail/?id=742725911604",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-22",
       "image_url": null,
       "box_id": "742725911604",
       "price_history_30d": [
+        {
+          "old_price": 8.0,
+          "new_price": 10.0,
+          "changed_at": "2026-12-01 08:28:14"
+        },
         {
           "old_price": null,
           "new_price": 8.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 25.0
     },
     {
       "id": 7769,
       "title": "Atari Flashback Classics Collection Vol.2",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 5.0,
-      "cash_price": 2.0,
-      "exchange_price": 2.0,
+      "current_price": 8.0,
+      "cash_price": 3.0,
+      "exchange_price": 4.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -218679,18 +218754,23 @@
       "url": "https://it.webuy.com/product-detail/?id=742725911628",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-22",
       "image_url": null,
       "box_id": "742725911628",
       "price_history_30d": [
+        {
+          "old_price": 5.0,
+          "new_price": 8.0,
+          "changed_at": "2026-12-01 08:28:14"
+        },
         {
           "old_price": null,
           "new_price": 5.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 60.0
     },
     {
       "id": 7770,
@@ -219593,9 +219673,9 @@
       "title": "Bards Tale IV, The",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 5.0,
-      "cash_price": 2.0,
-      "exchange_price": 2.0,
+      "current_price": 8.0,
+      "cash_price": 3.0,
+      "exchange_price": 4.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -219617,18 +219697,23 @@
       "url": "https://it.webuy.com/product-detail/?id=4020628761752",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-15",
       "image_url": null,
       "box_id": "4020628761752",
       "price_history_30d": [
+        {
+          "old_price": 5.0,
+          "new_price": 8.0,
+          "changed_at": "2026-12-01 08:28:14"
+        },
         {
           "old_price": null,
           "new_price": 5.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 60.0
     },
     {
       "id": 6777,
@@ -219749,8 +219834,8 @@
       "current_price": 50.0,
       "cash_price": 20.0,
       "exchange_price": 27.0,
-      "ecom_quantity": 1,
-      "collection_quantity": 1,
+      "ecom_quantity": 0,
+      "collection_quantity": 0,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -219764,13 +219849,13 @@
         "The Wow Side",
         "Merlata Bloom"
       ],
-      "is_available": 1,
+      "is_available": 0,
       "condition": null,
       "url": "https://it.webuy.com/product-detail/?id=5051891186149",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
       "last_price_change": null,
-      "last_availability_change": null,
+      "last_availability_change": "2026-12-01",
       "image_url": null,
       "box_id": "5051891186149",
       "price_history_30d": [
@@ -219909,9 +219994,9 @@
       "title": "Batman: Return To Arkham Asylum",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 6.0,
-      "cash_price": 2.0,
-      "exchange_price": 3.0,
+      "current_price": 8.0,
+      "cash_price": 3.0,
+      "exchange_price": 4.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -219933,18 +220018,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5051891186125",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-27",
       "image_url": null,
       "box_id": "5051891186125",
       "price_history_30d": [
+        {
+          "old_price": 6.0,
+          "new_price": 8.0,
+          "changed_at": "2026-12-01 08:28:14"
+        },
         {
           "old_price": null,
           "new_price": 6.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 33.33
     },
     {
       "id": 7789,
@@ -220116,9 +220206,9 @@
       "title": "Battlefield 1",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 6.0,
-      "cash_price": 1.5,
-      "exchange_price": 2.0,
+      "current_price": 4.0,
+      "cash_price": 1.0,
+      "exchange_price": 1.6,
       "ecom_quantity": 50,
       "collection_quantity": 50,
       "out_of_stock_stores": [
@@ -220132,18 +220222,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5030937113769",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5030937113769",
       "price_history_30d": [
+        {
+          "old_price": 6.0,
+          "new_price": 4.0,
+          "changed_at": "2026-12-01 08:28:14"
+        },
         {
           "old_price": null,
           "new_price": 6.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -33.33
     },
     {
       "id": 6785,
@@ -221583,9 +221678,9 @@
       "title": "Bloodborne Game Of The Year Edition",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 28.0,
-      "cash_price": 11.0,
-      "exchange_price": 15.0,
+      "current_price": 25.0,
+      "cash_price": 10.0,
+      "exchange_price": 13.0,
       "ecom_quantity": 14,
       "collection_quantity": 14,
       "out_of_stock_stores": [
@@ -221599,18 +221694,23 @@
       "url": "https://it.webuy.com/product-detail/?id=711719843443",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "711719843443",
       "price_history_30d": [
+        {
+          "old_price": 28.0,
+          "new_price": 25.0,
+          "changed_at": "2026-12-01 08:28:19"
+        },
         {
           "old_price": null,
           "new_price": 28.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -10.71
     },
     {
       "id": 7809,
@@ -221659,9 +221759,9 @@
       "title": "Bloodstained: Ritual of the Night",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 12.0,
-      "cash_price": 4.0,
-      "exchange_price": 6.0,
+      "current_price": 15.0,
+      "cash_price": 6.0,
+      "exchange_price": 8.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -221683,18 +221783,23 @@
       "url": "https://it.webuy.com/product-detail/?id=8023171043104",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "8023171043104",
       "price_history_30d": [
+        {
+          "old_price": 12.0,
+          "new_price": 15.0,
+          "changed_at": "2026-12-01 08:28:19"
+        },
         {
           "old_price": null,
           "new_price": 12.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 25.0
     },
     {
       "id": 7811,
@@ -221986,9 +222091,9 @@
       "title": "Borderlands: The Handsome Collection",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 18.0,
-      "cash_price": 7.0,
-      "exchange_price": 9.0,
+      "current_price": 15.0,
+      "cash_price": 6.0,
+      "exchange_price": 8.0,
       "ecom_quantity": 8,
       "collection_quantity": 8,
       "out_of_stock_stores": [
@@ -222004,18 +222109,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5026555421096",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5026555421096",
       "price_history_30d": [
+        {
+          "old_price": 18.0,
+          "new_price": 15.0,
+          "changed_at": "2026-12-01 08:28:19"
+        },
         {
           "old_price": null,
           "new_price": 18.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -16.67
     },
     {
       "id": 7814,
@@ -222912,9 +223022,9 @@
       "title": "Call of Duty: Black Ops 3",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 10.0,
-      "cash_price": 4.0,
-      "exchange_price": 5.0,
+      "current_price": 8.0,
+      "cash_price": 3.0,
+      "exchange_price": 4.0,
       "ecom_quantity": 50,
       "collection_quantity": 50,
       "out_of_stock_stores": [
@@ -222927,18 +223037,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5030917162572",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5030917162572",
       "price_history_30d": [
+        {
+          "old_price": 10.0,
+          "new_price": 8.0,
+          "changed_at": "2026-12-01 08:28:14"
+        },
         {
           "old_price": null,
           "new_price": 10.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -20.0
     },
     {
       "id": 6822,
@@ -223049,9 +223164,9 @@
       "title": "Call of Duty: Black Ops Cold War (Senza DLC)",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 12.0,
-      "cash_price": 4.0,
-      "exchange_price": 6.0,
+      "current_price": 15.0,
+      "cash_price": 6.0,
+      "exchange_price": 8.0,
       "ecom_quantity": 22,
       "collection_quantity": 22,
       "out_of_stock_stores": [
@@ -223067,18 +223182,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5030917291906",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5030917291906",
       "price_history_30d": [
+        {
+          "old_price": 12.0,
+          "new_price": 15.0,
+          "changed_at": "2026-12-01 08:28:19"
+        },
         {
           "old_price": null,
           "new_price": 12.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 25.0
     },
     {
       "id": 6826,
@@ -223120,9 +223240,9 @@
       "title": "Call of Duty: Infinite Warfare",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 6.0,
-      "cash_price": 2.0,
-      "exchange_price": 3.0,
+      "current_price": 4.0,
+      "cash_price": 1.6,
+      "exchange_price": 2.0,
       "ecom_quantity": 50,
       "collection_quantity": 50,
       "out_of_stock_stores": [
@@ -223135,18 +223255,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5030917197192",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5030917197192",
       "price_history_30d": [
+        {
+          "old_price": 6.0,
+          "new_price": 4.0,
+          "changed_at": "2026-12-01 08:28:14"
+        },
         {
           "old_price": null,
           "new_price": 6.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -33.33
     },
     {
       "id": 6828,
@@ -223367,9 +223492,9 @@
       "title": "Call of Duty: WWII (Senza DLC)",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 18.0,
-      "cash_price": 7.0,
-      "exchange_price": 9.0,
+      "current_price": 15.0,
+      "cash_price": 6.0,
+      "exchange_price": 8.0,
       "ecom_quantity": 50,
       "collection_quantity": 50,
       "out_of_stock_stores": [
@@ -223382,18 +223507,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5030917215643",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5030917215643",
       "price_history_30d": [
+        {
+          "old_price": 18.0,
+          "new_price": 15.0,
+          "changed_at": "2026-12-01 08:28:19"
+        },
         {
           "old_price": null,
           "new_price": 18.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -16.67
     },
     {
       "id": 6834,
@@ -224354,9 +224484,9 @@
       "title": "Cobra Kai: The Karate Kid Saga Continues",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 8.0,
-      "cash_price": 3.0,
-      "exchange_price": 4.0,
+      "current_price": 10.0,
+      "cash_price": 4.0,
+      "exchange_price": 5.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -224378,18 +224508,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5016488136532",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-16",
       "image_url": null,
       "box_id": "5016488136532",
       "price_history_30d": [
+        {
+          "old_price": 8.0,
+          "new_price": 10.0,
+          "changed_at": "2026-12-01 08:28:14"
+        },
         {
           "old_price": null,
           "new_price": 8.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 25.0
     },
     {
       "id": 6852,
@@ -224843,9 +224978,9 @@
       "title": "Cooking Mama: Cookstar",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 12.0,
-      "cash_price": 4.0,
-      "exchange_price": 6.0,
+      "current_price": 15.0,
+      "cash_price": 6.0,
+      "exchange_price": 8.0,
       "ecom_quantity": 1,
       "collection_quantity": 1,
       "out_of_stock_stores": [
@@ -224866,18 +225001,23 @@
       "url": "https://it.webuy.com/product-detail/?id=4020628705459",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "4020628705459",
       "price_history_30d": [
+        {
+          "old_price": 12.0,
+          "new_price": 15.0,
+          "changed_at": "2026-12-01 08:28:19"
+        },
         {
           "old_price": null,
           "new_price": 12.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 25.0
     },
     {
       "id": 7836,
@@ -225743,9 +225883,9 @@
       "title": "Curious Tale of The Stolen Pets, The (PSVR)",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 30.0,
-      "cash_price": 12.0,
-      "exchange_price": 16.0,
+      "current_price": 25.0,
+      "cash_price": 10.0,
+      "exchange_price": 13.0,
       "ecom_quantity": 9,
       "collection_quantity": 9,
       "out_of_stock_stores": [
@@ -225762,27 +225902,32 @@
       "url": "https://it.webuy.com/product-detail/?id=5060522094692",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5060522094692",
       "price_history_30d": [
+        {
+          "old_price": 30.0,
+          "new_price": 25.0,
+          "changed_at": "2026-12-01 08:28:19"
+        },
         {
           "old_price": null,
           "new_price": 30.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -16.67
     },
     {
       "id": 6876,
       "title": "Cyberpunk 2077 (2 Disc)",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 25.0,
-      "cash_price": 10.0,
-      "exchange_price": 13.0,
+      "current_price": 28.0,
+      "cash_price": 11.0,
+      "exchange_price": 15.0,
       "ecom_quantity": 10,
       "collection_quantity": 10,
       "out_of_stock_stores": [
@@ -225800,18 +225945,23 @@
       "url": "https://it.webuy.com/product-detail/?id=3391892006001",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3391892006001",
       "price_history_30d": [
+        {
+          "old_price": 25.0,
+          "new_price": 28.0,
+          "changed_at": "2026-12-01 08:28:19"
+        },
         {
           "old_price": null,
           "new_price": 25.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 12.0
     },
     {
       "id": 7858,
@@ -226351,9 +226501,9 @@
       "title": "Dark Pictures Anthology, The: Man Of Medan",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 8.0,
-      "cash_price": 3.0,
-      "exchange_price": 4.0,
+      "current_price": 5.0,
+      "cash_price": 2.0,
+      "exchange_price": 2.0,
       "ecom_quantity": 9,
       "collection_quantity": 9,
       "out_of_stock_stores": [
@@ -226370,18 +226520,23 @@
       "url": "https://it.webuy.com/product-detail/?id=3391892002706",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3391892002706",
       "price_history_30d": [
+        {
+          "old_price": 8.0,
+          "new_price": 5.0,
+          "changed_at": "2026-12-01 08:28:14"
+        },
         {
           "old_price": null,
           "new_price": 8.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -37.5
     },
     {
       "id": 6880,
@@ -226468,9 +226623,9 @@
       "title": "Dark Souls II",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 25.0,
-      "cash_price": 10.0,
-      "exchange_price": 13.0,
+      "current_price": 20.0,
+      "cash_price": 8.0,
+      "exchange_price": 11.0,
       "ecom_quantity": 19,
       "collection_quantity": 19,
       "out_of_stock_stores": [
@@ -226483,18 +226638,23 @@
       "url": "https://it.webuy.com/product-detail/?id=3391891983198",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3391891983198",
       "price_history_30d": [
+        {
+          "old_price": 25.0,
+          "new_price": 20.0,
+          "changed_at": "2026-12-01 08:28:19"
+        },
         {
           "old_price": null,
           "new_price": 25.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -20.0
     },
     {
       "id": 6882,
@@ -227091,9 +227251,9 @@
       "title": "Days Gone (Senza DLC)",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 22.0,
+      "current_price": 20.0,
       "cash_price": 8.0,
-      "exchange_price": 12.0,
+      "exchange_price": 11.0,
       "ecom_quantity": 36,
       "collection_quantity": 36,
       "out_of_stock_stores": [
@@ -227106,18 +227266,23 @@
       "url": "https://it.webuy.com/product-detail/?id=0711719797319",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "0711719797319",
       "price_history_30d": [
+        {
+          "old_price": 22.0,
+          "new_price": 20.0,
+          "changed_at": "2026-12-01 08:28:20"
+        },
         {
           "old_price": null,
           "new_price": 22.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -9.09
     },
     {
       "id": 7856,
@@ -227452,9 +227617,9 @@
       "title": "Dead Island Only (No Riptide/Retro DLC)",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 10.0,
-      "cash_price": 4.0,
-      "exchange_price": 5.0,
+      "current_price": 8.0,
+      "cash_price": 3.0,
+      "exchange_price": 4.0,
       "ecom_quantity": 8,
       "collection_quantity": 8,
       "out_of_stock_stores": [
@@ -227472,18 +227637,23 @@
       "url": "https://it.webuy.com/product-detail/?id=4020628844738",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "4020628844738",
       "price_history_30d": [
+        {
+          "old_price": 10.0,
+          "new_price": 8.0,
+          "changed_at": "2026-12-01 08:28:14"
+        },
         {
           "old_price": null,
           "new_price": 10.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -20.0
     },
     {
       "id": 7864,
@@ -227776,9 +227946,9 @@
       "title": "Deadpool",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 115.0,
-      "cash_price": 66.0,
-      "exchange_price": 80.0,
+      "current_price": 120.0,
+      "cash_price": 69.0,
+      "exchange_price": 84.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -227800,18 +227970,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5030917185960",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-22",
       "image_url": null,
       "box_id": "5030917185960",
       "price_history_30d": [
+        {
+          "old_price": 115.0,
+          "new_price": 120.0,
+          "changed_at": "2026-12-01 08:28:20"
+        },
         {
           "old_price": null,
           "new_price": 115.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 4.35
     },
     {
       "id": 6903,
@@ -228020,9 +228195,9 @@
       "title": "Deformers",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 10.0,
+      "current_price": 12.0,
       "cash_price": 4.0,
-      "exchange_price": 5.0,
+      "exchange_price": 6.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -228044,18 +228219,23 @@
       "url": "https://it.webuy.com/product-detail/?id=653341122513",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-22",
       "image_url": null,
       "box_id": "653341122513",
       "price_history_30d": [
+        {
+          "old_price": 10.0,
+          "new_price": 12.0,
+          "changed_at": "2026-12-01 08:28:14"
+        },
         {
           "old_price": null,
           "new_price": 10.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 20.0
     },
     {
       "id": 7871,
@@ -228305,9 +228485,9 @@
       "title": "Destiny",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 4.0,
-      "cash_price": 0.2,
-      "exchange_price": 0.4,
+      "current_price": 3.0,
+      "cash_price": 0.1,
+      "exchange_price": 0.3,
       "ecom_quantity": 50,
       "collection_quantity": 50,
       "out_of_stock_stores": [
@@ -228321,18 +228501,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5030917124525",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5030917124525",
       "price_history_30d": [
+        {
+          "old_price": 4.0,
+          "new_price": 3.0,
+          "changed_at": "2026-12-01 08:28:14"
+        },
         {
           "old_price": null,
           "new_price": 4.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -25.0
     },
     {
       "id": 6908,
@@ -228421,9 +228606,9 @@
       "title": "Destroy All Humans!",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 12.0,
+      "current_price": 10.0,
       "cash_price": 4.0,
-      "exchange_price": 6.0,
+      "exchange_price": 5.0,
       "ecom_quantity": 8,
       "collection_quantity": 8,
       "out_of_stock_stores": [
@@ -228441,18 +228626,23 @@
       "url": "https://it.webuy.com/product-detail/?id=9120080074706",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "9120080074706",
       "price_history_30d": [
+        {
+          "old_price": 12.0,
+          "new_price": 10.0,
+          "changed_at": "2026-12-01 08:28:14"
+        },
         {
           "old_price": null,
           "new_price": 12.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -16.67
     },
     {
       "id": 7875,
@@ -228501,9 +228691,9 @@
       "title": "Detroit - Become Human",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 25.0,
-      "cash_price": 10.0,
-      "exchange_price": 13.0,
+      "current_price": 20.0,
+      "cash_price": 8.0,
+      "exchange_price": 11.0,
       "ecom_quantity": 43,
       "collection_quantity": 43,
       "out_of_stock_stores": [
@@ -228517,18 +228707,23 @@
       "url": "https://it.webuy.com/product-detail/?id=711719396772",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "711719396772",
       "price_history_30d": [
+        {
+          "old_price": 25.0,
+          "new_price": 20.0,
+          "changed_at": "2026-12-01 08:28:20"
+        },
         {
           "old_price": null,
           "new_price": 25.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -20.0
     },
     {
       "id": 6912,
@@ -228570,9 +228765,9 @@
       "title": "Devil May Cry - Definitive Edition",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 15.0,
-      "cash_price": 6.0,
-      "exchange_price": 8.0,
+      "current_price": 12.0,
+      "cash_price": 4.0,
+      "exchange_price": 6.0,
       "ecom_quantity": 11,
       "collection_quantity": 11,
       "out_of_stock_stores": [
@@ -228588,18 +228783,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5055060930694",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5055060930694",
       "price_history_30d": [
+        {
+          "old_price": 15.0,
+          "new_price": 12.0,
+          "changed_at": "2026-12-01 08:28:14"
+        },
         {
           "old_price": null,
           "new_price": 15.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -20.0
     },
     {
       "id": 6914,
@@ -228997,9 +229197,9 @@
       "title": "Dimmi Chi Sei! (Playlink)",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 5.0,
-      "cash_price": 2.0,
-      "exchange_price": 2.0,
+      "current_price": 3.5,
+      "cash_price": 1.4,
+      "exchange_price": 1.9,
       "ecom_quantity": 9,
       "collection_quantity": 9,
       "out_of_stock_stores": [
@@ -229015,18 +229215,23 @@
       "url": "https://it.webuy.com/product-detail/?id=711719872566",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "711719872566",
       "price_history_30d": [
+        {
+          "old_price": 5.0,
+          "new_price": 3.5,
+          "changed_at": "2026-12-01 08:28:14"
+        },
         {
           "old_price": null,
           "new_price": 5.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -30.0
     },
     {
       "id": 6923,
@@ -229233,8 +229438,8 @@
       "current_price": 22.0,
       "cash_price": 8.0,
       "exchange_price": 12.0,
-      "ecom_quantity": 5,
-      "collection_quantity": 5,
+      "ecom_quantity": 4,
+      "collection_quantity": 4,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -229755,9 +229960,9 @@
       "title": "Disney Classic Games Collection: The Jungle Book, Aladdin & The Lion King",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 20.0,
-      "cash_price": 8.0,
-      "exchange_price": 11.0,
+      "current_price": 18.0,
+      "cash_price": 7.0,
+      "exchange_price": 9.0,
       "ecom_quantity": 5,
       "collection_quantity": 5,
       "out_of_stock_stores": [
@@ -229777,18 +229982,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5060760884598",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5060760884598",
       "price_history_30d": [
+        {
+          "old_price": 20.0,
+          "new_price": 18.0,
+          "changed_at": "2026-12-01 08:28:20"
+        },
         {
           "old_price": null,
           "new_price": 20.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -10.0
     },
     {
       "id": 7887,
@@ -230558,9 +230768,9 @@
       "title": "Doom Eternal (Senza DLC)",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 22.0,
-      "cash_price": 8.0,
-      "exchange_price": 12.0,
+      "current_price": 18.0,
+      "cash_price": 7.0,
+      "exchange_price": 9.0,
       "ecom_quantity": 11,
       "collection_quantity": 11,
       "out_of_stock_stores": [
@@ -230578,27 +230788,32 @@
       "url": "https://it.webuy.com/product-detail/?id=5055856426936",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5055856426936",
       "price_history_30d": [
+        {
+          "old_price": 22.0,
+          "new_price": 18.0,
+          "changed_at": "2026-12-01 08:28:20"
+        },
         {
           "old_price": null,
           "new_price": 22.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -18.18
     },
     {
       "id": 6942,
       "title": "Doom VFR (PSVR)",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 12.0,
-      "cash_price": 4.0,
-      "exchange_price": 6.0,
+      "current_price": 8.0,
+      "cash_price": 3.0,
+      "exchange_price": 4.0,
       "ecom_quantity": 10,
       "collection_quantity": 10,
       "out_of_stock_stores": [
@@ -230614,18 +230829,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5055856417552",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5055856417552",
       "price_history_30d": [
+        {
+          "old_price": 12.0,
+          "new_price": 8.0,
+          "changed_at": "2026-12-01 08:28:15"
+        },
         {
           "old_price": null,
           "new_price": 12.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -33.33
     },
     {
       "id": 7898,
@@ -231211,9 +231431,9 @@
       "title": "Dragon Quest Heroes: L'Albero del Mondo E Le Radici Del Male",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 12.0,
+      "current_price": 10.0,
       "cash_price": 4.0,
-      "exchange_price": 6.0,
+      "exchange_price": 5.0,
       "ecom_quantity": 7,
       "collection_quantity": 7,
       "out_of_stock_stores": [
@@ -231231,18 +231451,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5021290069367",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5021290069367",
       "price_history_30d": [
+        {
+          "old_price": 12.0,
+          "new_price": 10.0,
+          "changed_at": "2026-12-01 08:28:15"
+        },
         {
           "old_price": null,
           "new_price": 12.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -16.67
     },
     {
       "id": 6952,
@@ -231964,9 +232189,9 @@
       "title": "Dungeons 2",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 4.0,
-      "cash_price": 1.0,
-      "exchange_price": 1.6,
+      "current_price": 6.0,
+      "cash_price": 1.5,
+      "exchange_price": 2.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -231988,18 +232213,23 @@
       "url": "https://it.webuy.com/product-detail/?id=4260089416581",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-23",
       "image_url": null,
       "box_id": "4260089416581",
       "price_history_30d": [
+        {
+          "old_price": 4.0,
+          "new_price": 6.0,
+          "changed_at": "2026-12-01 08:28:15"
+        },
         {
           "old_price": null,
           "new_price": 4.0,
           "changed_at": "2026-11-04 19:20:56"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 50.0
     },
     {
       "id": 6965,
@@ -232800,9 +233030,9 @@
       "title": "Elden Ring Collector's Ed. w/Statua, Artbook e Steelbook (senza DLC)",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 195.0,
-      "cash_price": 78.0,
-      "exchange_price": 107.0,
+      "current_price": 200.0,
+      "cash_price": 80.0,
+      "exchange_price": 110.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -232824,18 +233054,23 @@
       "url": "https://it.webuy.com/product-detail/?id=3391892012262",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-29",
       "image_url": null,
       "box_id": "3391892012262",
       "price_history_30d": [
+        {
+          "old_price": 195.0,
+          "new_price": 200.0,
+          "changed_at": "2026-12-01 08:28:20"
+        },
         {
           "old_price": null,
           "new_price": 195.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 2.56
     },
     {
       "id": 6980,
@@ -232951,9 +233186,9 @@
       "title": "Elder Scrolls V: Skyrim Special Edition",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 20.0,
+      "current_price": 22.0,
       "cash_price": 8.0,
-      "exchange_price": 11.0,
+      "exchange_price": 12.0,
       "ecom_quantity": 9,
       "collection_quantity": 9,
       "out_of_stock_stores": [
@@ -232969,18 +233204,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5055856411536",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5055856411536",
       "price_history_30d": [
+        {
+          "old_price": 20.0,
+          "new_price": 22.0,
+          "changed_at": "2026-12-01 08:28:20"
+        },
         {
           "old_price": null,
           "new_price": 20.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 10.0
     },
     {
       "id": 7918,
@@ -233110,9 +233350,9 @@
       "title": "Elex II",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 12.0,
-      "cash_price": 4.0,
-      "exchange_price": 6.0,
+      "current_price": 15.0,
+      "cash_price": 6.0,
+      "exchange_price": 8.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -233134,18 +233374,23 @@
       "url": "https://it.webuy.com/product-detail/?id=9120080077097",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-28",
       "image_url": null,
       "box_id": "9120080077097",
       "price_history_30d": [
+        {
+          "old_price": 12.0,
+          "new_price": 15.0,
+          "changed_at": "2026-12-01 08:28:20"
+        },
         {
           "old_price": null,
           "new_price": 12.0,
           "changed_at": "2026-11-04 13:57:53"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 25.0
     },
     {
       "id": 6986,
@@ -234222,9 +234467,9 @@
       "title": "F1 2020",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 18.0,
-      "cash_price": 7.0,
-      "exchange_price": 9.0,
+      "current_price": 15.0,
+      "cash_price": 6.0,
+      "exchange_price": 8.0,
       "ecom_quantity": 26,
       "collection_quantity": 26,
       "out_of_stock_stores": [
@@ -234238,27 +234483,32 @@
       "url": "https://it.webuy.com/product-detail/?id=4020628722432",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "4020628722432",
       "price_history_30d": [
+        {
+          "old_price": 18.0,
+          "new_price": 15.0,
+          "changed_at": "2026-12-01 08:28:20"
+        },
         {
           "old_price": null,
           "new_price": 18.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -16.67
     },
     {
       "id": 7004,
       "title": "F1 2021",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 12.0,
-      "cash_price": 4.0,
-      "exchange_price": 6.0,
+      "current_price": 15.0,
+      "cash_price": 6.0,
+      "exchange_price": 8.0,
       "ecom_quantity": 12,
       "collection_quantity": 12,
       "out_of_stock_stores": [
@@ -234273,27 +234523,32 @@
       "url": "https://it.webuy.com/product-detail/?id=5035225124823",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5035225124823",
       "price_history_30d": [
+        {
+          "old_price": 12.0,
+          "new_price": 15.0,
+          "changed_at": "2026-12-01 08:28:20"
+        },
         {
           "old_price": null,
           "new_price": 12.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 25.0
     },
     {
       "id": 7005,
       "title": "F1 22",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 20.0,
-      "cash_price": 8.0,
-      "exchange_price": 11.0,
+      "current_price": 15.0,
+      "cash_price": 6.0,
+      "exchange_price": 8.0,
       "ecom_quantity": 27,
       "collection_quantity": 27,
       "out_of_stock_stores": [
@@ -234307,27 +234562,32 @@
       "url": "https://it.webuy.com/product-detail/?id=5030949124944",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5030949124944",
       "price_history_30d": [
+        {
+          "old_price": 20.0,
+          "new_price": 15.0,
+          "changed_at": "2026-12-01 08:28:20"
+        },
         {
           "old_price": null,
           "new_price": 20.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -25.0
     },
     {
       "id": 7006,
       "title": "F1 23",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 28.0,
-      "cash_price": 11.0,
-      "exchange_price": 15.0,
+      "current_price": 30.0,
+      "cash_price": 12.0,
+      "exchange_price": 16.0,
       "ecom_quantity": 3,
       "collection_quantity": 3,
       "out_of_stock_stores": [
@@ -234346,18 +234606,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5030940125162",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5030940125162",
       "price_history_30d": [
+        {
+          "old_price": 28.0,
+          "new_price": 30.0,
+          "changed_at": "2026-12-01 08:28:20"
+        },
         {
           "old_price": null,
           "new_price": 28.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 7.14
     },
     {
       "id": 7007,
@@ -235699,9 +235964,9 @@
       "title": "Farming Simulator 19 (Senza DLC)",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 5.0,
-      "cash_price": 2.0,
-      "exchange_price": 2.0,
+      "current_price": 8.0,
+      "cash_price": 3.0,
+      "exchange_price": 4.0,
       "ecom_quantity": 3,
       "collection_quantity": 3,
       "out_of_stock_stores": [
@@ -235720,18 +235985,23 @@
       "url": "https://it.webuy.com/product-detail/?id=3512899120235",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3512899120235",
       "price_history_30d": [
+        {
+          "old_price": 5.0,
+          "new_price": 8.0,
+          "changed_at": "2026-12-01 08:28:15"
+        },
         {
           "old_price": null,
           "new_price": 5.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 60.0
     },
     {
       "id": 7025,
@@ -235814,9 +236084,9 @@
       "title": "Farpoint (Game Only) PSVR",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 5.0,
-      "cash_price": 2.0,
-      "exchange_price": 2.0,
+      "current_price": 3.5,
+      "cash_price": 1.4,
+      "exchange_price": 1.9,
       "ecom_quantity": 23,
       "collection_quantity": 23,
       "out_of_stock_stores": [
@@ -235829,18 +236099,23 @@
       "url": "https://it.webuy.com/product-detail/?id=711719849056",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "711719849056",
       "price_history_30d": [
+        {
+          "old_price": 5.0,
+          "new_price": 3.5,
+          "changed_at": "2026-12-01 08:28:15"
+        },
         {
           "old_price": null,
           "new_price": 5.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -30.0
     },
     {
       "id": 7028,
@@ -235922,9 +236197,9 @@
       "title": "Fate/Extella Link",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 18.0,
-      "cash_price": 7.0,
-      "exchange_price": 9.0,
+      "current_price": 20.0,
+      "cash_price": 8.0,
+      "exchange_price": 11.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -235946,18 +236221,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5060540770141",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-19",
       "image_url": null,
       "box_id": "5060540770141",
       "price_history_30d": [
+        {
+          "old_price": 18.0,
+          "new_price": 20.0,
+          "changed_at": "2026-12-01 08:28:20"
+        },
         {
           "old_price": null,
           "new_price": 18.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 11.11
     },
     {
       "id": 7940,
@@ -236048,9 +236328,9 @@
       "title": "Fia European Truck Racing Championship",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 10.0,
+      "current_price": 12.0,
       "cash_price": 4.0,
-      "exchange_price": 5.0,
+      "exchange_price": 6.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -236072,18 +236352,23 @@
       "url": "https://it.webuy.com/product-detail/?id=3499550374513",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-05",
       "image_url": null,
       "box_id": "3499550374513",
       "price_history_30d": [
+        {
+          "old_price": 10.0,
+          "new_price": 12.0,
+          "changed_at": "2026-12-01 08:28:15"
+        },
         {
           "old_price": null,
           "new_price": 10.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 20.0
     },
     {
       "id": 7041,
@@ -236168,9 +236453,9 @@
       "title": "Final Fantasy VII Remake",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 18.0,
-      "cash_price": 7.0,
-      "exchange_price": 9.0,
+      "current_price": 15.0,
+      "cash_price": 6.0,
+      "exchange_price": 8.0,
       "ecom_quantity": 13,
       "collection_quantity": 13,
       "out_of_stock_stores": [
@@ -236185,18 +236470,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5021290084490",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5021290084490",
       "price_history_30d": [
+        {
+          "old_price": 18.0,
+          "new_price": 15.0,
+          "changed_at": "2026-12-01 08:28:20"
+        },
         {
           "old_price": null,
           "new_price": 18.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -16.67
     },
     {
       "id": 7044,
@@ -236279,9 +236569,9 @@
       "title": "Final Fantasy XII - The Zodiac Age",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 15.0,
-      "cash_price": 6.0,
-      "exchange_price": 8.0,
+      "current_price": 12.0,
+      "cash_price": 4.0,
+      "exchange_price": 6.0,
       "ecom_quantity": 17,
       "collection_quantity": 17,
       "out_of_stock_stores": [
@@ -236295,18 +236585,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5021290074354",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5021290074354",
       "price_history_30d": [
+        {
+          "old_price": 15.0,
+          "new_price": 12.0,
+          "changed_at": "2026-12-01 08:28:15"
+        },
         {
           "old_price": null,
           "new_price": 15.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -20.0
     },
     {
       "id": 7047,
@@ -236746,9 +237041,9 @@
       "title": "Five Nights at Freddy's: Into the Pit",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 25.0,
-      "cash_price": 10.0,
-      "exchange_price": 13.0,
+      "current_price": 28.0,
+      "cash_price": 11.0,
+      "exchange_price": 15.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -236770,27 +237065,32 @@
       "url": "https://it.webuy.com/product-detail/?id=5056635613554",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-29",
       "image_url": null,
       "box_id": "5056635613554",
       "price_history_30d": [
+        {
+          "old_price": 25.0,
+          "new_price": 28.0,
+          "changed_at": "2026-12-01 08:28:20"
+        },
         {
           "old_price": null,
           "new_price": 25.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 12.0
     },
     {
       "id": 7056,
       "title": "Five Nights at Freddy's: Security Breach",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 28.0,
-      "cash_price": 11.0,
-      "exchange_price": 15.0,
+      "current_price": 30.0,
+      "cash_price": 12.0,
+      "exchange_price": 16.0,
       "ecom_quantity": 2,
       "collection_quantity": 2,
       "out_of_stock_stores": [
@@ -236810,18 +237110,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5016488138819",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5016488138819",
       "price_history_30d": [
+        {
+          "old_price": 28.0,
+          "new_price": 30.0,
+          "changed_at": "2026-12-01 08:28:20"
+        },
         {
           "old_price": null,
           "new_price": 28.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 7.14
     },
     {
       "id": 7945,
@@ -237194,9 +237499,9 @@
       "title": "Frantics (Playlink)",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 8.0,
-      "cash_price": 3.0,
-      "exchange_price": 4.0,
+      "current_price": 5.0,
+      "cash_price": 2.0,
+      "exchange_price": 2.0,
       "ecom_quantity": 8,
       "collection_quantity": 8,
       "out_of_stock_stores": [
@@ -237212,18 +237517,23 @@
       "url": "https://it.webuy.com/product-detail/?id=711719375678",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "711719375678",
       "price_history_30d": [
+        {
+          "old_price": 8.0,
+          "new_price": 5.0,
+          "changed_at": "2026-12-01 08:28:15"
+        },
         {
           "old_price": null,
           "new_price": 8.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -37.5
     },
     {
       "id": 7060,
@@ -238034,9 +238344,9 @@
       "title": "Ghost Song",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 10.0,
+      "current_price": 12.0,
       "cash_price": 4.0,
-      "exchange_price": 5.0,
+      "exchange_price": 6.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -238058,18 +238368,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5056635602497",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-29",
       "image_url": null,
       "box_id": "5056635602497",
       "price_history_30d": [
+        {
+          "old_price": 10.0,
+          "new_price": 12.0,
+          "changed_at": "2026-12-01 08:28:15"
+        },
         {
           "old_price": null,
           "new_price": 10.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 20.0
     },
     {
       "id": 7065,
@@ -238389,9 +238704,9 @@
       "title": "Gigantosaurus: Il Gioco",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 8.0,
-      "cash_price": 3.0,
-      "exchange_price": 4.0,
+      "current_price": 10.0,
+      "cash_price": 4.0,
+      "exchange_price": 5.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -238413,18 +238728,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5060528032889",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-25",
       "image_url": null,
       "box_id": "5060528032889",
       "price_history_30d": [
+        {
+          "old_price": 8.0,
+          "new_price": 10.0,
+          "changed_at": "2026-12-01 08:28:15"
+        },
         {
           "old_price": null,
           "new_price": 8.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 25.0
     },
     {
       "id": 7074,
@@ -238637,9 +238957,9 @@
       "title": "God Of War (2018) Senza DLC",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 12.0,
-      "cash_price": 4.0,
-      "exchange_price": 6.0,
+      "current_price": 8.0,
+      "cash_price": 3.0,
+      "exchange_price": 4.0,
       "ecom_quantity": 50,
       "collection_quantity": 50,
       "out_of_stock_stores": [
@@ -238652,18 +238972,23 @@
       "url": "https://it.webuy.com/product-detail/?id=711719357971",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "711719357971",
       "price_history_30d": [
+        {
+          "old_price": 12.0,
+          "new_price": 8.0,
+          "changed_at": "2026-12-01 08:28:15"
+        },
         {
           "old_price": null,
           "new_price": 12.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -33.33
     },
     {
       "id": 7971,
@@ -238712,9 +239037,9 @@
       "title": "God of War 3 - Remastered",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 15.0,
-      "cash_price": 6.0,
-      "exchange_price": 8.0,
+      "current_price": 12.0,
+      "cash_price": 4.0,
+      "exchange_price": 6.0,
       "ecom_quantity": 49,
       "collection_quantity": 49,
       "out_of_stock_stores": [
@@ -238727,18 +239052,23 @@
       "url": "https://it.webuy.com/product-detail/?id=711719843238",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "711719843238",
       "price_history_30d": [
+        {
+          "old_price": 15.0,
+          "new_price": 12.0,
+          "changed_at": "2026-12-01 08:28:15"
+        },
         {
           "old_price": null,
           "new_price": 15.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -20.0
     },
     {
       "id": 7970,
@@ -238787,9 +239117,9 @@
       "title": "God of War Ragnarok (2 Disc)",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 30.0,
-      "cash_price": 12.0,
-      "exchange_price": 16.0,
+      "current_price": 25.0,
+      "cash_price": 10.0,
+      "exchange_price": 13.0,
       "ecom_quantity": 41,
       "collection_quantity": 41,
       "out_of_stock_stores": [
@@ -238804,18 +239134,23 @@
       "url": "https://it.webuy.com/product-detail/?id=711719410799",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "711719410799",
       "price_history_30d": [
+        {
+          "old_price": 30.0,
+          "new_price": 25.0,
+          "changed_at": "2026-12-01 08:28:20"
+        },
         {
           "old_price": null,
           "new_price": 30.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -16.67
     },
     {
       "id": 7972,
@@ -238946,9 +239281,9 @@
       "title": "Gran Turismo 7 (2 Disc) Senza DLC",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 38.0,
-      "cash_price": 15.0,
-      "exchange_price": 20.0,
+      "current_price": 32.0,
+      "cash_price": 12.0,
+      "exchange_price": 17.0,
       "ecom_quantity": 48,
       "collection_quantity": 48,
       "out_of_stock_stores": [
@@ -238961,18 +239296,23 @@
       "url": "https://it.webuy.com/product-detail/?id=711719763994",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "711719763994",
       "price_history_30d": [
+        {
+          "old_price": 38.0,
+          "new_price": 32.0,
+          "changed_at": "2026-12-01 08:28:20"
+        },
         {
           "old_price": null,
           "new_price": 38.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -15.79
     },
     {
       "id": 7082,
@@ -239216,9 +239556,9 @@
       "title": "Grand Theft Auto V",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 18.0,
-      "cash_price": 7.0,
-      "exchange_price": 9.0,
+      "current_price": 20.0,
+      "cash_price": 8.0,
+      "exchange_price": 11.0,
       "ecom_quantity": 50,
       "collection_quantity": 50,
       "out_of_stock_stores": [
@@ -239232,27 +239572,32 @@
       "url": "https://it.webuy.com/product-detail/?id=5026555417020",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5026555417020",
       "price_history_30d": [
+        {
+          "old_price": 18.0,
+          "new_price": 20.0,
+          "changed_at": "2026-12-01 08:28:20"
+        },
         {
           "old_price": null,
           "new_price": 18.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 11.11
     },
     {
       "id": 7086,
       "title": "Grand Theft Auto: The Trilogy - Definitive Edition",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 25.0,
-      "cash_price": 10.0,
-      "exchange_price": 13.0,
+      "current_price": 28.0,
+      "cash_price": 11.0,
+      "exchange_price": 15.0,
       "ecom_quantity": 15,
       "collection_quantity": 15,
       "out_of_stock_stores": [
@@ -239269,27 +239614,32 @@
       "url": "https://it.webuy.com/product-detail/?id=5026555430838",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5026555430838",
       "price_history_30d": [
+        {
+          "old_price": 25.0,
+          "new_price": 28.0,
+          "changed_at": "2026-12-01 08:28:20"
+        },
         {
           "old_price": null,
           "new_price": 25.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 12.0
     },
     {
       "id": 7087,
       "title": "Gravel",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 10.0,
-      "cash_price": 4.0,
-      "exchange_price": 5.0,
+      "current_price": 8.0,
+      "cash_price": 3.0,
+      "exchange_price": 4.0,
       "ecom_quantity": 8,
       "collection_quantity": 8,
       "out_of_stock_stores": [
@@ -239306,18 +239656,23 @@
       "url": "https://it.webuy.com/product-detail/?id=8059617106782",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "8059617106782",
       "price_history_30d": [
+        {
+          "old_price": 10.0,
+          "new_price": 8.0,
+          "changed_at": "2026-12-01 08:28:15"
+        },
         {
           "old_price": null,
           "new_price": 10.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -20.0
     },
     {
       "id": 7088,
@@ -239407,9 +239762,9 @@
       "title": "Gravity Rush Remastered",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 42.0,
-      "cash_price": 24.0,
-      "exchange_price": 29.0,
+      "current_price": 45.0,
+      "cash_price": 26.0,
+      "exchange_price": 31.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -239431,18 +239786,23 @@
       "url": "https://it.webuy.com/product-detail/?id=711719879848",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-07",
       "image_url": null,
       "box_id": "711719879848",
       "price_history_30d": [
+        {
+          "old_price": 42.0,
+          "new_price": 45.0,
+          "changed_at": "2026-12-01 08:28:20"
+        },
         {
           "old_price": null,
           "new_price": 42.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 7.14
     },
     {
       "id": 7090,
@@ -239984,9 +240344,9 @@
       "title": "Gundam Versus",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 12.0,
-      "cash_price": 4.0,
-      "exchange_price": 6.0,
+      "current_price": 15.0,
+      "cash_price": 6.0,
+      "exchange_price": 8.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -240008,18 +240368,23 @@
       "url": "https://it.webuy.com/product-detail/?id=3391891994736",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-08",
       "image_url": null,
       "box_id": "3391891994736",
       "price_history_30d": [
+        {
+          "old_price": 12.0,
+          "new_price": 15.0,
+          "changed_at": "2026-12-01 08:28:20"
+        },
         {
           "old_price": null,
           "new_price": 12.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 25.0
     },
     {
       "id": 7093,
@@ -240108,9 +240473,9 @@
       "title": "Hades",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 30.0,
+      "current_price": 32.0,
       "cash_price": 12.0,
-      "exchange_price": 16.0,
+      "exchange_price": 17.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -240132,18 +240497,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5026555429115",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-24",
       "image_url": null,
       "box_id": "5026555429115",
       "price_history_30d": [
+        {
+          "old_price": 30.0,
+          "new_price": 32.0,
+          "changed_at": "2026-12-01 08:28:20"
+        },
         {
           "old_price": null,
           "new_price": 30.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 6.67
     },
     {
       "id": 7095,
@@ -240626,9 +240996,9 @@
       "title": "Hello Neighbor",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 18.0,
-      "cash_price": 7.0,
-      "exchange_price": 9.0,
+      "current_price": 15.0,
+      "cash_price": 6.0,
+      "exchange_price": 8.0,
       "ecom_quantity": 10,
       "collection_quantity": 10,
       "out_of_stock_stores": [
@@ -240643,18 +241013,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5060146465519",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5060146465519",
       "price_history_30d": [
+        {
+          "old_price": 18.0,
+          "new_price": 15.0,
+          "changed_at": "2026-12-01 08:28:20"
+        },
         {
           "old_price": null,
           "new_price": 18.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -16.67
     },
     {
       "id": 7104,
@@ -240970,9 +241345,9 @@
       "title": "Hitman La Prima Stagione - Day-One",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 28.0,
-      "cash_price": 11.0,
-      "exchange_price": 15.0,
+      "current_price": 25.0,
+      "cash_price": 10.0,
+      "exchange_price": 13.0,
       "ecom_quantity": 19,
       "collection_quantity": 19,
       "out_of_stock_stores": [
@@ -240985,18 +241360,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5021290075917",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5021290075917",
       "price_history_30d": [
+        {
+          "old_price": 28.0,
+          "new_price": 25.0,
+          "changed_at": "2026-12-01 08:28:20"
+        },
         {
           "old_price": null,
           "new_price": 28.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -10.71
     },
     {
       "id": 7112,
@@ -241076,9 +241456,9 @@
       "title": "Hollow Knight",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 32.0,
-      "cash_price": 12.0,
-      "exchange_price": 17.0,
+      "current_price": 35.0,
+      "cash_price": 14.0,
+      "exchange_price": 19.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -241100,18 +241480,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5060146467216",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-14",
       "image_url": null,
       "box_id": "5060146467216",
       "price_history_30d": [
+        {
+          "old_price": 32.0,
+          "new_price": 35.0,
+          "changed_at": "2026-12-01 08:28:20"
+        },
         {
           "old_price": null,
           "new_price": 32.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 9.38
     },
     {
       "id": 7995,
@@ -241234,9 +241619,9 @@
       "title": "Horizon Forbidden West (2 Disc) Senza DLC",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 25.0,
-      "cash_price": 10.0,
-      "exchange_price": 13.0,
+      "current_price": 22.0,
+      "cash_price": 8.0,
+      "exchange_price": 12.0,
       "ecom_quantity": 21,
       "collection_quantity": 21,
       "out_of_stock_stores": [
@@ -241249,27 +241634,32 @@
       "url": "https://it.webuy.com/product-detail/?id=711719718390",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "711719718390",
       "price_history_30d": [
+        {
+          "old_price": 25.0,
+          "new_price": 22.0,
+          "changed_at": "2026-12-01 08:28:21"
+        },
         {
           "old_price": null,
           "new_price": 25.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -12.0
     },
     {
       "id": 7117,
       "title": "Horizon Zero Dawn - Complete Edition",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 10.0,
-      "cash_price": 4.0,
-      "exchange_price": 5.0,
+      "current_price": 6.0,
+      "cash_price": 2.0,
+      "exchange_price": 3.0,
       "ecom_quantity": 50,
       "collection_quantity": 50,
       "out_of_stock_stores": [
@@ -241282,18 +241672,23 @@
       "url": "https://it.webuy.com/product-detail/?id=711719959564",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "711719959564",
       "price_history_30d": [
+        {
+          "old_price": 10.0,
+          "new_price": 6.0,
+          "changed_at": "2026-12-01 08:28:15"
+        },
         {
           "old_price": null,
           "new_price": 10.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -40.0
     },
     {
       "id": 7118,
@@ -241716,6 +242111,7 @@
         "IT Ecommerce",
         "Reggio Emilia San Pietro",
         "Parma Repubblica",
+        "Gran Roma",
         "La Romanina",
         "The Wow Side",
         "Le Corti Venete",
@@ -241823,9 +242219,9 @@
       "title": "Hunting Simulator 2",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 10.0,
+      "current_price": 12.0,
       "cash_price": 4.0,
-      "exchange_price": 5.0,
+      "exchange_price": 6.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -241847,18 +242243,23 @@
       "url": "https://it.webuy.com/product-detail/?id=3665962001204",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-17",
       "image_url": null,
       "box_id": "3665962001204",
       "price_history_30d": [
+        {
+          "old_price": 10.0,
+          "new_price": 12.0,
+          "changed_at": "2026-12-01 08:28:15"
+        },
         {
           "old_price": null,
           "new_price": 10.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 20.0
     },
     {
       "id": 7126,
@@ -243080,9 +243481,9 @@
       "title": "Jump Force (Senza DLC) Offline",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 18.0,
-      "cash_price": 7.0,
-      "exchange_price": 9.0,
+      "current_price": 15.0,
+      "cash_price": 6.0,
+      "exchange_price": 8.0,
       "ecom_quantity": 32,
       "collection_quantity": 32,
       "out_of_stock_stores": [
@@ -243096,18 +243497,23 @@
       "url": "https://it.webuy.com/product-detail/?id=3391892000429",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3391892000429",
       "price_history_30d": [
+        {
+          "old_price": 18.0,
+          "new_price": 15.0,
+          "changed_at": "2026-12-01 08:28:21"
+        },
         {
           "old_price": null,
           "new_price": 18.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -16.67
     },
     {
       "id": 7148,
@@ -243218,9 +243624,9 @@
       "title": "Just Cause 4",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 6.0,
-      "cash_price": 2.0,
-      "exchange_price": 3.0,
+      "current_price": 4.0,
+      "cash_price": 1.6,
+      "exchange_price": 2.0,
       "ecom_quantity": 14,
       "collection_quantity": 14,
       "out_of_stock_stores": [
@@ -243236,18 +243642,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5021290082014",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5021290082014",
       "price_history_30d": [
+        {
+          "old_price": 6.0,
+          "new_price": 4.0,
+          "changed_at": "2026-12-01 08:28:16"
+        },
         {
           "old_price": null,
           "new_price": 6.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -33.33
     },
     {
       "id": 7152,
@@ -243404,9 +243815,9 @@
       "title": "Just Dance 2018",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 10.0,
-      "cash_price": 4.0,
-      "exchange_price": 5.0,
+      "current_price": 8.0,
+      "cash_price": 3.0,
+      "exchange_price": 4.0,
       "ecom_quantity": 11,
       "collection_quantity": 11,
       "out_of_stock_stores": [
@@ -243422,18 +243833,23 @@
       "url": "https://it.webuy.com/product-detail/?id=3307216017523",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3307216017523",
       "price_history_30d": [
+        {
+          "old_price": 10.0,
+          "new_price": 8.0,
+          "changed_at": "2026-12-01 08:28:16"
+        },
         {
           "old_price": null,
           "new_price": 10.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -20.0
     },
     {
       "id": 7157,
@@ -244735,9 +245151,9 @@
       "title": "Kromaia Omega",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 5.0,
-      "cash_price": 2.0,
-      "exchange_price": 2.0,
+      "current_price": 8.0,
+      "cash_price": 3.0,
+      "exchange_price": 4.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -244759,18 +245175,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5060102954309",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-15",
       "image_url": null,
       "box_id": "5060102954309",
       "price_history_30d": [
+        {
+          "old_price": 5.0,
+          "new_price": 8.0,
+          "changed_at": "2026-12-01 08:28:16"
+        },
         {
           "old_price": null,
           "new_price": 5.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 60.0
     },
     {
       "id": 8026,
@@ -244900,9 +245321,9 @@
       "title": "L.A. Noire",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 30.0,
-      "cash_price": 12.0,
-      "exchange_price": 16.0,
+      "current_price": 25.0,
+      "cash_price": 10.0,
+      "exchange_price": 13.0,
       "ecom_quantity": 9,
       "collection_quantity": 9,
       "out_of_stock_stores": [
@@ -244919,18 +245340,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5026555423779",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5026555423779",
       "price_history_30d": [
+        {
+          "old_price": 30.0,
+          "new_price": 25.0,
+          "changed_at": "2026-12-01 08:28:21"
+        },
         {
           "old_price": null,
           "new_price": 30.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -16.67
     },
     {
       "id": 7180,
@@ -245127,9 +245553,9 @@
       "title": "LEGO Gli Incredibili (No Minifig)",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 12.0,
+      "current_price": 10.0,
       "cash_price": 4.0,
-      "exchange_price": 6.0,
+      "exchange_price": 5.0,
       "ecom_quantity": 14,
       "collection_quantity": 14,
       "out_of_stock_stores": [
@@ -245142,27 +245568,32 @@
       "url": "https://it.webuy.com/product-detail/?id=5051891156579",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5051891156579",
       "price_history_30d": [
+        {
+          "old_price": 12.0,
+          "new_price": 10.0,
+          "changed_at": "2026-12-01 08:28:16"
+        },
         {
           "old_price": null,
           "new_price": 12.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -16.67
     },
     {
       "id": 7202,
       "title": "LEGO Hobbit",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 18.0,
-      "cash_price": 7.0,
-      "exchange_price": 9.0,
+      "current_price": 20.0,
+      "cash_price": 8.0,
+      "exchange_price": 11.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -245184,18 +245615,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5051891111851",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-19",
       "image_url": null,
       "box_id": "5051891111851",
       "price_history_30d": [
+        {
+          "old_price": 18.0,
+          "new_price": 20.0,
+          "changed_at": "2026-12-01 08:28:21"
+        },
         {
           "old_price": null,
           "new_price": 18.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 11.11
     },
     {
       "id": 7203,
@@ -245382,9 +245818,9 @@
       "title": "LEGO Star Wars: La Saga Degli Skywalker",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 22.0,
+      "current_price": 20.0,
       "cash_price": 8.0,
-      "exchange_price": 12.0,
+      "exchange_price": 11.0,
       "ecom_quantity": 9,
       "collection_quantity": 9,
       "out_of_stock_stores": [
@@ -245401,18 +245837,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5051891185951",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5051891185951",
       "price_history_30d": [
+        {
+          "old_price": 22.0,
+          "new_price": 20.0,
+          "changed_at": "2026-12-01 08:28:21"
+        },
         {
           "old_price": null,
           "new_price": 22.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -9.09
     },
     {
       "id": 7182,
@@ -245459,9 +245900,9 @@
       "title": "Labyrinth of Galleria: The Moon Society",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 12.0,
-      "cash_price": 4.0,
-      "exchange_price": 6.0,
+      "current_price": 15.0,
+      "cash_price": 6.0,
+      "exchange_price": 8.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -245483,18 +245924,23 @@
       "url": "https://it.webuy.com/product-detail/?id=810023039853",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-21",
       "image_url": null,
       "box_id": "810023039853",
       "price_history_30d": [
+        {
+          "old_price": 12.0,
+          "new_price": 15.0,
+          "changed_at": "2026-12-01 08:28:21"
+        },
         {
           "old_price": null,
           "new_price": 12.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 25.0
     },
     {
       "id": 8028,
@@ -246655,9 +247101,9 @@
       "title": "Lego Ninjago Il Film Videogame",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 10.0,
-      "cash_price": 4.0,
-      "exchange_price": 5.0,
+      "current_price": 8.0,
+      "cash_price": 3.0,
+      "exchange_price": 4.0,
       "ecom_quantity": 17,
       "collection_quantity": 17,
       "out_of_stock_stores": [
@@ -246671,18 +247117,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5051891152717",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5051891152717",
       "price_history_30d": [
+        {
+          "old_price": 10.0,
+          "new_price": 8.0,
+          "changed_at": "2026-12-01 08:28:16"
+        },
         {
           "old_price": null,
           "new_price": 10.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -20.0
     },
     {
       "id": 7211,
@@ -247204,9 +247655,9 @@
       "title": "Life is Strange 2 (Senza DLC)",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 20.0,
-      "cash_price": 8.0,
-      "exchange_price": 11.0,
+      "current_price": 18.0,
+      "cash_price": 7.0,
+      "exchange_price": 9.0,
       "ecom_quantity": 14,
       "collection_quantity": 14,
       "out_of_stock_stores": [
@@ -247220,18 +247671,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5021290086104",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5021290086104",
       "price_history_30d": [
+        {
+          "old_price": 20.0,
+          "new_price": 18.0,
+          "changed_at": "2026-12-01 08:28:21"
+        },
         {
           "old_price": null,
           "new_price": 20.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -10.0
     },
     {
       "id": 7222,
@@ -247496,9 +247952,9 @@
       "title": "Little Nightmares 2",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 22.0,
-      "cash_price": 8.0,
-      "exchange_price": 12.0,
+      "current_price": 18.0,
+      "cash_price": 7.0,
+      "exchange_price": 9.0,
       "ecom_quantity": 11,
       "collection_quantity": 11,
       "out_of_stock_stores": [
@@ -247514,18 +247970,23 @@
       "url": "https://it.webuy.com/product-detail/?id=3391892010329",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3391892010329",
       "price_history_30d": [
+        {
+          "old_price": 22.0,
+          "new_price": 18.0,
+          "changed_at": "2026-12-01 08:28:21"
+        },
         {
           "old_price": null,
           "new_price": 22.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -18.18
     },
     {
       "id": 7229,
@@ -247813,9 +248274,9 @@
       "title": "Lost Child, The",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 10.0,
+      "current_price": 12.0,
       "cash_price": 4.0,
-      "exchange_price": 5.0,
+      "exchange_price": 6.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -247837,18 +248298,23 @@
       "url": "https://it.webuy.com/product-detail/?id=810023030164",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-21",
       "image_url": null,
       "box_id": "810023030164",
       "price_history_30d": [
+        {
+          "old_price": 10.0,
+          "new_price": 12.0,
+          "changed_at": "2026-12-01 08:28:16"
+        },
         {
           "old_price": null,
           "new_price": 10.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 20.0
     },
     {
       "id": 7235,
@@ -248102,9 +248568,9 @@
       "title": "MX vs ATV: All Out",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 5.0,
-      "cash_price": 2.0,
-      "exchange_price": 2.0,
+      "current_price": 8.0,
+      "cash_price": 3.0,
+      "exchange_price": 4.0,
       "ecom_quantity": 2,
       "collection_quantity": 2,
       "out_of_stock_stores": [
@@ -248124,18 +248590,23 @@
       "url": "https://it.webuy.com/product-detail/?id=9120080071514",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "9120080071514",
       "price_history_30d": [
+        {
+          "old_price": 5.0,
+          "new_price": 8.0,
+          "changed_at": "2026-12-01 08:28:16"
+        },
         {
           "old_price": null,
           "new_price": 5.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 60.0
     },
     {
       "id": 7311,
@@ -248788,9 +249259,9 @@
       "title": "Madden NFL 23",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 8.0,
+      "current_price": 10.0,
       "cash_price": 2.0,
-      "exchange_price": 3.0,
+      "exchange_price": 4.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -248812,18 +249283,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5035224124251",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-07",
       "image_url": null,
       "box_id": "5035224124251",
       "price_history_30d": [
+        {
+          "old_price": 8.0,
+          "new_price": 10.0,
+          "changed_at": "2026-12-01 08:28:16"
+        },
         {
           "old_price": null,
           "new_price": 8.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 25.0
     },
     {
       "id": 8056,
@@ -248872,9 +249348,9 @@
       "title": "Madden NFL 25",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 10.0,
+      "current_price": 12.0,
       "cash_price": 4.0,
-      "exchange_price": 5.0,
+      "exchange_price": 6.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -248896,18 +249372,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5030941111324",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-22",
       "image_url": null,
       "box_id": "5030941111324",
       "price_history_30d": [
+        {
+          "old_price": 10.0,
+          "new_price": 12.0,
+          "changed_at": "2026-12-01 08:28:16"
+        },
         {
           "old_price": null,
           "new_price": 10.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 20.0
     },
     {
       "id": 8058,
@@ -248997,9 +249478,9 @@
       "title": "Mafia III/3",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 10.0,
-      "cash_price": 4.0,
-      "exchange_price": 5.0,
+      "current_price": 8.0,
+      "cash_price": 3.0,
+      "exchange_price": 4.0,
       "ecom_quantity": 31,
       "collection_quantity": 31,
       "out_of_stock_stores": [
@@ -249014,18 +249495,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5026555421683",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5026555421683",
       "price_history_30d": [
+        {
+          "old_price": 10.0,
+          "new_price": 8.0,
+          "changed_at": "2026-12-01 08:28:16"
+        },
         {
           "old_price": null,
           "new_price": 10.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -20.0
     },
     {
       "id": 7245,
@@ -249500,9 +249986,9 @@
       "title": "Mass Effect: Legendary Edition (2 Disc)",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 45.0,
-      "cash_price": 18.0,
-      "exchange_price": 24.0,
+      "current_price": 58.0,
+      "cash_price": 23.0,
+      "exchange_price": 31.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -249524,18 +250010,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5035226123931",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-07",
       "image_url": null,
       "box_id": "5035226123931",
       "price_history_30d": [
+        {
+          "old_price": 45.0,
+          "new_price": 58.0,
+          "changed_at": "2026-12-01 08:28:21"
+        },
         {
           "old_price": null,
           "new_price": 45.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 28.89
     },
     {
       "id": 7252,
@@ -249583,9 +250074,9 @@
       "title": "Mato Anomalies",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 6.0,
-      "cash_price": 2.0,
-      "exchange_price": 3.0,
+      "current_price": 8.0,
+      "cash_price": 3.0,
+      "exchange_price": 4.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -249607,18 +250098,23 @@
       "url": "https://it.webuy.com/product-detail/?id=4020628617745",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-26",
       "image_url": null,
       "box_id": "4020628617745",
       "price_history_30d": [
+        {
+          "old_price": 6.0,
+          "new_price": 8.0,
+          "changed_at": "2026-12-01 08:28:16"
+        },
         {
           "old_price": null,
           "new_price": 6.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 33.33
     },
     {
       "id": 8064,
@@ -249975,9 +250471,9 @@
       "title": "Metal Gear Solid V: The Phantom Pain",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 10.0,
-      "cash_price": 4.0,
-      "exchange_price": 5.0,
+      "current_price": 8.0,
+      "cash_price": 3.0,
+      "exchange_price": 4.0,
       "ecom_quantity": 21,
       "collection_quantity": 21,
       "out_of_stock_stores": [
@@ -249991,18 +250487,23 @@
       "url": "https://it.webuy.com/product-detail/?id=4012927100387",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "4012927100387",
       "price_history_30d": [
+        {
+          "old_price": 10.0,
+          "new_price": 8.0,
+          "changed_at": "2026-12-01 08:28:16"
+        },
         {
           "old_price": null,
           "new_price": 10.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -20.0
     },
     {
       "id": 7259,
@@ -250129,9 +250630,9 @@
       "title": "Metro Exodus (Senza DLC)",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 10.0,
+      "current_price": 12.0,
       "cash_price": 4.0,
-      "exchange_price": 5.0,
+      "exchange_price": 6.0,
       "ecom_quantity": 4,
       "collection_quantity": 4,
       "out_of_stock_stores": [
@@ -250150,18 +250651,23 @@
       "url": "https://it.webuy.com/product-detail/?id=4020628779634",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "4020628779634",
       "price_history_30d": [
+        {
+          "old_price": 10.0,
+          "new_price": 12.0,
+          "changed_at": "2026-12-01 08:28:16"
+        },
         {
           "old_price": null,
           "new_price": 10.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 20.0
     },
     {
       "id": 7261,
@@ -250204,9 +250710,9 @@
       "title": "Mia Amica Peppa Pig, La",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 15.0,
-      "cash_price": 6.0,
-      "exchange_price": 8.0,
+      "current_price": 18.0,
+      "cash_price": 7.0,
+      "exchange_price": 9.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -250228,18 +250734,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5060528035781",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-11",
       "image_url": null,
       "box_id": "5060528035781",
       "price_history_30d": [
+        {
+          "old_price": 15.0,
+          "new_price": 18.0,
+          "changed_at": "2026-12-01 08:28:21"
+        },
         {
           "old_price": null,
           "new_price": 15.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 20.0
     },
     {
       "id": 8071,
@@ -250478,9 +250989,9 @@
       "title": "Minecraft Dungeons: Hero Edition",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 20.0,
-      "cash_price": 8.0,
-      "exchange_price": 11.0,
+      "current_price": 15.0,
+      "cash_price": 6.0,
+      "exchange_price": 8.0,
       "ecom_quantity": 17,
       "collection_quantity": 17,
       "out_of_stock_stores": [
@@ -250496,18 +251007,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5060760880675",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5060760880675",
       "price_history_30d": [
+        {
+          "old_price": 20.0,
+          "new_price": 15.0,
+          "changed_at": "2026-12-01 08:28:21"
+        },
         {
           "old_price": null,
           "new_price": 20.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -25.0
     },
     {
       "id": 7268,
@@ -250593,9 +251109,9 @@
       "title": "Minecraft Story Mode - Stagioni 2",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 28.0,
-      "cash_price": 11.0,
-      "exchange_price": 15.0,
+      "current_price": 30.0,
+      "cash_price": 12.0,
+      "exchange_price": 16.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -250617,18 +251133,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5060146464673",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-07",
       "image_url": null,
       "box_id": "5060146464673",
       "price_history_30d": [
+        {
+          "old_price": 28.0,
+          "new_price": 30.0,
+          "changed_at": "2026-12-01 08:28:21"
+        },
         {
           "old_price": null,
           "new_price": 28.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 7.14
     },
     {
       "id": 8073,
@@ -250800,9 +251321,9 @@
       "title": "Mirror's Edge Catalyst",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 10.0,
-      "cash_price": 4.0,
-      "exchange_price": 5.0,
+      "current_price": 6.0,
+      "cash_price": 2.0,
+      "exchange_price": 3.0,
       "ecom_quantity": 15,
       "collection_quantity": 15,
       "out_of_stock_stores": [
@@ -250816,18 +251337,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5030948116353",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5030948116353",
       "price_history_30d": [
+        {
+          "old_price": 10.0,
+          "new_price": 6.0,
+          "changed_at": "2026-12-01 08:28:16"
+        },
         {
           "old_price": null,
           "new_price": 10.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -40.0
     },
     {
       "id": 8075,
@@ -250958,9 +251484,9 @@
       "title": "Monopoly: Family Fun Pack",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 8.0,
-      "cash_price": 3.0,
-      "exchange_price": 4.0,
+      "current_price": 10.0,
+      "cash_price": 4.0,
+      "exchange_price": 5.0,
       "ecom_quantity": 1,
       "collection_quantity": 1,
       "out_of_stock_stores": [
@@ -250981,18 +251507,23 @@
       "url": "https://it.webuy.com/product-detail/?id=3307215802083",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3307215802083",
       "price_history_30d": [
+        {
+          "old_price": 8.0,
+          "new_price": 10.0,
+          "changed_at": "2026-12-01 08:28:16"
+        },
         {
           "old_price": null,
           "new_price": 8.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 25.0
     },
     {
       "id": 7276,
@@ -251278,9 +251809,9 @@
       "title": "Monster Hunter World: Iceborne",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 15.0,
-      "cash_price": 6.0,
-      "exchange_price": 8.0,
+      "current_price": 12.0,
+      "cash_price": 4.0,
+      "exchange_price": 6.0,
       "ecom_quantity": 10,
       "collection_quantity": 10,
       "out_of_stock_stores": [
@@ -251296,18 +251827,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5055060949368",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5055060949368",
       "price_history_30d": [
+        {
+          "old_price": 15.0,
+          "new_price": 12.0,
+          "changed_at": "2026-12-01 08:28:16"
+        },
         {
           "old_price": null,
           "new_price": 15.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -20.0
     },
     {
       "id": 7283,
@@ -251474,9 +252010,9 @@
       "title": "Monster Truck Championship",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 8.0,
-      "cash_price": 3.0,
-      "exchange_price": 4.0,
+      "current_price": 10.0,
+      "cash_price": 4.0,
+      "exchange_price": 5.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -251498,27 +252034,32 @@
       "url": "https://it.webuy.com/product-detail/?id=3665962000238",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-21",
       "image_url": null,
       "box_id": "3665962000238",
       "price_history_30d": [
+        {
+          "old_price": 8.0,
+          "new_price": 10.0,
+          "changed_at": "2026-12-01 08:28:16"
+        },
         {
           "old_price": null,
           "new_price": 8.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 25.0
     },
     {
       "id": 8081,
       "title": "Moonlighter",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 15.0,
-      "cash_price": 6.0,
-      "exchange_price": 8.0,
+      "current_price": 18.0,
+      "cash_price": 7.0,
+      "exchange_price": 9.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -251540,18 +252081,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5060264372430",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-12",
       "image_url": null,
       "box_id": "5060264372430",
       "price_history_30d": [
+        {
+          "old_price": 15.0,
+          "new_price": 18.0,
+          "changed_at": "2026-12-01 08:28:21"
+        },
         {
           "old_price": null,
           "new_price": 15.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 20.0
     },
     {
       "id": 8082,
@@ -251675,9 +252221,9 @@
       "title": "Mortal Kombat 11 Ultimate",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 22.0,
+      "current_price": 20.0,
       "cash_price": 8.0,
-      "exchange_price": 12.0,
+      "exchange_price": 11.0,
       "ecom_quantity": 7,
       "collection_quantity": 7,
       "out_of_stock_stores": [
@@ -251695,27 +252241,32 @@
       "url": "https://it.webuy.com/product-detail/?id=5051891179516",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5051891179516",
       "price_history_30d": [
+        {
+          "old_price": 22.0,
+          "new_price": 20.0,
+          "changed_at": "2026-12-01 08:28:21"
+        },
         {
           "old_price": null,
           "new_price": 22.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -9.09
     },
     {
       "id": 7287,
       "title": "Mortal Kombat X",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 10.0,
-      "cash_price": 4.0,
-      "exchange_price": 5.0,
+      "current_price": 8.0,
+      "cash_price": 3.0,
+      "exchange_price": 4.0,
       "ecom_quantity": 26,
       "collection_quantity": 26,
       "out_of_stock_stores": [
@@ -251728,18 +252279,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5051891126541",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5051891126541",
       "price_history_30d": [
+        {
+          "old_price": 10.0,
+          "new_price": 8.0,
+          "changed_at": "2026-12-01 08:28:16"
+        },
         {
           "old_price": null,
           "new_price": 10.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -20.0
     },
     {
       "id": 8084,
@@ -251861,9 +252417,9 @@
       "title": "Mortal Shell: Complete Edition GOTY",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 25.0,
-      "cash_price": 10.0,
-      "exchange_price": 13.0,
+      "current_price": 28.0,
+      "cash_price": 11.0,
+      "exchange_price": 15.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -251885,18 +252441,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5055957703394",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-29",
       "image_url": null,
       "box_id": "5055957703394",
       "price_history_30d": [
+        {
+          "old_price": 25.0,
+          "new_price": 28.0,
+          "changed_at": "2026-12-01 08:28:21"
+        },
         {
           "old_price": null,
           "new_price": 25.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 12.0
     },
     {
       "id": 7290,
@@ -252307,9 +252868,9 @@
       "title": "MotoGP 22",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 10.0,
+      "current_price": 12.0,
       "cash_price": 4.0,
-      "exchange_price": 5.0,
+      "exchange_price": 6.0,
       "ecom_quantity": 5,
       "collection_quantity": 5,
       "out_of_stock_stores": [
@@ -252326,18 +252887,23 @@
       "url": "https://it.webuy.com/product-detail/?id=8057168504842",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "8057168504842",
       "price_history_30d": [
+        {
+          "old_price": 10.0,
+          "new_price": 12.0,
+          "changed_at": "2026-12-01 08:28:16"
+        },
         {
           "old_price": null,
           "new_price": 10.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 20.0
     },
     {
       "id": 7302,
@@ -253223,9 +253789,9 @@
       "title": "NBA 2K15",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 5.0,
-      "cash_price": 1.3,
-      "exchange_price": 2.0,
+      "current_price": 3.5,
+      "cash_price": 0.9,
+      "exchange_price": 1.4,
       "ecom_quantity": 13,
       "collection_quantity": 13,
       "out_of_stock_stores": [
@@ -253241,18 +253807,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5026555417518",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5026555417518",
       "price_history_30d": [
+        {
+          "old_price": 5.0,
+          "new_price": 3.5,
+          "changed_at": "2026-12-01 08:28:16"
+        },
         {
           "old_price": null,
           "new_price": 5.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -30.0
     },
     {
       "id": 7333,
@@ -254127,9 +254698,9 @@
       "title": "Naruto Shippuden Ultimate Ninja Storm Trilogy",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 22.0,
-      "cash_price": 8.0,
-      "exchange_price": 12.0,
+      "current_price": 18.0,
+      "cash_price": 7.0,
+      "exchange_price": 9.0,
       "ecom_quantity": 9,
       "collection_quantity": 9,
       "out_of_stock_stores": [
@@ -254147,18 +254718,23 @@
       "url": "https://it.webuy.com/product-detail/?id=3391891996440",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3391891996440",
       "price_history_30d": [
+        {
+          "old_price": 22.0,
+          "new_price": 18.0,
+          "changed_at": "2026-12-01 08:28:21"
+        },
         {
           "old_price": null,
           "new_price": 22.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -18.18
     },
     {
       "id": 7323,
@@ -254319,9 +254895,9 @@
       "title": "Naruto to Boruto: Shinobi Striker",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 5.0,
-      "cash_price": 2.0,
-      "exchange_price": 2.0,
+      "current_price": 3.5,
+      "cash_price": 1.4,
+      "exchange_price": 1.9,
       "ecom_quantity": 9,
       "collection_quantity": 9,
       "out_of_stock_stores": [
@@ -254338,18 +254914,23 @@
       "url": "https://it.webuy.com/product-detail/?id=3391891996884",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3391891996884",
       "price_history_30d": [
+        {
+          "old_price": 5.0,
+          "new_price": 3.5,
+          "changed_at": "2026-12-01 08:28:16"
+        },
         {
           "old_price": null,
           "new_price": 5.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -30.0
     },
     {
       "id": 8094,
@@ -254479,9 +255060,9 @@
       "title": "Need For Speed (2015)",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 8.0,
-      "cash_price": 3.0,
-      "exchange_price": 4.0,
+      "current_price": 10.0,
+      "cash_price": 4.0,
+      "exchange_price": 5.0,
       "ecom_quantity": 20,
       "collection_quantity": 20,
       "out_of_stock_stores": [
@@ -254495,18 +255076,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5030946113736",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5030946113736",
       "price_history_30d": [
+        {
+          "old_price": 8.0,
+          "new_price": 10.0,
+          "changed_at": "2026-12-01 08:28:16"
+        },
         {
           "old_price": null,
           "new_price": 8.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 25.0
     },
     {
       "id": 7350,
@@ -254773,9 +255359,9 @@
       "title": "Neverwinter Nights Enhanced Edition",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 12.0,
-      "cash_price": 4.0,
-      "exchange_price": 6.0,
+      "current_price": 15.0,
+      "cash_price": 6.0,
+      "exchange_price": 8.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -254797,18 +255383,23 @@
       "url": "https://it.webuy.com/product-detail/?id=811949031365",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-14",
       "image_url": null,
       "box_id": "811949031365",
       "price_history_30d": [
+        {
+          "old_price": 12.0,
+          "new_price": 15.0,
+          "changed_at": "2026-12-01 08:28:21"
+        },
         {
           "old_price": null,
           "new_price": 12.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 25.0
     },
     {
       "id": 8097,
@@ -254979,9 +255570,9 @@
       "title": "Ni No Kuni II - Il Destino di un Regno",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 15.0,
-      "cash_price": 6.0,
-      "exchange_price": 8.0,
+      "current_price": 12.0,
+      "cash_price": 4.0,
+      "exchange_price": 6.0,
       "ecom_quantity": 11,
       "collection_quantity": 11,
       "out_of_stock_stores": [
@@ -254998,18 +255589,23 @@
       "url": "https://it.webuy.com/product-detail/?id=3391891995252",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3391891995252",
       "price_history_30d": [
+        {
+          "old_price": 15.0,
+          "new_price": 12.0,
+          "changed_at": "2026-12-01 08:28:16"
+        },
         {
           "old_price": null,
           "new_price": 15.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -20.0
     },
     {
       "id": 8102,
@@ -256895,9 +257491,9 @@
       "title": "Outward",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 15.0,
-      "cash_price": 6.0,
-      "exchange_price": 8.0,
+      "current_price": 18.0,
+      "cash_price": 7.0,
+      "exchange_price": 9.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -256919,27 +257515,32 @@
       "url": "https://it.webuy.com/product-detail/?id=4020628773977",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-18",
       "image_url": null,
       "box_id": "4020628773977",
       "price_history_30d": [
+        {
+          "old_price": 15.0,
+          "new_price": 18.0,
+          "changed_at": "2026-12-01 08:28:22"
+        },
         {
           "old_price": null,
           "new_price": 15.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 20.0
     },
     {
       "id": 7389,
       "title": "Overcooked",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 12.0,
-      "cash_price": 4.0,
-      "exchange_price": 6.0,
+      "current_price": 15.0,
+      "cash_price": 6.0,
+      "exchange_price": 8.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -256961,18 +257562,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5060236965738",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-15",
       "image_url": null,
       "box_id": "5060236965738",
       "price_history_30d": [
+        {
+          "old_price": 12.0,
+          "new_price": 15.0,
+          "changed_at": "2026-12-01 08:28:22"
+        },
         {
           "old_price": null,
           "new_price": 12.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 25.0
     },
     {
       "id": 7390,
@@ -257186,9 +257792,9 @@
       "title": "Owlboy",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 10.0,
+      "current_price": 12.0,
       "cash_price": 4.0,
-      "exchange_price": 5.0,
+      "exchange_price": 6.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -257210,27 +257816,32 @@
       "url": "https://it.webuy.com/product-detail/?id=8718591185618",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-18",
       "image_url": null,
       "box_id": "8718591185618",
       "price_history_30d": [
+        {
+          "old_price": 10.0,
+          "new_price": 12.0,
+          "changed_at": "2026-12-01 08:28:17"
+        },
         {
           "old_price": null,
           "new_price": 10.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 20.0
     },
     {
       "id": 7393,
       "title": "Oxide Room 104",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 8.0,
-      "cash_price": 3.0,
-      "exchange_price": 4.0,
+      "current_price": 10.0,
+      "cash_price": 4.0,
+      "exchange_price": 5.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -257252,18 +257863,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5060522098928",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-23",
       "image_url": null,
       "box_id": "5060522098928",
       "price_history_30d": [
+        {
+          "old_price": 8.0,
+          "new_price": 10.0,
+          "changed_at": "2026-12-01 08:28:17"
+        },
         {
           "old_price": null,
           "new_price": 8.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 25.0
     },
     {
       "id": 8139,
@@ -257802,9 +258418,9 @@
       "title": "Payday 2: The Big Score",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 12.0,
-      "cash_price": 4.0,
-      "exchange_price": 6.0,
+      "current_price": 15.0,
+      "cash_price": 6.0,
+      "exchange_price": 8.0,
       "ecom_quantity": 2,
       "collection_quantity": 2,
       "out_of_stock_stores": [
@@ -257824,18 +258440,23 @@
       "url": "https://it.webuy.com/product-detail/?id=8023171038049",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "8023171038049",
       "price_history_30d": [
+        {
+          "old_price": 12.0,
+          "new_price": 15.0,
+          "changed_at": "2026-12-01 08:28:22"
+        },
         {
           "old_price": null,
           "new_price": 12.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 25.0
     },
     {
       "id": 8134,
@@ -257967,9 +258588,9 @@
       "title": "Persona 3 Reload",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 38.0,
-      "cash_price": 15.0,
-      "exchange_price": 20.0,
+      "current_price": 40.0,
+      "cash_price": 16.0,
+      "exchange_price": 22.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -257991,18 +258612,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5055277052707",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-11",
       "image_url": null,
       "box_id": "5055277052707",
       "price_history_30d": [
+        {
+          "old_price": 38.0,
+          "new_price": 40.0,
+          "changed_at": "2026-12-01 08:28:22"
+        },
         {
           "old_price": null,
           "new_price": 38.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 5.26
     },
     {
       "id": 8136,
@@ -258889,9 +259515,9 @@
       "title": "Playstation VR Worlds (PSVR)",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 8.0,
-      "cash_price": 3.0,
-      "exchange_price": 4.0,
+      "current_price": 5.0,
+      "cash_price": 2.0,
+      "exchange_price": 2.0,
       "ecom_quantity": 21,
       "collection_quantity": 21,
       "out_of_stock_stores": [
@@ -258905,18 +259531,23 @@
       "url": "https://it.webuy.com/product-detail/?id=711719855057",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "711719855057",
       "price_history_30d": [
+        {
+          "old_price": 8.0,
+          "new_price": 5.0,
+          "changed_at": "2026-12-01 08:28:17"
+        },
         {
           "old_price": null,
           "new_price": 8.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -37.5
     },
     {
       "id": 8146,
@@ -258965,9 +259596,9 @@
       "title": "Poison Control",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 12.0,
-      "cash_price": 4.0,
-      "exchange_price": 6.0,
+      "current_price": 15.0,
+      "cash_price": 6.0,
+      "exchange_price": 8.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -258989,18 +259620,23 @@
       "url": "https://it.webuy.com/product-detail/?id=810023036845",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-15",
       "image_url": null,
       "box_id": "810023036845",
       "price_history_30d": [
+        {
+          "old_price": 12.0,
+          "new_price": 15.0,
+          "changed_at": "2026-12-01 08:28:22"
+        },
         {
           "old_price": null,
           "new_price": 12.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 25.0
     },
     {
       "id": 7416,
@@ -259486,9 +260122,9 @@
       "title": "Pro Evolution Soccer 2016",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 8.0,
-      "cash_price": 3.0,
-      "exchange_price": 4.0,
+      "current_price": 10.0,
+      "cash_price": 4.0,
+      "exchange_price": 5.0,
       "ecom_quantity": 8,
       "collection_quantity": 8,
       "out_of_stock_stores": [
@@ -259504,18 +260140,23 @@
       "url": "https://it.webuy.com/product-detail/?id=4012927101148",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "4012927101148",
       "price_history_30d": [
+        {
+          "old_price": 8.0,
+          "new_price": 10.0,
+          "changed_at": "2026-12-01 08:28:17"
+        },
         {
           "old_price": null,
           "new_price": 8.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 25.0
     },
     {
       "id": 7425,
@@ -259626,9 +260267,9 @@
       "title": "Pro Fishing Simulator",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 10.0,
+      "current_price": 12.0,
       "cash_price": 4.0,
-      "exchange_price": 5.0,
+      "exchange_price": 6.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -259650,18 +260291,23 @@
       "url": "https://it.webuy.com/product-detail/?id=3499550369700",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-30",
       "image_url": null,
       "box_id": "3499550369700",
       "price_history_30d": [
+        {
+          "old_price": 10.0,
+          "new_price": 12.0,
+          "changed_at": "2026-12-01 08:28:17"
+        },
         {
           "old_price": null,
           "new_price": 10.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 20.0
     },
     {
       "id": 8152,
@@ -259832,9 +260478,9 @@
       "title": "Project CARS",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 5.0,
-      "cash_price": 2.0,
-      "exchange_price": 2.0,
+      "current_price": 8.0,
+      "cash_price": 3.0,
+      "exchange_price": 4.0,
       "ecom_quantity": 9,
       "collection_quantity": 9,
       "out_of_stock_stores": [
@@ -259851,18 +260497,23 @@
       "url": "https://it.webuy.com/product-detail/?id=3391891981071",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3391891981071",
       "price_history_30d": [
+        {
+          "old_price": 5.0,
+          "new_price": 8.0,
+          "changed_at": "2026-12-01 08:28:17"
+        },
         {
           "old_price": null,
           "new_price": 5.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 60.0
     },
     {
       "id": 7431,
@@ -259904,9 +260555,9 @@
       "title": "Project Cars 3",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 20.0,
-      "cash_price": 8.0,
-      "exchange_price": 11.0,
+      "current_price": 18.0,
+      "cash_price": 7.0,
+      "exchange_price": 9.0,
       "ecom_quantity": 12,
       "collection_quantity": 12,
       "out_of_stock_stores": [
@@ -259922,18 +260573,23 @@
       "url": "https://it.webuy.com/product-detail/?id=3391892011722",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3391892011722",
       "price_history_30d": [
+        {
+          "old_price": 20.0,
+          "new_price": 18.0,
+          "changed_at": "2026-12-01 08:28:22"
+        },
         {
           "old_price": null,
           "new_price": 20.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -10.0
     },
     {
       "id": 7433,
@@ -260475,9 +261131,9 @@
       "title": "Quarry, The",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 25.0,
-      "cash_price": 10.0,
-      "exchange_price": 13.0,
+      "current_price": 20.0,
+      "cash_price": 8.0,
+      "exchange_price": 11.0,
       "ecom_quantity": 10,
       "collection_quantity": 10,
       "out_of_stock_stores": [
@@ -260493,18 +261149,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5026555432320",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5026555432320",
       "price_history_30d": [
+        {
+          "old_price": 25.0,
+          "new_price": 20.0,
+          "changed_at": "2026-12-01 08:28:22"
+        },
         {
           "old_price": null,
           "new_price": 25.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -20.0
     },
     {
       "id": 8163,
@@ -261026,9 +261687,9 @@
       "title": "Ratchet & Clank (2016)",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 8.0,
-      "cash_price": 3.0,
-      "exchange_price": 4.0,
+      "current_price": 5.0,
+      "cash_price": 2.0,
+      "exchange_price": 2.0,
       "ecom_quantity": 50,
       "collection_quantity": 50,
       "out_of_stock_stores": [
@@ -261041,18 +261702,23 @@
       "url": "https://it.webuy.com/product-detail/?id=0711719848134",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "0711719848134",
       "price_history_30d": [
+        {
+          "old_price": 8.0,
+          "new_price": 5.0,
+          "changed_at": "2026-12-01 08:28:17"
+        },
         {
           "old_price": null,
           "new_price": 8.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -37.5
     },
     {
       "id": 8168,
@@ -261346,9 +262012,9 @@
       "title": "Red Dead Redemption",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 40.0,
-      "cash_price": 16.0,
-      "exchange_price": 22.0,
+      "current_price": 35.0,
+      "cash_price": 14.0,
+      "exchange_price": 19.0,
       "ecom_quantity": 12,
       "collection_quantity": 12,
       "out_of_stock_stores": [
@@ -261365,18 +262031,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5026555435710",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5026555435710",
       "price_history_30d": [
+        {
+          "old_price": 40.0,
+          "new_price": 35.0,
+          "changed_at": "2026-12-01 08:28:22"
+        },
         {
           "old_price": null,
           "new_price": 40.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -12.5
     },
     {
       "id": 7450,
@@ -261790,9 +262461,9 @@
       "title": "Resident Evil 2",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 25.0,
-      "cash_price": 10.0,
-      "exchange_price": 13.0,
+      "current_price": 20.0,
+      "cash_price": 8.0,
+      "exchange_price": 11.0,
       "ecom_quantity": 47,
       "collection_quantity": 47,
       "out_of_stock_stores": [
@@ -261806,18 +262477,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5055060946121",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5055060946121",
       "price_history_30d": [
+        {
+          "old_price": 25.0,
+          "new_price": 20.0,
+          "changed_at": "2026-12-01 08:28:22"
+        },
         {
           "old_price": null,
           "new_price": 25.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -20.0
     },
     {
       "id": 7454,
@@ -262015,9 +262691,9 @@
       "title": "Resident Evil 6",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 25.0,
-      "cash_price": 10.0,
-      "exchange_price": 13.0,
+      "current_price": 20.0,
+      "cash_price": 8.0,
+      "exchange_price": 11.0,
       "ecom_quantity": 16,
       "collection_quantity": 16,
       "out_of_stock_stores": [
@@ -262032,18 +262708,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5055060931684",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5055060931684",
       "price_history_30d": [
+        {
+          "old_price": 25.0,
+          "new_price": 20.0,
+          "changed_at": "2026-12-01 08:28:22"
+        },
         {
           "old_price": null,
           "new_price": 25.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -20.0
     },
     {
       "id": 7459,
@@ -262083,9 +262764,9 @@
       "title": "Resident Evil 7: Biohazard - Gold Edition",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 18.0,
-      "cash_price": 7.0,
-      "exchange_price": 9.0,
+      "current_price": 15.0,
+      "cash_price": 6.0,
+      "exchange_price": 8.0,
       "ecom_quantity": 5,
       "collection_quantity": 5,
       "out_of_stock_stores": [
@@ -262103,18 +262784,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5055060945476",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5055060945476",
       "price_history_30d": [
+        {
+          "old_price": 18.0,
+          "new_price": 15.0,
+          "changed_at": "2026-12-01 08:28:22"
+        },
         {
           "old_price": null,
           "new_price": 18.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -16.67
     },
     {
       "id": 7461,
@@ -262551,9 +263237,9 @@
       "title": "Ride",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 8.0,
-      "cash_price": 3.0,
-      "exchange_price": 4.0,
+      "current_price": 5.0,
+      "cash_price": 2.0,
+      "exchange_price": 2.0,
       "ecom_quantity": 13,
       "collection_quantity": 13,
       "out_of_stock_stores": [
@@ -262567,18 +263253,23 @@
       "url": "https://it.webuy.com/product-detail/?id=8059617102784",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "8059617102784",
       "price_history_30d": [
+        {
+          "old_price": 8.0,
+          "new_price": 5.0,
+          "changed_at": "2026-12-01 08:28:17"
+        },
         {
           "old_price": null,
           "new_price": 8.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -37.5
     },
     {
       "id": 7468,
@@ -264110,9 +264801,9 @@
       "title": "Saint Seiya Soldiers' Soul",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 85.0,
-      "cash_price": 49.0,
-      "exchange_price": 59.0,
+      "current_price": 90.0,
+      "cash_price": 52.0,
+      "exchange_price": 63.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -264134,18 +264825,23 @@
       "url": "https://it.webuy.com/product-detail/?id=3391891984942",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-28",
       "image_url": null,
       "box_id": "3391891984942",
       "price_history_30d": [
+        {
+          "old_price": 85.0,
+          "new_price": 90.0,
+          "changed_at": "2026-12-01 08:28:22"
+        },
         {
           "old_price": null,
           "new_price": 85.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 5.88
     },
     {
       "id": 7490,
@@ -264190,9 +264886,9 @@
       "title": "Saints Row IV Re-Elected (Senza DLC)",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 6.0,
-      "cash_price": 1.5,
-      "exchange_price": 2.0,
+      "current_price": 4.0,
+      "cash_price": 1.0,
+      "exchange_price": 1.6,
       "ecom_quantity": 11,
       "collection_quantity": 11,
       "out_of_stock_stores": [
@@ -264208,18 +264904,23 @@
       "url": "https://it.webuy.com/product-detail/?id=4020628857394",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "4020628857394",
       "price_history_30d": [
+        {
+          "old_price": 6.0,
+          "new_price": 4.0,
+          "changed_at": "2026-12-01 08:28:17"
+        },
         {
           "old_price": null,
           "new_price": 6.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -33.33
     },
     {
       "id": 7492,
@@ -264554,9 +265255,9 @@
       "title": "Samurai Warriors: Spirit Of Sanada",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 8.0,
-      "cash_price": 3.0,
-      "exchange_price": 4.0,
+      "current_price": 10.0,
+      "cash_price": 4.0,
+      "exchange_price": 5.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -264578,18 +265279,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5060327533945",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-12",
       "image_url": null,
       "box_id": "5060327533945",
       "price_history_30d": [
+        {
+          "old_price": 8.0,
+          "new_price": 10.0,
+          "changed_at": "2026-12-01 08:28:17"
+        },
         {
           "old_price": null,
           "new_price": 8.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 25.0
     },
     {
       "id": 8204,
@@ -265553,9 +266259,9 @@
       "title": "Shenmue I & II",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 25.0,
-      "cash_price": 10.0,
-      "exchange_price": 13.0,
+      "current_price": 28.0,
+      "cash_price": 11.0,
+      "exchange_price": 15.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -265577,18 +266283,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5055277033287",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-27",
       "image_url": null,
       "box_id": "5055277033287",
       "price_history_30d": [
+        {
+          "old_price": 25.0,
+          "new_price": 28.0,
+          "changed_at": "2026-12-01 08:28:22"
+        },
         {
           "old_price": null,
           "new_price": 25.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 12.0
     },
     {
       "id": 7513,
@@ -265636,9 +266347,9 @@
       "title": "Sherlock Holmes: The Devil's Daughter",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 15.0,
-      "cash_price": 6.0,
-      "exchange_price": 8.0,
+      "current_price": 12.0,
+      "cash_price": 4.0,
+      "exchange_price": 6.0,
       "ecom_quantity": 8,
       "collection_quantity": 8,
       "out_of_stock_stores": [
@@ -265655,18 +266366,23 @@
       "url": "https://it.webuy.com/product-detail/?id=3499550346787",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3499550346787",
       "price_history_30d": [
+        {
+          "old_price": 15.0,
+          "new_price": 12.0,
+          "changed_at": "2026-12-01 08:28:17"
+        },
         {
           "old_price": null,
           "new_price": 15.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -20.0
     },
     {
       "id": 7515,
@@ -266122,9 +266838,9 @@
       "title": "Sims 4 Plus Cani & Gatti, The",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 18.0,
-      "cash_price": 7.0,
-      "exchange_price": 9.0,
+      "current_price": 20.0,
+      "cash_price": 8.0,
+      "exchange_price": 11.0,
       "ecom_quantity": 1,
       "collection_quantity": 1,
       "out_of_stock_stores": [
@@ -266145,18 +266861,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5030931123344",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5030931123344",
       "price_history_30d": [
+        {
+          "old_price": 18.0,
+          "new_price": 20.0,
+          "changed_at": "2026-12-01 08:28:22"
+        },
         {
           "old_price": null,
           "new_price": 18.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 11.11
     },
     {
       "id": 7520,
@@ -266240,9 +266961,9 @@
       "title": "Singstar Frozen",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 10.0,
-      "cash_price": 4.0,
-      "exchange_price": 5.0,
+      "current_price": 8.0,
+      "cash_price": 3.0,
+      "exchange_price": 4.0,
       "ecom_quantity": 8,
       "collection_quantity": 8,
       "out_of_stock_stores": [
@@ -266259,18 +266980,23 @@
       "url": "https://it.webuy.com/product-detail/?id=711719863915",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "711719863915",
       "price_history_30d": [
+        {
+          "old_price": 10.0,
+          "new_price": 8.0,
+          "changed_at": "2026-12-01 08:28:17"
+        },
         {
           "old_price": null,
           "new_price": 10.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -20.0
     },
     {
       "id": 7523,
@@ -266899,9 +267625,9 @@
       "title": "Sleeping Dogs Definitive Edition",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 20.0,
-      "cash_price": 8.0,
-      "exchange_price": 11.0,
+      "current_price": 15.0,
+      "cash_price": 6.0,
+      "exchange_price": 8.0,
       "ecom_quantity": 17,
       "collection_quantity": 17,
       "out_of_stock_stores": [
@@ -266916,18 +267642,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5021290065987",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5021290065987",
       "price_history_30d": [
+        {
+          "old_price": 20.0,
+          "new_price": 15.0,
+          "changed_at": "2026-12-01 08:28:22"
+        },
         {
           "old_price": null,
           "new_price": 20.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -25.0
     },
     {
       "id": 8232,
@@ -267524,9 +268255,9 @@
       "title": "SnowRunner",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 25.0,
-      "cash_price": 10.0,
-      "exchange_price": 13.0,
+      "current_price": 28.0,
+      "cash_price": 11.0,
+      "exchange_price": 15.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -267548,18 +268279,23 @@
       "url": "https://it.webuy.com/product-detail/?id=3512899122789",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-15",
       "image_url": null,
       "box_id": "3512899122789",
       "price_history_30d": [
+        {
+          "old_price": 25.0,
+          "new_price": 28.0,
+          "changed_at": "2026-12-01 08:28:22"
+        },
         {
           "old_price": null,
           "new_price": 25.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 12.0
     },
     {
       "id": 7540,
@@ -267915,9 +268651,9 @@
       "title": "Sonic Superstars",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 18.0,
-      "cash_price": 7.0,
-      "exchange_price": 9.0,
+      "current_price": 20.0,
+      "cash_price": 8.0,
+      "exchange_price": 11.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -267939,18 +268675,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5055277051618",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-28",
       "image_url": null,
       "box_id": "5055277051618",
       "price_history_30d": [
+        {
+          "old_price": 18.0,
+          "new_price": 20.0,
+          "changed_at": "2026-12-01 08:28:22"
+        },
         {
           "old_price": null,
           "new_price": 18.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 11.11
     },
     {
       "id": 7547,
@@ -268439,9 +269180,9 @@
       "title": "Spider-Man (2018) Senza DLC",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 25.0,
-      "cash_price": 10.0,
-      "exchange_price": 13.0,
+      "current_price": 20.0,
+      "cash_price": 8.0,
+      "exchange_price": 11.0,
       "ecom_quantity": 50,
       "collection_quantity": 50,
       "out_of_stock_stores": [
@@ -268454,27 +269195,32 @@
       "url": "https://it.webuy.com/product-detail/?id=711719416678",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "711719416678",
       "price_history_30d": [
+        {
+          "old_price": 25.0,
+          "new_price": 20.0,
+          "changed_at": "2026-12-01 08:28:22"
+        },
         {
           "old_price": null,
           "new_price": 25.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -20.0
     },
     {
       "id": 7554,
       "title": "Spider-Man: Miles Morales (Senza DLC)",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 28.0,
-      "cash_price": 11.0,
-      "exchange_price": 15.0,
+      "current_price": 22.0,
+      "cash_price": 8.0,
+      "exchange_price": 12.0,
       "ecom_quantity": 50,
       "collection_quantity": 50,
       "out_of_stock_stores": [
@@ -268487,27 +269233,32 @@
       "url": "https://it.webuy.com/product-detail/?id=711719818427",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "711719818427",
       "price_history_30d": [
+        {
+          "old_price": 28.0,
+          "new_price": 22.0,
+          "changed_at": "2026-12-01 08:28:22"
+        },
         {
           "old_price": null,
           "new_price": 28.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -21.43
     },
     {
       "id": 7555,
       "title": "Spike Volleyball",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 15.0,
-      "cash_price": 6.0,
-      "exchange_price": 8.0,
+      "current_price": 12.0,
+      "cash_price": 4.0,
+      "exchange_price": 6.0,
       "ecom_quantity": 8,
       "collection_quantity": 8,
       "out_of_stock_stores": [
@@ -268525,18 +269276,23 @@
       "url": "https://it.webuy.com/product-detail/?id=3499550373523",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3499550373523",
       "price_history_30d": [
+        {
+          "old_price": 15.0,
+          "new_price": 12.0,
+          "changed_at": "2026-12-01 08:28:17"
+        },
         {
           "old_price": null,
           "new_price": 15.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -20.0
     },
     {
       "id": 7557,
@@ -271353,9 +272109,9 @@
       "title": "TT Isle of Men Ride On The Edge 3",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 10.0,
+      "current_price": 12.0,
       "cash_price": 4.0,
-      "exchange_price": 5.0,
+      "exchange_price": 6.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -271377,18 +272133,23 @@
       "url": "https://it.webuy.com/product-detail/?id=3665962020120",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3665962020120",
       "price_history_30d": [
+        {
+          "old_price": 10.0,
+          "new_price": 12.0,
+          "changed_at": "2026-12-01 08:28:18"
+        },
         {
           "old_price": null,
           "new_price": 10.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 20.0
     },
     {
       "id": 8277,
@@ -271518,9 +272279,9 @@
       "title": "Tales of Arise",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 15.0,
-      "cash_price": 6.0,
-      "exchange_price": 8.0,
+      "current_price": 12.0,
+      "cash_price": 4.0,
+      "exchange_price": 6.0,
       "ecom_quantity": 10,
       "collection_quantity": 10,
       "out_of_stock_stores": [
@@ -271537,18 +272298,23 @@
       "url": "https://it.webuy.com/product-detail/?id=3391892006483",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3391892006483",
       "price_history_30d": [
+        {
+          "old_price": 15.0,
+          "new_price": 12.0,
+          "changed_at": "2026-12-01 08:28:18"
+        },
         {
           "old_price": null,
           "new_price": 15.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -20.0
     },
     {
       "id": 7597,
@@ -272154,9 +272920,9 @@
       "title": "Tennis World Tour",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 10.0,
-      "cash_price": 4.0,
-      "exchange_price": 5.0,
+      "current_price": 8.0,
+      "cash_price": 3.0,
+      "exchange_price": 4.0,
       "ecom_quantity": 24,
       "collection_quantity": 24,
       "out_of_stock_stores": [
@@ -272169,18 +272935,23 @@
       "url": "https://it.webuy.com/product-detail/?id=3499550363883",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3499550363883",
       "price_history_30d": [
+        {
+          "old_price": 10.0,
+          "new_price": 8.0,
+          "changed_at": "2026-12-01 08:28:18"
+        },
         {
           "old_price": null,
           "new_price": 10.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -20.0
     },
     {
       "id": 7608,
@@ -272343,9 +273114,9 @@
       "title": "Terra Di Mezzo: Lombra Di Mordor GOTY Ed.",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 12.0,
+      "current_price": 10.0,
       "cash_price": 4.0,
-      "exchange_price": 6.0,
+      "exchange_price": 5.0,
       "ecom_quantity": 12,
       "collection_quantity": 12,
       "out_of_stock_stores": [
@@ -272360,18 +273131,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5051891131781",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5051891131781",
       "price_history_30d": [
+        {
+          "old_price": 12.0,
+          "new_price": 10.0,
+          "changed_at": "2026-12-01 08:28:18"
+        },
         {
           "old_price": null,
           "new_price": 12.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -16.67
     },
     {
       "id": 7610,
@@ -272451,9 +273227,9 @@
       "title": "Terraria",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 12.0,
-      "cash_price": 4.0,
-      "exchange_price": 6.0,
+      "current_price": 15.0,
+      "cash_price": 6.0,
+      "exchange_price": 8.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -272475,18 +273251,23 @@
       "url": "https://it.webuy.com/product-detail/?id=8023171036021",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-15",
       "image_url": null,
       "box_id": "8023171036021",
       "price_history_30d": [
+        {
+          "old_price": 12.0,
+          "new_price": 15.0,
+          "changed_at": "2026-12-01 08:28:23"
+        },
         {
           "old_price": null,
           "new_price": 12.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 25.0
     },
     {
       "id": 8285,
@@ -275363,9 +276144,9 @@
       "title": "Trials Fusion",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 5.0,
-      "cash_price": 2.0,
-      "exchange_price": 2.0,
+      "current_price": 8.0,
+      "cash_price": 3.0,
+      "exchange_price": 4.0,
       "ecom_quantity": 2,
       "collection_quantity": 2,
       "out_of_stock_stores": [
@@ -275385,18 +276166,23 @@
       "url": "https://it.webuy.com/product-detail/?id=3307215777480",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3307215777480",
       "price_history_30d": [
+        {
+          "old_price": 5.0,
+          "new_price": 8.0,
+          "changed_at": "2026-12-01 08:28:18"
+        },
         {
           "old_price": null,
           "new_price": 5.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 60.0
     },
     {
       "id": 7657,
@@ -276175,9 +276961,9 @@
       "title": "UFC",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 12.0,
+      "current_price": 10.0,
       "cash_price": 4.0,
-      "exchange_price": 6.0,
+      "exchange_price": 5.0,
       "ecom_quantity": 15,
       "collection_quantity": 15,
       "out_of_stock_stores": [
@@ -276192,18 +276978,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5035223112839",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5035223112839",
       "price_history_30d": [
+        {
+          "old_price": 12.0,
+          "new_price": 10.0,
+          "changed_at": "2026-12-01 08:28:18"
+        },
         {
           "old_price": null,
           "new_price": 12.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -16.67
     },
     {
       "id": 7671,
@@ -276244,9 +277035,9 @@
       "title": "UFC 3",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 25.0,
-      "cash_price": 10.0,
-      "exchange_price": 13.0,
+      "current_price": 20.0,
+      "cash_price": 8.0,
+      "exchange_price": 11.0,
       "ecom_quantity": 20,
       "collection_quantity": 20,
       "out_of_stock_stores": [
@@ -276261,18 +277052,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5030948121593",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5030948121593",
       "price_history_30d": [
+        {
+          "old_price": 25.0,
+          "new_price": 20.0,
+          "changed_at": "2026-12-01 08:28:23"
+        },
         {
           "old_price": null,
           "new_price": 25.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -20.0
     },
     {
       "id": 7673,
@@ -277878,9 +278674,9 @@
       "title": "Victor Vran: Overkill Edition",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 12.0,
-      "cash_price": 4.0,
-      "exchange_price": 6.0,
+      "current_price": 15.0,
+      "cash_price": 6.0,
+      "exchange_price": 8.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -277902,18 +278698,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5060188670377",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-18",
       "image_url": null,
       "box_id": "5060188670377",
       "price_history_30d": [
+        {
+          "old_price": 12.0,
+          "new_price": 15.0,
+          "changed_at": "2026-12-01 08:28:23"
+        },
         {
           "old_price": null,
           "new_price": 12.0,
           "changed_at": "2026-11-04 13:57:54"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 25.0
     },
     {
       "id": 8341,
@@ -278124,9 +278925,9 @@
       "title": "WRC 10",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 12.0,
-      "cash_price": 4.0,
-      "exchange_price": 6.0,
+      "current_price": 15.0,
+      "cash_price": 6.0,
+      "exchange_price": 8.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -278148,18 +278949,23 @@
       "url": "https://it.webuy.com/product-detail/?id=3665962009453",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-15",
       "image_url": null,
       "box_id": "3665962009453",
       "price_history_30d": [
+        {
+          "old_price": 12.0,
+          "new_price": 15.0,
+          "changed_at": "2026-12-01 08:28:23"
+        },
         {
           "old_price": null,
           "new_price": 12.0,
           "changed_at": "2026-11-04 19:20:58"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 25.0
     },
     {
       "id": 13717,
@@ -278537,9 +279343,9 @@
       "title": "WWE 2K18",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 10.0,
-      "cash_price": 4.0,
-      "exchange_price": 5.0,
+      "current_price": 6.0,
+      "cash_price": 2.0,
+      "exchange_price": 3.0,
       "ecom_quantity": 24,
       "collection_quantity": 24,
       "out_of_stock_stores": [
@@ -278553,27 +279359,32 @@
       "url": "https://it.webuy.com/product-detail/?id=5026555423472",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5026555423472",
       "price_history_30d": [
+        {
+          "old_price": 10.0,
+          "new_price": 6.0,
+          "changed_at": "2026-12-01 08:28:18"
+        },
         {
           "old_price": null,
           "new_price": 10.0,
           "changed_at": "2026-11-04 19:20:58"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -40.0
     },
     {
       "id": 13724,
       "title": "WWE 2K19 (Senza DLC)",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 5.0,
-      "cash_price": 2.0,
-      "exchange_price": 2.0,
+      "current_price": 8.0,
+      "cash_price": 3.0,
+      "exchange_price": 4.0,
       "ecom_quantity": 16,
       "collection_quantity": 16,
       "out_of_stock_stores": [
@@ -278587,27 +279398,32 @@
       "url": "https://it.webuy.com/product-detail/?id=5026555424752",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5026555424752",
       "price_history_30d": [
+        {
+          "old_price": 5.0,
+          "new_price": 8.0,
+          "changed_at": "2026-12-01 08:28:18"
+        },
         {
           "old_price": null,
           "new_price": 5.0,
           "changed_at": "2026-11-04 19:20:58"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 60.0
     },
     {
       "id": 13725,
       "title": "WWE 2K20 (Senza DLC)",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 10.0,
-      "cash_price": 4.0,
-      "exchange_price": 5.0,
+      "current_price": 8.0,
+      "cash_price": 3.0,
+      "exchange_price": 4.0,
       "ecom_quantity": 24,
       "collection_quantity": 24,
       "out_of_stock_stores": [
@@ -278620,18 +279436,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5026555425599",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5026555425599",
       "price_history_30d": [
+        {
+          "old_price": 10.0,
+          "new_price": 8.0,
+          "changed_at": "2026-12-01 08:28:18"
+        },
         {
           "old_price": null,
           "new_price": 10.0,
           "changed_at": "2026-11-04 19:20:58"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": -20.0
     },
     {
       "id": 13751,
@@ -280333,9 +281154,9 @@
       "title": "Wipeout Omega Collection",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 22.0,
-      "cash_price": 8.0,
-      "exchange_price": 12.0,
+      "current_price": 25.0,
+      "cash_price": 10.0,
+      "exchange_price": 13.0,
       "ecom_quantity": 1,
       "collection_quantity": 1,
       "out_of_stock_stores": [
@@ -280356,18 +281177,23 @@
       "url": "https://it.webuy.com/product-detail/?id=711719853367",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": null,
       "image_url": null,
       "box_id": "711719853367",
       "price_history_30d": [
+        {
+          "old_price": 22.0,
+          "new_price": 25.0,
+          "changed_at": "2026-12-01 08:28:23"
+        },
         {
           "old_price": null,
           "new_price": 22.0,
           "changed_at": "2026-11-04 19:21:01"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 13.64
     },
     {
       "id": 8368,
@@ -280855,9 +281681,9 @@
       "title": "Wolfenstein: Cyberpilot (PSVR)",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 6.0,
-      "cash_price": 2.0,
-      "exchange_price": 3.0,
+      "current_price": 8.0,
+      "cash_price": 3.0,
+      "exchange_price": 4.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -280879,18 +281705,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5055856422440",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-09",
       "image_url": null,
       "box_id": "5055856422440",
       "price_history_30d": [
+        {
+          "old_price": 6.0,
+          "new_price": 8.0,
+          "changed_at": "2026-12-01 08:28:18"
+        },
         {
           "old_price": null,
           "new_price": 6.0,
           "changed_at": "2026-11-04 19:20:58"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 33.33
     },
     {
       "id": 13710,
@@ -281017,9 +281848,9 @@
       "title": "Wolfenstein: The Old Blood",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 15.0,
-      "cash_price": 6.0,
-      "exchange_price": 8.0,
+      "current_price": 18.0,
+      "cash_price": 7.0,
+      "exchange_price": 9.0,
       "ecom_quantity": 1,
       "collection_quantity": 1,
       "out_of_stock_stores": [
@@ -281040,18 +281871,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5055856405030",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-29",
       "image_url": null,
       "box_id": "5055856405030",
       "price_history_30d": [
+        {
+          "old_price": 15.0,
+          "new_price": 18.0,
+          "changed_at": "2026-12-01 08:28:23"
+        },
         {
           "old_price": null,
           "new_price": 15.0,
           "changed_at": "2026-11-04 19:21:01"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 20.0
     },
     {
       "id": 13711,
@@ -281709,9 +282545,9 @@
       "title": "Xcom 2",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 6.0,
-      "cash_price": 2.0,
-      "exchange_price": 3.0,
+      "current_price": 8.0,
+      "cash_price": 3.0,
+      "exchange_price": 4.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -281733,18 +282569,23 @@
       "url": "https://it.webuy.com/product-detail/?id=5026555422437",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-18",
       "image_url": null,
       "box_id": "5026555422437",
       "price_history_30d": [
+        {
+          "old_price": 6.0,
+          "new_price": 8.0,
+          "changed_at": "2026-12-01 08:28:18"
+        },
         {
           "old_price": null,
           "new_price": 6.0,
           "changed_at": "2026-11-04 19:20:58"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 33.33
     },
     {
       "id": 13727,
@@ -282740,9 +283581,9 @@
       "title": "Zero Tolerance - Strictly Limited",
       "console": "PS4",
       "category": "PlayStation",
-      "current_price": 28.0,
-      "cash_price": 11.0,
-      "exchange_price": 15.0,
+      "current_price": 30.0,
+      "cash_price": 12.0,
+      "exchange_price": 16.0,
       "ecom_quantity": 0,
       "collection_quantity": 0,
       "out_of_stock_stores": [
@@ -282764,18 +283605,23 @@
       "url": "https://it.webuy.com/product-detail/?id=4260650744549",
       "first_seen": "2026-11-27",
       "last_updated": "2026-12-01",
-      "last_price_change": null,
+      "last_price_change": "2026-12-01",
       "last_availability_change": "2026-11-30",
       "image_url": null,
       "box_id": "4260650744549",
       "price_history_30d": [
+        {
+          "old_price": 28.0,
+          "new_price": 30.0,
+          "changed_at": "2026-12-01 08:28:23"
+        },
         {
           "old_price": null,
           "new_price": 28.0,
           "changed_at": "2026-11-27 20:41:01"
         }
       ],
-      "price_trend_pct": null
+      "price_trend_pct": 7.14
     },
     {
       "id": 8395,
@@ -313605,8 +314451,8 @@
       "current_price": 28.0,
       "cash_price": 14.0,
       "exchange_price": 18.0,
-      "ecom_quantity": 15,
-      "collection_quantity": 15,
+      "ecom_quantity": 14,
+      "collection_quantity": 14,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -377772,8 +378618,8 @@
       "current_price": 32.0,
       "cash_price": 16.0,
       "exchange_price": 21.0,
-      "ecom_quantity": 21,
-      "collection_quantity": 21,
+      "ecom_quantity": 20,
+      "collection_quantity": 20,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -380488,8 +381334,8 @@
       "current_price": 15.0,
       "cash_price": 7.0,
       "exchange_price": 10.0,
-      "ecom_quantity": 21,
-      "collection_quantity": 21,
+      "ecom_quantity": 20,
+      "collection_quantity": 20,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -474201,8 +475047,8 @@
       "current_price": 15.0,
       "cash_price": 4.0,
       "exchange_price": 7.0,
-      "ecom_quantity": 35,
-      "collection_quantity": 35,
+      "ecom_quantity": 34,
+      "collection_quantity": 34,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -506773,6 +507619,7 @@
         "IT Ecommerce",
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
+        "Parma Repubblica",
         "The Wow Side",
         "Le Corti Venete",
         "Merlata Bloom"
@@ -523223,8 +524070,8 @@
       "current_price": 10.0,
       "cash_price": 4.0,
       "exchange_price": 5.0,
-      "ecom_quantity": 1,
-      "collection_quantity": 1,
+      "ecom_quantity": 0,
+      "collection_quantity": 0,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -523238,13 +524085,13 @@
         "Le Corti Venete",
         "Merlata Bloom"
       ],
-      "is_available": 1,
+      "is_available": 0,
       "condition": null,
       "url": "https://it.webuy.com/product-detail/?id=5055957702991",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
       "last_price_change": null,
-      "last_availability_change": "2026-11-13",
+      "last_availability_change": "2026-12-01",
       "image_url": null,
       "box_id": "5055957702991",
       "price_history_30d": [
@@ -532070,6 +532917,7 @@
         "Milano Viale Tunisia",
         "Gran Roma",
         "La Romanina",
+        "The Wow Side",
         "Le Corti Venete",
         "Merlata Bloom"
       ],
@@ -548090,8 +548938,8 @@
       "current_price": 10.0,
       "cash_price": 4.0,
       "exchange_price": 5.0,
-      "ecom_quantity": 1,
-      "collection_quantity": 1,
+      "ecom_quantity": 0,
+      "collection_quantity": 0,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -548105,13 +548953,13 @@
         "Le Corti Venete",
         "Merlata Bloom"
       ],
-      "is_available": 1,
+      "is_available": 0,
       "condition": null,
       "url": "https://it.webuy.com/product-detail/?id=4020628725488",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-01",
       "last_price_change": null,
-      "last_availability_change": null,
+      "last_availability_change": "2026-12-01",
       "image_url": null,
       "box_id": "4020628725488",
       "price_history_30d": [
