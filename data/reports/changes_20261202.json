@@ -1,15 +1,15 @@
 {
   "metadata": {
-    "generated_at": "2026-12-02T10:04:32.474555",
+    "generated_at": "2026-12-02T15:01:58.962113",
     "date": "2026-12-02",
-    "duration_sec": 167.5,
-    "total_scraped": 27659
+    "duration_sec": 181.6,
+    "total_scraped": 41492
   },
   "summary": {
-    "new_games": 7,
+    "new_games": 10,
     "price_changes": 89,
-    "availability_changes": 43,
-    "unchanged": 27520,
+    "availability_changes": 76,
+    "unchanged": 41317,
     "errors": 0
   },
   "new_games": [
@@ -54,6 +54,24 @@
       "title": "Hell Is Us Deluxe Ed. w/OST, SteelBook",
       "console": "PS5",
       "price": 50
+    },
+    {
+      "game_id": 13834,
+      "title": "Beta Bloc",
+      "console": "PSP",
+      "price": 8
+    },
+    {
+      "game_id": 13835,
+      "title": "Marvel Trading Card Game",
+      "console": "PSP",
+      "price": 8
+    },
+    {
+      "game_id": 13836,
+      "title": "Ni No Kuni II: Il Destino di un Regno - Prince’s Edition",
+      "console": "PS4",
+      "price": 35
     }
   ],
   "price_changes": [
@@ -1068,6 +1086,237 @@
     {
       "game_id": 13102,
       "title": "Arkanoid Eternal Battle Limited Edition w/3D Lenticular, Booklet",
+      "console": "Switch",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 85,
+      "title": "Cold Fear",
+      "console": "Xbox",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 209,
+      "title": "Harry Potter e il Prigioniero di Azkaban",
+      "console": "Xbox",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 788,
+      "title": "EA Sports Active 2 (Game Only)",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1121,
+      "title": "Pro Evolution Soccer 2010",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1462,
+      "title": "Castlevania Lords of Shadow (2 Dichi)",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4647,
+      "title": "Sega Soccer Slam",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 3452,
+      "title": "Lupin III La Morte Zenigata L'Amore",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 5953,
+      "title": "NCIS",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 5970,
+      "title": "Overlord 2",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 5878,
+      "title": "Ico & Shadow of the Colossus - Classics HD",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 5963,
+      "title": "Ninja Gaiden 3 Razor's Edge",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6175,
+      "title": "Buzz Un Mondo Di Quiz",
+      "console": "PSP",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6214,
+      "title": "Diabolik - The Original Sin",
+      "console": "PSP",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6253,
+      "title": "FIFA 08",
+      "console": "PSP",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 6254,
+      "title": "Fifa 09",
+      "console": "PSP",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 6255,
+      "title": "FIFA 10",
+      "console": "PSP",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6280,
+      "title": "Football Manager Handheld 2013",
+      "console": "PSP",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 6407,
+      "title": "Metal Gear Solid Peace Walker",
+      "console": "PSP",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6543,
+      "title": "Samurai Warriors - State of War",
+      "console": "PSP",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6590,
+      "title": "SpongeBob Truth Or Square",
+      "console": "PSP",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6853,
+      "title": "Commandos 2 & Praetorians HD Remaster",
+      "console": "PS4",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13762,
+      "title": "Yakuza: Like a Dragon (Senza DLC)",
+      "console": "PS4",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 8642,
+      "title": "Evil Nun: The Broken Mask",
+      "console": "PS5",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13822,
+      "title": "Hollow Knight",
+      "console": "PS5",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 9344,
+      "title": "FIFA 2006",
+      "console": "GameCube",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 9496,
+      "title": "Star Wars: La Guerra Dei Cloni",
+      "console": "GameCube",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 9534,
+      "title": "Wave Race Bluestorm",
+      "console": "GameCube",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 10369,
+      "title": "Ea Sports Active 2",
+      "console": "Wii",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 10418,
+      "title": "House of the Dead 2&3 Return",
+      "console": "Wii",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 10755,
+      "title": "Ace Attorney Investigations Miles Edgeworth",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11948,
+      "title": "Transformers: Prime",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 12571,
+      "title": "Final Fantasy I-VI Collection Anniversary Edition: Pixel Remaster",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13520,
+      "title": "Terminator 2D: NO FATE Day One Ed. w/ Cloth Poster, Token & Manual Book",
       "console": "Switch",
       "new_status": "Disponibile",
       "old_status": "Esaurito"
