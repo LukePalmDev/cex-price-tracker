@@ -1,15 +1,15 @@
 {
   "metadata": {
-    "generated_at": "2026-12-02T15:01:58.962113",
+    "generated_at": "2026-12-02T19:53:42.811437",
     "date": "2026-12-02",
-    "duration_sec": 181.6,
-    "total_scraped": 41492
+    "duration_sec": 169.8,
+    "total_scraped": 55326
   },
   "summary": {
-    "new_games": 10,
+    "new_games": 11,
     "price_changes": 89,
-    "availability_changes": 76,
-    "unchanged": 41317,
+    "availability_changes": 99,
+    "unchanged": 55127,
     "errors": 0
   },
   "new_games": [
@@ -71,6 +71,12 @@
       "game_id": 13836,
       "title": "Ni No Kuni II: Il Destino di un Regno - Prince’s Edition",
       "console": "PS4",
+      "price": 35
+    },
+    {
+      "game_id": 13837,
+      "title": "Winx Club: The Magic Is Back",
+      "console": "Switch",
       "price": 35
     }
   ],
@@ -1320,6 +1326,167 @@
       "console": "Switch",
       "new_status": "Disponibile",
       "old_status": "Esaurito"
+    },
+    {
+      "game_id": 85,
+      "title": "Cold Fear",
+      "console": "Xbox",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 2053,
+      "title": "Far Cry 3 Classic Edition",
+      "console": "Xbox One",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 2592,
+      "title": "Zoo Tycoon: Ultimate Animal Collection",
+      "console": "Xbox One",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4479,
+      "title": "NBA 2K10",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 3989,
+      "title": "Astroboy - Il Videogioco",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4161,
+      "title": "Downhill Domination",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 3450,
+      "title": "Looney Tunes Acme Arsenal",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13694,
+      "title": "Yu Gi Oh Capsule Monster Colosseo",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4911,
+      "title": "Army Of Two: The Devil's Cartel",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 5831,
+      "title": "Facebreaker",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6292,
+      "title": "Gangs of London",
+      "console": "PSP",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 7485,
+      "title": "Rugby 20",
+      "console": "PS4",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13836,
+      "title": "Ni No Kuni II: Il Destino di un Regno - Prince’s Edition",
+      "console": "PS4",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 7598,
+      "title": "Tales Of Vesperia",
+      "console": "PS4",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 8797,
+      "title": "Kao the Kangaroo",
+      "console": "PS5",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 8980,
+      "title": "Plague Tale, A: Requiem",
+      "console": "PS5",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 10154,
+      "title": "Squeeballs Party",
+      "console": "Wii",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 11447,
+      "title": "Crazy Pig",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11667,
+      "title": "Mario Slam Basketball",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11802,
+      "title": "Pokemon HeartGold w/Pokewalker, Manual, Outer Box & Insert",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 13369,
+      "title": "MXGP3: The Official Motocross Videogame",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13416,
+      "title": "Paw Patrol: Gran Premio",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13039,
+      "title": "Vampyr",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
     }
   ],
   "errors": []
