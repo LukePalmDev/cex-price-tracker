@@ -1,15 +1,15 @@
 {
   "metadata": {
-    "generated_at": "2026-12-02T01:36:36.061252",
+    "generated_at": "2026-12-02T10:04:32.474555",
     "date": "2026-12-02",
-    "duration_sec": 159.3,
-    "total_scraped": 13829
+    "duration_sec": 167.5,
+    "total_scraped": 27659
   },
   "summary": {
-    "new_games": 6,
-    "price_changes": 0,
-    "availability_changes": 36,
-    "unchanged": 13787,
+    "new_games": 7,
+    "price_changes": 89,
+    "availability_changes": 43,
+    "unchanged": 27520,
     "errors": 0
   },
   "new_games": [
@@ -48,9 +48,728 @@
       "title": "Grinch 2, la: Salvando il Natale",
       "console": "Switch",
       "price": 38
+    },
+    {
+      "game_id": 13833,
+      "title": "Hell Is Us Deluxe Ed. w/OST, SteelBook",
+      "console": "PS5",
+      "price": 50
     }
   ],
-  "price_changes": [],
+  "price_changes": [
+    {
+      "game_id": 1850,
+      "title": "A.O.T - Wings Of Freedom",
+      "console": "Xbox One",
+      "new_price": 15,
+      "old_price": 20.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 1851,
+      "title": "A.O.T 2",
+      "console": "Xbox One",
+      "new_price": 28,
+      "old_price": 32.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 1854,
+      "title": "Ace Combat 7: Skies Unknown (Senza DLC)",
+      "console": "Xbox One",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 1862,
+      "title": "Alien Isolation",
+      "console": "Xbox One",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 1872,
+      "title": "Assassin's Creed III/3 Remastered",
+      "console": "Xbox One",
+      "new_price": 22,
+      "old_price": 20.0,
+      "variation_pct": 10.0
+    },
+    {
+      "game_id": 1875,
+      "title": "Assassin's Creed Origins",
+      "console": "Xbox One",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 1882,
+      "title": "Assassin's Creed: Syndicate",
+      "console": "Xbox One",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 1892,
+      "title": "Batman Arkham Collection (No Arkham Knight)",
+      "console": "Xbox One",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 1893,
+      "title": "Batman Arkham Knight",
+      "console": "Xbox One",
+      "new_price": 5,
+      "old_price": 8.0,
+      "variation_pct": -37.5
+    },
+    {
+      "game_id": 1902,
+      "title": "Battlefield V (Senza DLC)",
+      "console": "Xbox One",
+      "new_price": 8,
+      "old_price": 5.0,
+      "variation_pct": 60.0
+    },
+    {
+      "game_id": 1905,
+      "title": "Ben 10",
+      "console": "Xbox One",
+      "new_price": 8,
+      "old_price": 5.0,
+      "variation_pct": 60.0
+    },
+    {
+      "game_id": 1906,
+      "title": "Bendy And The Ink Machine",
+      "console": "Xbox One",
+      "new_price": 15,
+      "old_price": 20.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 1915,
+      "title": "Blasphemous",
+      "console": "Xbox One",
+      "new_price": 38,
+      "old_price": 35.0,
+      "variation_pct": 8.57
+    },
+    {
+      "game_id": 1919,
+      "title": "Borderlands: The Handsome Collection",
+      "console": "Xbox One",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 1934,
+      "title": "Call of Duty: Vanguard (Senza DLC)",
+      "console": "Xbox One",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 1951,
+      "title": "Crash Bandicoot N. Sane Trilogy",
+      "console": "Xbox One",
+      "new_price": 20,
+      "old_price": 25.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 1953,
+      "title": "Crayola Scoot",
+      "console": "Xbox One",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 1955,
+      "title": "Crew, The: Motorfest (Senza DLC)",
+      "console": "Xbox One",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 1960,
+      "title": "Cuphead",
+      "console": "Xbox One",
+      "new_price": 25,
+      "old_price": 30.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 1964,
+      "title": "Dark Souls II",
+      "console": "Xbox One",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 1965,
+      "title": "Dark Souls III",
+      "console": "Xbox One",
+      "new_price": 20,
+      "old_price": 25.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 1967,
+      "title": "Dark Souls III: The Fire Fades GOTY Edition",
+      "console": "Xbox One",
+      "new_price": 38,
+      "old_price": 42.0,
+      "variation_pct": -9.52
+    },
+    {
+      "game_id": 1969,
+      "title": "Dark Souls: Remastered",
+      "console": "Xbox One",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 1977,
+      "title": "Dead Island: Definitive Collection",
+      "console": "Xbox One",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 1979,
+      "title": "Dead or Alive 6",
+      "console": "Xbox One",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 1991,
+      "title": "Devil May Cry 5 (Senza DLC)",
+      "console": "Xbox One",
+      "new_price": 8,
+      "old_price": 5.0,
+      "variation_pct": 60.0
+    },
+    {
+      "game_id": 2000,
+      "title": "Dishonored 2 & Prey: The Arkane Collection (Senza DLC) 2 Disc",
+      "console": "Xbox One",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 2011,
+      "title": "Divinity: Original Sin II",
+      "console": "Xbox One",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 2027,
+      "title": "Dying Light",
+      "console": "Xbox One",
+      "new_price": 5,
+      "old_price": 8.0,
+      "variation_pct": -37.5
+    },
+    {
+      "game_id": 2028,
+      "title": "Dying Light: The Following",
+      "console": "Xbox One",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 2037,
+      "title": "Escapists, The",
+      "console": "Xbox One",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 2047,
+      "title": "F1 2020",
+      "console": "Xbox One",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 2053,
+      "title": "Far Cry 3 Classic Edition",
+      "console": "Xbox One",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 2062,
+      "title": "Farming Simulator 17",
+      "console": "Xbox One",
+      "new_price": 4,
+      "old_price": 6.0,
+      "variation_pct": -33.33
+    },
+    {
+      "game_id": 2083,
+      "title": "Flatout 4",
+      "console": "Xbox One",
+      "new_price": 8,
+      "old_price": 5.0,
+      "variation_pct": 60.0
+    },
+    {
+      "game_id": 2085,
+      "title": "Forza Horizon 2",
+      "console": "Xbox One",
+      "new_price": 30,
+      "old_price": 35.0,
+      "variation_pct": -14.29
+    },
+    {
+      "game_id": 2088,
+      "title": "Forza Motorsport 6",
+      "console": "Xbox One",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 2097,
+      "title": "Get Even",
+      "console": "Xbox One",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 2106,
+      "title": "Grand Theft Auto V",
+      "console": "Xbox One",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 2119,
+      "title": "Hogwarts Legacy",
+      "console": "Xbox One",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 2148,
+      "title": "Just Dance 2019",
+      "console": "Xbox One",
+      "new_price": 8,
+      "old_price": 5.0,
+      "variation_pct": 60.0
+    },
+    {
+      "game_id": 2160,
+      "title": "Kingdom Hearts 3 Deluxe Edition (w/ Pin, Artbook & Steelbook)",
+      "console": "Xbox One",
+      "new_price": 22,
+      "old_price": 20.0,
+      "variation_pct": 10.0
+    },
+    {
+      "game_id": 2161,
+      "title": "Kingdom Hearts III/3",
+      "console": "Xbox One",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 2166,
+      "title": "La-Mulana 1 & 2: Hidden Treasures Ed. W/Book, OST 2xCD (No Jigsaw)",
+      "console": "Xbox One",
+      "new_price": 30,
+      "old_price": 35.0,
+      "variation_pct": -14.29
+    },
+    {
+      "game_id": 2173,
+      "title": "LEGO Harry Potter Collection",
+      "console": "Xbox One",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 2187,
+      "title": "Life Is Strange",
+      "console": "Xbox One",
+      "new_price": 18,
+      "old_price": 20.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 2197,
+      "title": "Lords of the Fallen Limited Edition",
+      "console": "Xbox One",
+      "new_price": 5,
+      "old_price": 8.0,
+      "variation_pct": -37.5
+    },
+    {
+      "game_id": 2206,
+      "title": "Mafia Trilogy",
+      "console": "Xbox One",
+      "new_price": 25,
+      "old_price": 30.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 2210,
+      "title": "Marvel's Guardiani Della Galassia - The Telltale Series (Solo Episodio 1)",
+      "console": "Xbox One",
+      "new_price": 8,
+      "old_price": 5.0,
+      "variation_pct": 60.0
+    },
+    {
+      "game_id": 2213,
+      "title": "Metal Gear Solid V Ground Zeroes",
+      "console": "Xbox One",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 2217,
+      "title": "Metro Exodus (Senza DLC)",
+      "console": "Xbox One",
+      "new_price": 8,
+      "old_price": 12.0,
+      "variation_pct": -33.33
+    },
+    {
+      "game_id": 2240,
+      "title": "Mortal Kombat XL",
+      "console": "Xbox One",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 2248,
+      "title": "MotoGP 19",
+      "console": "Xbox One",
+      "new_price": 5,
+      "old_price": 8.0,
+      "variation_pct": -37.5
+    },
+    {
+      "game_id": 2266,
+      "title": "Naruto Shippuden: Ultimate Ninja Storm 4 Road To Boruto",
+      "console": "Xbox One",
+      "new_price": 8,
+      "old_price": 5.0,
+      "variation_pct": 60.0
+    },
+    {
+      "game_id": 2267,
+      "title": "Naruto Shippuden: Ultimate Ninja Storm Legacy",
+      "console": "Xbox One",
+      "new_price": 38,
+      "old_price": 35.0,
+      "variation_pct": 8.57
+    },
+    {
+      "game_id": 2296,
+      "title": "No Man's Sky",
+      "console": "Xbox One",
+      "new_price": 30,
+      "old_price": 35.0,
+      "variation_pct": -14.29
+    },
+    {
+      "game_id": 2302,
+      "title": "One Piece: Burning Blood",
+      "console": "Xbox One",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 2307,
+      "title": "Outer Worlds, The",
+      "console": "Xbox One",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 2308,
+      "title": "Outlast Trinity",
+      "console": "Xbox One",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 2316,
+      "title": "Paw Patrol: On A Roll!",
+      "console": "Xbox One",
+      "new_price": 20,
+      "old_price": 25.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 2358,
+      "title": "Red Dead Redemption 2 (2 Disc) (Senza DLC)",
+      "console": "Xbox One",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 2362,
+      "title": "Remothered: Broken Porcelain",
+      "console": "Xbox One",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 2366,
+      "title": "Resident Evil 4",
+      "console": "Xbox One",
+      "new_price": 18,
+      "old_price": 22.0,
+      "variation_pct": -18.18
+    },
+    {
+      "game_id": 2373,
+      "title": "Resident Evil Revelations HD",
+      "console": "Xbox One",
+      "new_price": 25,
+      "old_price": 22.0,
+      "variation_pct": 13.64
+    },
+    {
+      "game_id": 2378,
+      "title": "Rime",
+      "console": "Xbox One",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 2391,
+      "title": "Rust",
+      "console": "Xbox One",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 2392,
+      "title": "Ryse: Son Of Rome",
+      "console": "Xbox One",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 2403,
+      "title": "Shadow Of The Tomb Raider - Definitive Edition",
+      "console": "Xbox One",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 2420,
+      "title": "Sleeping Dogs Definitive",
+      "console": "Xbox One",
+      "new_price": 20,
+      "old_price": 25.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 2423,
+      "title": "Sniper Elite 3 - Ultimate Edition",
+      "console": "Xbox One",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 2424,
+      "title": "Sniper Elite 4",
+      "console": "Xbox One",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 2427,
+      "title": "Sniper Ghost Warrior Contracts 2",
+      "console": "Xbox One",
+      "new_price": 15,
+      "old_price": 20.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 2435,
+      "title": "Soul Calibur VI",
+      "console": "Xbox One",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 2450,
+      "title": "Steep Winter Game 2018",
+      "console": "Xbox One",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 2455,
+      "title": "Styx Shards of Darkness",
+      "console": "Xbox One",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 2466,
+      "title": "Sword Art Online - Alicization Lycoris",
+      "console": "Xbox One",
+      "new_price": 20,
+      "old_price": 25.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 2473,
+      "title": "Team Sonic Racing",
+      "console": "Xbox One",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 2475,
+      "title": "Teenage Mutant Ninja Turtles: Mutants in Manhattan",
+      "console": "Xbox One",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 2482,
+      "title": "Terra di Mezzo: L'Ombra della Guerra - Definitive Edition",
+      "console": "Xbox One",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 2506,
+      "title": "Train Sim World 2: Collector's Edition",
+      "console": "Xbox One",
+      "new_price": 18,
+      "old_price": 22.0,
+      "variation_pct": -18.18
+    },
+    {
+      "game_id": 2507,
+      "title": "Transformers - The Dark Spark",
+      "console": "Xbox One",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 2523,
+      "title": "Valhalla Hills",
+      "console": "Xbox One",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 2544,
+      "title": "Watch Dogs - Vigilante Ed. w/Cap, Mask & OST (No DLC)",
+      "console": "Xbox One",
+      "new_price": 45,
+      "old_price": 50.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 2549,
+      "title": "Witcher 3 Wild Hunt, The / Dark Souls 3",
+      "console": "Xbox One",
+      "new_price": 25,
+      "old_price": 30.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 2555,
+      "title": "Wolfenstein The New Order",
+      "console": "Xbox One",
+      "new_price": 4,
+      "old_price": 6.0,
+      "variation_pct": -33.33
+    },
+    {
+      "game_id": 2563,
+      "title": "WRC 5 - FIA World Rally Championship",
+      "console": "Xbox One",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 2566,
+      "title": "WRC 8",
+      "console": "Xbox One",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 2577,
+      "title": "WWE 2K23",
+      "console": "Xbox One",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 2590,
+      "title": "Zombie Army Trilogy",
+      "console": "Xbox One",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    }
+  ],
   "availability_changes": [
     {
       "game_id": 530,
@@ -303,6 +1022,55 @@
       "console": "Switch",
       "new_status": "Esaurito",
       "old_status": "Disponibile"
+    },
+    {
+      "game_id": 3272,
+      "title": "Full Spectrum Warrior",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 3711,
+      "title": "Second Sight",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 4791,
+      "title": "Tomb Raider Underworld",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 5807,
+      "title": "Dragon's Dogma: Dark Arisen",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 8908,
+      "title": "Mouse P.I. For Hire",
+      "console": "PS5",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 13194,
+      "title": "Dead Cells",
+      "console": "Switch",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 13102,
+      "title": "Arkanoid Eternal Battle Limited Edition w/3D Lenticular, Booklet",
+      "console": "Switch",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
     }
   ],
   "errors": []
