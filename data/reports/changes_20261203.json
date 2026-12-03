@@ -1,15 +1,15 @@
 {
   "metadata": {
-    "generated_at": "2026-12-03T19:27:30.069607",
+    "generated_at": "2026-12-03T23:28:41.111762",
     "date": "2026-12-03",
     "duration_sec": 167.7,
-    "total_scraped": 41505
+    "total_scraped": 55341
   },
   "summary": {
     "new_games": 2,
     "price_changes": 0,
-    "availability_changes": 478,
-    "unchanged": 41025,
+    "availability_changes": 479,
+    "unchanged": 54860,
     "errors": 0
   },
   "new_games": [
@@ -3371,6 +3371,13 @@
       "game_id": 13057,
       "title": "WRC Generations",
       "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 779,
+      "title": "Dragonball Z Burst Limit",
+      "console": "Xbox 360",
       "new_status": "Esaurito",
       "old_status": "Disponibile"
     }
