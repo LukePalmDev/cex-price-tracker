@@ -1,18 +1,25 @@
 {
   "metadata": {
-    "generated_at": "2026-12-03T06:34:36.572267",
+    "generated_at": "2026-12-03T14:27:24.348406",
     "date": "2026-12-03",
-    "duration_sec": 138.7,
-    "total_scraped": 13834
+    "duration_sec": 195.8,
+    "total_scraped": 27669
   },
   "summary": {
-    "new_games": 0,
+    "new_games": 1,
     "price_changes": 0,
-    "availability_changes": 2,
-    "unchanged": 13832,
+    "availability_changes": 28,
+    "unchanged": 27640,
     "errors": 0
   },
-  "new_games": [],
+  "new_games": [
+    {
+      "game_id": 13838,
+      "title": "Lets Sing Abba",
+      "console": "Switch",
+      "price": 30
+    }
+  ],
   "price_changes": [],
   "availability_changes": [
     {
@@ -26,6 +33,188 @@
       "game_id": 11869,
       "title": "Spectrobes 2: Oltre I Portali",
       "console": "DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 1512,
+      "title": "Driver San Francisco",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 2519,
+      "title": "UFC 4",
+      "console": "Xbox One",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 2842,
+      "title": "Indiana Jones e l’Antico Cerchio",
+      "console": "Xbox Series",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 3278,
+      "title": "G1 Jockey 4",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 3369,
+      "title": "Hugo:Cannon Cruise",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 3387,
+      "title": "International Superstar Soccer 3",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 4367,
+      "title": "King Of Route 66",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 4545,
+      "title": "Pilot Down",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4647,
+      "title": "Sega Soccer Slam",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 3837,
+      "title": "Starsky & Hutch",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 3916,
+      "title": "Tony Hawk's Proskater 4",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 3918,
+      "title": "Tony Hawk's Underground",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4798,
+      "title": "Turbo Trucks",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4381,
+      "title": "Le Mans 24 Orr",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 3421,
+      "title": "King of Fighters 2000-2001",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 4487,
+      "title": "Need for Speed: Hot Pursuit 2",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4801,
+      "title": "Twisted Metal Black",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6026,
+      "title": "Skylander Imaginators Starter Pack",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6033,
+      "title": "Skylanders Trap Team Starter Pack",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6853,
+      "title": "Commandos 2 & Praetorians HD Remaster",
+      "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 13762,
+      "title": "Yakuza: Like a Dragon (Senza DLC)",
+      "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 10338,
+      "title": "Chicken Riot",
+      "console": "Wii",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11410,
+      "title": "Bunnyz",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11709,
+      "title": "Monopoly",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 12550,
+      "title": "Evil Nun: The Broken Mask",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 12738,
+      "title": "Marvel Ultimate Alliance 3: The Black Order",
+      "console": "Switch",
       "new_status": "Esaurito",
       "old_status": "Disponibile"
     }
