@@ -1,18 +1,25 @@
 {
   "metadata": {
-    "generated_at": "2026-12-04T12:43:40.913232",
+    "generated_at": "2026-12-04T14:31:34.193597",
     "date": "2026-12-04",
-    "duration_sec": 156.8,
-    "total_scraped": 13836
+    "duration_sec": 125.3,
+    "total_scraped": 27673
   },
   "summary": {
-    "new_games": 0,
+    "new_games": 1,
     "price_changes": 101,
-    "availability_changes": 436,
-    "unchanged": 13299,
+    "availability_changes": 442,
+    "unchanged": 27132,
     "errors": 0
   },
-  "new_games": [],
+  "new_games": [
+    {
+      "game_id": 13840,
+      "title": "Asterix & Obelix XXL Romastered",
+      "console": "PS5",
+      "price": 18
+    }
+  ],
   "price_changes": [
     {
       "game_id": 10,
@@ -3896,6 +3903,27 @@
       "console": "Switch",
       "new_status": "Disponibile",
       "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1694,
+      "title": "Pro Evolution Soccer (PES) 2017",
+      "console": "Xbox 360",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 4434,
+      "title": "Michigan: Report from Hell (Italia)",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 10946,
+      "title": "Hair Stylist Crea Il Tuo Look",
+      "console": "DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
     }
   ],
   "errors": []
