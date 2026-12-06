@@ -1,19 +1,370 @@
 {
   "metadata": {
-    "generated_at": "2026-12-06T05:34:08.614503",
+    "generated_at": "2026-12-06T15:26:06.112688",
     "date": "2026-12-06",
-    "duration_sec": 159.4,
-    "total_scraped": 13841
+    "duration_sec": 170.6,
+    "total_scraped": 27682
   },
   "summary": {
     "new_games": 0,
     "price_changes": 0,
-    "availability_changes": 0,
-    "unchanged": 13841,
+    "availability_changes": 50,
+    "unchanged": 27632,
     "errors": 0
   },
   "new_games": [],
   "price_changes": [],
-  "availability_changes": [],
+  "availability_changes": [
+    {
+      "game_id": 208,
+      "title": "Harry Potter E Il Calice Di Fu",
+      "console": "Xbox",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 1470,
+      "title": "Condemned 2",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1697,
+      "title": "Race Driver: Grid Reloaded",
+      "console": "Xbox 360",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 1845,
+      "title": "Zone Of Enders + Anubis: HD Collection",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1955,
+      "title": "Crew, The: Motorfest (Senza DLC)",
+      "console": "Xbox One",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 1961,
+      "title": "Dakar 18",
+      "console": "Xbox One",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 2403,
+      "title": "Shadow Of The Tomb Raider - Definitive Edition",
+      "console": "Xbox One",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 2468,
+      "title": "Syberia 3",
+      "console": "Xbox One",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 2700,
+      "title": "Metro Exodus: Complete Edition",
+      "console": "Xbox CrossGen",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 3012,
+      "title": "Battle Engine Aquila",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4090,
+      "title": "Commandos 2: Men Of Courage",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 3173,
+      "title": "Dropship",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4818,
+      "title": "Vexx",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4009,
+      "title": "Battlefield 2 Modern Combat",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 3330,
+      "title": "Guitar Hero",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 3983,
+      "title": "Army Men Sarges War",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4117,
+      "title": "Dark chronicle",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 4145,
+      "title": "Digimon World 4",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 4582,
+      "title": "Rampage Total Destruction",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 3906,
+      "title": "Toca Race Driver 3",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 5166,
+      "title": "Gatto Con Gli Stivali",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 5353,
+      "title": "Nascar 09",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 6014,
+      "title": "Shift 2 Unleashed",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6026,
+      "title": "Skylander Imaginators Starter Pack",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 6033,
+      "title": "Skylanders Trap Team Starter Pack",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 5559,
+      "title": "Star Wars: The Clone Wars: Gli Eroi Della Repubblica",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 5888,
+      "title": "Killer Is Dead Fan Ed. w/Diorama, Artbook & OST (No DLC)",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 7976,
+      "title": "Grand Kingdom",
+      "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 7876,
+      "title": "Dex (PS4)",
+      "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 7913,
+      "title": "EA Sports FC 27",
+      "console": "PS4",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 7944,
+      "title": "Five Nights at Freddy's: Help Wanted",
+      "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 8600,
+      "title": "Dragon Ball: FighterZ (Senza DLC)",
+      "console": "PS5",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9225,
+      "title": "Wanderer: The Fragments of Fate (PSVR2)",
+      "console": "PS5",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9240,
+      "title": "Wild Bastards",
+      "console": "PS5",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 11412,
+      "title": "C.O.P: The Recruit",
+      "console": "DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 11503,
+      "title": "Final Fantasy Crystal Chronicles Ring of Fates",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11506,
+      "title": "Final Fantasy IV",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11547,
+      "title": "Grand Theft Auto Chinatown Wars",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11822,
+      "title": "Resident Evil Deadly Silence",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11949,
+      "title": "Trauma Center: Under the Knife",
+      "console": "DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 12036,
+      "title": "Bravely Default",
+      "console": "3DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 12167,
+      "title": "Kingdom Hearts 3D - Dream Drop Distance",
+      "console": "3DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 12512,
+      "title": "DioField Chronicle, The",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 12513,
+      "title": "Disaster Report 4: Summer Memories",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13261,
+      "title": "Garfield 2 in 1: Game Collection",
+      "console": "Switch",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 13359,
+      "title": "Monster High: Skulltimate Secrets",
+      "console": "Switch",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 13500,
+      "title": "Stubbs the Zombie in Rebel Without a Pulse",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 12632,
+      "title": "Hyrule Warriors: Definitive Edition",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13351,
+      "title": "Metal Gear Solid Master Collection Vol. 1",
+      "console": "Switch",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 12846,
+      "title": "Pikmin 3 Deluxe",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    }
+  ],
   "errors": []
 }
