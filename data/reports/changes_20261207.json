@@ -1,24 +1,547 @@
 {
   "metadata": {
-    "generated_at": "2026-12-07T05:56:54.921998",
+    "generated_at": "2026-12-07T18:47:34.877361",
     "date": "2026-12-07",
-    "duration_sec": 157.4,
-    "total_scraped": 27682
+    "duration_sec": 170.2,
+    "total_scraped": 41526
   },
   "summary": {
-    "new_games": 0,
+    "new_games": 3,
     "price_changes": 0,
-    "availability_changes": 1,
-    "unchanged": 27681,
+    "availability_changes": 73,
+    "unchanged": 41450,
     "errors": 0
   },
-  "new_games": [],
+  "new_games": [
+    {
+      "game_id": 13845,
+      "title": "Let's Sing 2022  (Solo Gioco)",
+      "console": "Xbox One",
+      "price": 20
+    },
+    {
+      "game_id": 13846,
+      "title": "Hot Wheels Let's Race: Ultimate Speed",
+      "console": "PS5",
+      "price": 25
+    },
+    {
+      "game_id": 13847,
+      "title": "Mighty Morphin Power Rangers: Rita's Rewind",
+      "console": "PS5",
+      "price": 28
+    }
+  ],
   "price_changes": [],
   "availability_changes": [
     {
       "game_id": 10943,
       "title": "Guitar Hero On Tour + Guitar Grip",
       "console": "DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 712,
+      "title": "Cursed Crusade",
+      "console": "Xbox 360",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 1659,
+      "title": "NHL 13",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1843,
+      "title": "XCOM Enemy Within",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 611,
+      "title": "Assassin's Creed IV Black Flag & Assassin's Creed Rogue (3 Disc)",
+      "console": "Xbox 360",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 784,
+      "title": "Dynasty Warriors 5 Empires",
+      "console": "Xbox 360",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 1545,
+      "title": "Forza Horizon 2",
+      "console": "Xbox 360",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 1799,
+      "title": "Transformers - La Battaglia Per Cybertron",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1842,
+      "title": "X-Men Origins: Wolverine",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1859,
+      "title": "Age Of Wonders: Planetfall (Senza DLC)",
+      "console": "Xbox One",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1998,
+      "title": "Dirt Rally 2.0 (Senza DLC)",
+      "console": "Xbox One",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 2268,
+      "title": "Naruto to Boruto: Shinobi Striker",
+      "console": "Xbox One",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 2597,
+      "title": "Aliens: Fireteam Elite",
+      "console": "Xbox CrossGen",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 2752,
+      "title": "Subnautica: Below Zero",
+      "console": "Xbox CrossGen",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4002,
+      "title": "Barnyard",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 4006,
+      "title": "Batman:Rise of Sin Tzu",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 4175,
+      "title": "Duel Masters",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 3249,
+      "title": "Football Manager 04",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 4403,
+      "title": "Madden NFL 08",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 4700,
+      "title": "SOCOM 3: US Navy SEALs",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 4717,
+      "title": "Splashdown 2",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 4802,
+      "title": "Ty La Tigre Della Tasmania",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 3013,
+      "title": "Battlestar Galactica",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 3002,
+      "title": "Avventure di Lupin III, Le: Il Tesoro del Re Stregone",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4105,
+      "title": "Curioso Come George",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 4145,
+      "title": "Digimon World 4",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4167,
+      "title": "Drakan - The Ancients' Gates",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 3332,
+      "title": "Guitar Hero Metallica Solo Software",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 4365,
+      "title": "King Of Fighters XI",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4733,
+      "title": "Star Wars Battlefront II",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 3859,
+      "title": "Super Monkey Ball Deluxe",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 4770,
+      "title": "Tenchu: Fatal Shadows",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4833,
+      "title": "Way Of The Samurai 2",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4950,
+      "title": "Ben 10: Ultimate Alien - Cosmic Destruction",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 5251,
+      "title": "L'Era Glaciale 4 Giochi Polari",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 5993,
+      "title": "Ratatuille",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6000,
+      "title": "Rock Band - AC/DC Live",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 6105,
+      "title": "White Knight Chronicles",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 5623,
+      "title": "Transformers LA Battaglia PER Cybertron",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6147,
+      "title": "Asterix & Obelix XXL2 Wifix",
+      "console": "PSP",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6310,
+      "title": "Grand Theft Auto: Chinatown Wars",
+      "console": "PSP",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 6324,
+      "title": "Hellboy - Science Of Evil",
+      "console": "PSP",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6989,
+      "title": "Escapists 2, The",
+      "console": "PS4",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 7125,
+      "title": "Hunting Simulator 2",
+      "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 8248,
+      "title": "Spirit",
+      "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 7913,
+      "title": "EA Sports FC 27",
+      "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 8465,
+      "title": "Balan Wonderworld",
+      "console": "PS5",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9357,
+      "title": "Gli Incredibili",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9362,
+      "title": "Harry Potter - E il Calice di Fuoco",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9372,
+      "title": "Il Signore Degli Anelli - Le Due Torri",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9476,
+      "title": "Sonic Heroes",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 10319,
+      "title": "Bleach: Shattered Blade",
+      "console": "Wii",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 10331,
+      "title": "Caccia Di Umani - Big Willy",
+      "console": "Wii",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 10440,
+      "title": "LEGO Rock Band",
+      "console": "Wii",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 10194,
+      "title": "Tomb Raider Underworld",
+      "console": "Wii",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 10200,
+      "title": "Tornado Outbreak",
+      "console": "Wii",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 11532,
+      "title": "Giulia Passione Giornalista",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11134,
+      "title": "Pirati Dei Caraibi - Ai Confini Del Mondo",
+      "console": "DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 11166,
+      "title": "Princess On Ice",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11925,
+      "title": "Tinker Bell/Tinker Bell and the Lost Treasure",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11965,
+      "title": "Veterinario Cuccioli Da Salvare",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11667,
+      "title": "Mario Slam Basketball",
+      "console": "DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 12036,
+      "title": "Bravely Default",
+      "console": "3DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 12140,
+      "title": "Hey! Pikmin",
+      "console": "3DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 12167,
+      "title": "Kingdom Hearts 3D - Dream Drop Distance",
+      "console": "3DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 12285,
+      "title": "Poochy & Yoshi's Woolly World",
+      "console": "3DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13141,
+      "title": "Bloodstained: Ritual of the Night",
+      "console": "Switch",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 12628,
+      "title": "House Of The Dead: Remake",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 12765,
+      "title": "MotoGP 18",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13803,
+      "title": "My Fantastic Ranch",
+      "console": "Switch",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 12679,
+      "title": "Legend of Nayuta, The: Boundless Trails",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 12744,
+      "title": "Metroid Dread",
+      "console": "Switch",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 13514,
+      "title": "Taiko no Tatsujin: Drum 'n' Fun! Collector's Ed. w/Drum Set",
+      "console": "Switch",
       "new_status": "Esaurito",
       "old_status": "Disponibile"
     }
