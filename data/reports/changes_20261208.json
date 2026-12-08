@@ -1,15 +1,15 @@
 {
   "metadata": {
-    "generated_at": "2026-12-08T01:15:05.111186",
+    "generated_at": "2026-12-08T06:04:20.484503",
     "date": "2026-12-08",
-    "duration_sec": 204.6,
-    "total_scraped": 13844
+    "duration_sec": 166.2,
+    "total_scraped": 27688
   },
   "summary": {
     "new_games": 0,
     "price_changes": 0,
-    "availability_changes": 1,
-    "unchanged": 13843,
+    "availability_changes": 3,
+    "unchanged": 27685,
     "errors": 0
   },
   "new_games": [],
@@ -19,6 +19,20 @@
       "game_id": 11234,
       "title": "Sims 2",
       "console": "DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 8550,
+      "title": "Dakar Desert Rally",
+      "console": "PS5",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 8738,
+      "title": "Happy Funland (PSVR2)",
+      "console": "PS5",
       "new_status": "Esaurito",
       "old_status": "Disponibile"
     }
