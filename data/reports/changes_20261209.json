@@ -1,0 +1,6052 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-09T03:33:28.166563",
+    "date": "2026-12-09",
+    "duration_sec": 140.9,
+    "total_scraped": 13844
+  },
+  "summary": {
+    "new_games": 0,
+    "price_changes": 754,
+    "availability_changes": 0,
+    "unchanged": 13090,
+    "errors": 0
+  },
+  "new_games": [],
+  "price_changes": [
+    {
+      "game_id": 588,
+      "title": "Ace Combat: Assault Horizon",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 3.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 590,
+      "title": "Alan Wake",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 596,
+      "title": "Amped 3",
+      "console": "Xbox 360",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 598,
+      "title": "Apache",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 604,
+      "title": "Army Of Two",
+      "console": "Xbox 360",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 605,
+      "title": "Army of Two: 40 Giorno",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 608,
+      "title": "Assassin's Creed 3 (2 Dichi)",
+      "console": "Xbox 360",
+      "new_price": 3,
+      "old_price": 4.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 615,
+      "title": "Avatar",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 626,
+      "title": "Battlefield 3 (2 Dichi)",
+      "console": "Xbox 360",
+      "new_price": 3,
+      "old_price": 2.0,
+      "variation_pct": 50.0
+    },
+    {
+      "game_id": 627,
+      "title": "Battlefield 4 (2 Dichi)",
+      "console": "Xbox 360",
+      "new_price": 3,
+      "old_price": 2.5,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 1414,
+      "title": "Battlefield Hardline (2 Dichi)",
+      "console": "Xbox 360",
+      "new_price": 3,
+      "old_price": 2.0,
+      "variation_pct": 50.0
+    },
+    {
+      "game_id": 632,
+      "title": "Battlestations Pacific",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 634,
+      "title": "Beatles Rock Band",
+      "console": "Xbox 360",
+      "new_price": 3,
+      "old_price": 4.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 642,
+      "title": "Bioshock 2",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 643,
+      "title": "Bioshock Infinite",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 650,
+      "title": "Blitz: The League",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 3.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 654,
+      "title": "Borderlands",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 659,
+      "title": "Brink",
+      "console": "Xbox 360",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 663,
+      "title": "Bulletstorm Epic Edition",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 3.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 666,
+      "title": "Burnout Paradise",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 677,
+      "title": "Call of Duty: Advanced Warfare (2 Dichi)",
+      "console": "Xbox 360",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 681,
+      "title": "Call of Duty: Ghosts (2 Dichi)",
+      "console": "Xbox 360",
+      "new_price": 3,
+      "old_price": 4.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 685,
+      "title": "Call Of Juarez: The Cartel",
+      "console": "Xbox 360",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 694,
+      "title": "Clive Barker's Jericho",
+      "console": "Xbox 360",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 697,
+      "title": "Colin McRae Dirt 2",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 700,
+      "title": "Crackdown",
+      "console": "Xbox 360",
+      "new_price": 3,
+      "old_price": 4.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 709,
+      "title": "Crysis 3",
+      "console": "Xbox 360",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 712,
+      "title": "Cursed Crusade",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 716,
+      "title": "Dance Central 2",
+      "console": "Xbox 360",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 717,
+      "title": "Dance Central 3",
+      "console": "Xbox 360",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 734,
+      "title": "Dead Island Riptide",
+      "console": "Xbox 360",
+      "new_price": 3,
+      "old_price": 4.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 735,
+      "title": "Dead or Alive 4",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 739,
+      "title": "Dead Rising 2 - Off The Record",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 751,
+      "title": "Diablo III: Reaper of Souls",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 755,
+      "title": "Dishonored",
+      "console": "Xbox 360",
+      "new_price": 3,
+      "old_price": 4.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 763,
+      "title": "DMC Devil May Cry",
+      "console": "Xbox 360",
+      "new_price": 5,
+      "old_price": 6.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 768,
+      "title": "Dragon Age Inquisition (2 Dichi)",
+      "console": "Xbox 360",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 778,
+      "title": "Dragonball Xenoverse",
+      "console": "Xbox 360",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 783,
+      "title": "Duke Nukem Forever",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 788,
+      "title": "EA Sports Active 2 (Game Only)",
+      "console": "Xbox 360",
+      "new_price": 3,
+      "old_price": 2.0,
+      "variation_pct": 50.0
+    },
+    {
+      "game_id": 790,
+      "title": "Elder Scroll V: Skyrim",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 799,
+      "title": "Eragon",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 800,
+      "title": "Escape Dead Island",
+      "console": "Xbox 360",
+      "new_price": 3,
+      "old_price": 2.0,
+      "variation_pct": 50.0
+    },
+    {
+      "game_id": 803,
+      "title": "F1 2010",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 3.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 804,
+      "title": "F1 2011",
+      "console": "Xbox 360",
+      "new_price": 3,
+      "old_price": 3.5,
+      "variation_pct": -14.29
+    },
+    {
+      "game_id": 815,
+      "title": "Fallout 3 - Broken Steel/Point Lookout",
+      "console": "Xbox 360",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 819,
+      "title": "Far Cry 2",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 826,
+      "title": "Fear 2",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 837,
+      "title": "FIFA Street",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 841,
+      "title": "Fight Night Round 4",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 3.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 843,
+      "title": "Final Fantasy XIII (3 Dischi)",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 845,
+      "title": "Final Fantasy XIII-2",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 854,
+      "title": "Forza Motorsport 3 (2 Dichi)",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 855,
+      "title": "Forza Motorsport 3 Collezione Ultimate (2 Dichi)",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 860,
+      "title": "Fuel",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 3.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 865,
+      "title": "Gears of War",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 872,
+      "title": "Ghost Recon: Advanced Warfighter",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 3.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 900,
+      "title": "Halo Wars",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 923,
+      "title": "Injustice: Gods Among Us",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 924,
+      "title": "Injustice: Gods Among Us - Ultimate Edition",
+      "console": "Xbox 360",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 928,
+      "title": "Just Dance 2015",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 939,
+      "title": "Kinect joy ride",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 961,
+      "title": "Lego Batman 3",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 967,
+      "title": "LEGO Jurassic World",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 973,
+      "title": "Lego Star Wars 3: The Clone Wars",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 974,
+      "title": "Lego star wars il risveglio della forza",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 997,
+      "title": "Madden NFL 25",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 3.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 1004,
+      "title": "Mass Effect",
+      "console": "Xbox 360",
+      "new_price": 3,
+      "old_price": 4.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 1005,
+      "title": "Mass Effect 2 (2 Dichi)",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 1007,
+      "title": "Mass Effect 3 (2 Discs)",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 1010,
+      "title": "Medal Of Honor",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 1011,
+      "title": "Medal of Honor Airborne",
+      "console": "Xbox 360",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 1012,
+      "title": "Medal of Honor: Warfighter (2 Dichi)",
+      "console": "Xbox 360",
+      "new_price": 3,
+      "old_price": 4.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 1017,
+      "title": "Metal Gear Solid V Ground Zeroes",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 1027,
+      "title": "Mirror's Edge",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 1029,
+      "title": "MMA: Mixed Martial Arts",
+      "console": "Xbox 360",
+      "new_price": 3,
+      "old_price": 4.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 1032,
+      "title": "Mondiali FIFA Sudafrica 2010",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 1042,
+      "title": "Moto GP 07",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 1045,
+      "title": "Moto GP 13",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 1047,
+      "title": "Moto GP 15",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 1048,
+      "title": "Moto GP 2006",
+      "console": "Xbox 360",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 1052,
+      "title": "Mud Fim Motocross World Championship",
+      "console": "Xbox 360",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 1053,
+      "title": "Murdered: Soul Suspect",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 1057,
+      "title": "MXGP",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 1061,
+      "title": "Naruto - Rise Of A Ninja",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 1062,
+      "title": "Naruto Shippuden Ult. Ninja Storm Generations",
+      "console": "Xbox 360",
+      "new_price": 3,
+      "old_price": 4.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 1069,
+      "title": "National Geographic: Nat Geo Quiz! Wild Life",
+      "console": "Xbox 360",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 1070,
+      "title": "NBA 2K10",
+      "console": "Xbox 360",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 1075,
+      "title": "NBA 2K15",
+      "console": "Xbox 360",
+      "new_price": 3,
+      "old_price": 4.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 1076,
+      "title": "NBA 2K16",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 1082,
+      "title": "NBA Live 06",
+      "console": "Xbox 360",
+      "new_price": 3,
+      "old_price": 4.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 1083,
+      "title": "NBA Live 07",
+      "console": "Xbox 360",
+      "new_price": 2,
+      "old_price": 2.5,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 1088,
+      "title": "Need For Speed Hot Pursuit",
+      "console": "Xbox 360",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 1096,
+      "title": "Need For Speed: Shift",
+      "console": "Xbox 360",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 1104,
+      "title": "Ninja Gaiden II",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 1110,
+      "title": "Payday 2",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 3.5,
+      "variation_pct": 14.29
+    },
+    {
+      "game_id": 1117,
+      "title": "Plants Vs. Zombies: Garden Warfare",
+      "console": "Xbox 360",
+      "new_price": 3,
+      "old_price": 4.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 1120,
+      "title": "Prince Of Persia: Le Sabbie Dimenticate",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 1121,
+      "title": "Pro Evolution Soccer 2010",
+      "console": "Xbox 360",
+      "new_price": 3,
+      "old_price": 2.0,
+      "variation_pct": 50.0
+    },
+    {
+      "game_id": 1122,
+      "title": "Pro Evolution Soccer 2014",
+      "console": "Xbox 360",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 1126,
+      "title": "Pro Evolution Soccer 6",
+      "console": "Xbox 360",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 1140,
+      "title": "Rage (3 Dischi)",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 3.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 1141,
+      "title": "Rage - Anarchy Edition",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 1145,
+      "title": "Raven Squad",
+      "console": "Xbox 360",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 1161,
+      "title": "Risen 2: Dark Waters",
+      "console": "Xbox 360",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 1165,
+      "title": "Rogue Warrior",
+      "console": "Xbox 360",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 1170,
+      "title": "Sacred 3",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 1172,
+      "title": "Saints Row IV",
+      "console": "Xbox 360",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 1186,
+      "title": "Sega Superstars Tennis",
+      "console": "Xbox 360",
+      "new_price": 3,
+      "old_price": 4.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 1742,
+      "title": "Sims 3 Animali & Co",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 1204,
+      "title": "Smack Down vs Raw 2009",
+      "console": "Xbox 360",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 1205,
+      "title": "Smackdown Vs Raw 2008",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 1206,
+      "title": "Smash Court Tennis 3",
+      "console": "Xbox 360",
+      "new_price": 2,
+      "old_price": 2.5,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 1211,
+      "title": "Sniper Ghost Warrior",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 3.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 1227,
+      "title": "Spiderwick Chronicles",
+      "console": "Xbox 360",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 1232,
+      "title": "Sports Island Freedom",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 1233,
+      "title": "SSX",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 3.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 1767,
+      "title": "Stars Wars Il Potere Della Forza",
+      "console": "Xbox 360",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 1240,
+      "title": "Stormrise",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 3.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 1248,
+      "title": "Super Street Fighter Iv",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 1254,
+      "title": "Surf's Up",
+      "console": "Xbox 360",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 1268,
+      "title": "Tiger Woods PGA Tour 11",
+      "console": "Xbox 360",
+      "new_price": 3,
+      "old_price": 4.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 1274,
+      "title": "Titanfall",
+      "console": "Xbox 360",
+      "new_price": 3,
+      "old_price": 3.5,
+      "variation_pct": -14.29
+    },
+    {
+      "game_id": 1277,
+      "title": "Tom Clancy's End War",
+      "console": "Xbox 360",
+      "new_price": 3,
+      "old_price": 3.5,
+      "variation_pct": -14.29
+    },
+    {
+      "game_id": 1278,
+      "title": "Tom Clancy's H.A.W.X. 2",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 1280,
+      "title": "Tom Clancy's Rainbow Six Vegas 2",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 1281,
+      "title": "Tom Clancy's Splinter Cell Conviction",
+      "console": "Xbox 360",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 1790,
+      "title": "Tomb raider Legend",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 1284,
+      "title": "Tomb Raider Underworld",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 1285,
+      "title": "Tony Hawk's Project 8",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 1286,
+      "title": "Too Human",
+      "console": "Xbox 360",
+      "new_price": 3,
+      "old_price": 4.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 1288,
+      "title": "Top Spin 2",
+      "console": "Xbox 360",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 1290,
+      "title": "Top Spin 4",
+      "console": "Xbox 360",
+      "new_price": 3,
+      "old_price": 4.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 1293,
+      "title": "Transformers The Game",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 1304,
+      "title": "Two Worlds II",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 1307,
+      "title": "UFC 2009 Undisputed",
+      "console": "Xbox 360",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 1314,
+      "title": "Vancouver 2010 - Winter Olympics",
+      "console": "Xbox 360",
+      "new_price": 3,
+      "old_price": 2.5,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 1319,
+      "title": "Virtua Tennis 4",
+      "console": "Xbox 360",
+      "new_price": 3,
+      "old_price": 4.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 1333,
+      "title": "Winter Sports 2010: The Great Tournament",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 3.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 1339,
+      "title": "WRC 2 Fia World Rally Championship",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 1342,
+      "title": "WRC FIA World Rally Championship",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 1344,
+      "title": "WWE 13",
+      "console": "Xbox 360",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 1348,
+      "title": "WWE 2K17",
+      "console": "Xbox 360",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 1361,
+      "title": "Your Shape Fitness Evolved (Kinect)",
+      "console": "Xbox 360",
+      "new_price": 3,
+      "old_price": 4.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 1366,
+      "title": "Zumba Fitness Rush",
+      "console": "Xbox 360",
+      "new_price": 3,
+      "old_price": 4.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 1379,
+      "title": "Adventure Time: Esplora I Sotterranei Perche",
+      "console": "Xbox 360",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 592,
+      "title": "Aliens vs Predator",
+      "console": "Xbox 360",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 1390,
+      "title": "Amazing Spider-Man",
+      "console": "Xbox 360",
+      "new_price": 20,
+      "old_price": 22.0,
+      "variation_pct": -9.09
+    },
+    {
+      "game_id": 597,
+      "title": "Angry Birds Trilogy",
+      "console": "Xbox 360",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 600,
+      "title": "Arcania: Gothic 4",
+      "console": "Xbox 360",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 611,
+      "title": "Assassin's Creed IV Black Flag & Assassin's Creed Rogue (3 Disc)",
+      "console": "Xbox 360",
+      "new_price": 22,
+      "old_price": 20.0,
+      "variation_pct": 10.0
+    },
+    {
+      "game_id": 612,
+      "title": "Assassin's Creed Rogue",
+      "console": "Xbox 360",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 618,
+      "title": "Bakugan: Battle Brawlers",
+      "console": "Xbox 360",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 623,
+      "title": "Batman Arkham City GOTY (2 Dischi)",
+      "console": "Xbox 360",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 1410,
+      "title": "Batman: Arkham Origins (2 Dichi)",
+      "console": "Xbox 360",
+      "new_price": 20,
+      "old_price": 18.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 1416,
+      "title": "Beautiful Katamari",
+      "console": "Xbox 360",
+      "new_price": 20,
+      "old_price": 18.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 637,
+      "title": "Ben 10 Omniverse",
+      "console": "Xbox 360",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 641,
+      "title": "Bioshock",
+      "console": "Xbox 360",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 656,
+      "title": "Borderlands Collection - Borderlands + Borderlands 2",
+      "console": "Xbox 360",
+      "new_price": 20,
+      "old_price": 18.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 664,
+      "title": "Bully Scholarship Edition",
+      "console": "Xbox 360",
+      "new_price": 32,
+      "old_price": 35.0,
+      "variation_pct": -8.57
+    },
+    {
+      "game_id": 668,
+      "title": "Burnout Revenge",
+      "console": "Xbox 360",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 1446,
+      "title": "Call of Duty: 3",
+      "console": "Xbox 360",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 689,
+      "title": "Cars 3 In Gara per la Vittoria",
+      "console": "Xbox 360",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 702,
+      "title": "Crash Il Dominio Sui Mutanti",
+      "console": "Xbox 360",
+      "new_price": 28,
+      "old_price": 25.0,
+      "variation_pct": 12.0
+    },
+    {
+      "game_id": 713,
+      "title": "Damage Inc Pacific Squadron WWII",
+      "console": "Xbox 360",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 718,
+      "title": "Dante's Inferno",
+      "console": "Xbox 360",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 733,
+      "title": "Dead Island Game of the Year Edition",
+      "console": "Xbox 360",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 742,
+      "title": "Dead Space 2 (2 Dichi)",
+      "console": "Xbox 360",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 743,
+      "title": "Dead Space 3 (2 Dichi)",
+      "console": "Xbox 360",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 1493,
+      "title": "Deadpool",
+      "console": "Xbox 360",
+      "new_price": 42,
+      "old_price": 40.0,
+      "variation_pct": 5.0
+    },
+    {
+      "game_id": 749,
+      "title": "Devil May Cry HD Collection",
+      "console": "Xbox 360",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 1501,
+      "title": "Disney Infinity - Starter Pack",
+      "console": "Xbox 360",
+      "new_price": 8,
+      "old_price": 6.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 1508,
+      "title": "Dragon Age: Origins - Awakenings",
+      "console": "Xbox 360",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 771,
+      "title": "Dragon Ball: Raging Blast 2",
+      "console": "Xbox 360",
+      "new_price": 22,
+      "old_price": 20.0,
+      "variation_pct": 10.0
+    },
+    {
+      "game_id": 775,
+      "title": "Dragon's Dogma",
+      "console": "Xbox 360",
+      "new_price": 8,
+      "old_price": 6.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 776,
+      "title": "Dragon's Dogma: Dark Arisen",
+      "console": "Xbox 360",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 777,
+      "title": "Dragonball Raging Blast",
+      "console": "Xbox 360",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 780,
+      "title": "Dragonball Z: Battle of Z",
+      "console": "Xbox 360",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 781,
+      "title": "Dragonball Z: For Kinect",
+      "console": "Xbox 360",
+      "new_price": 22,
+      "old_price": 20.0,
+      "variation_pct": 10.0
+    },
+    {
+      "game_id": 784,
+      "title": "Dynasty Warriors 5 Empires",
+      "console": "Xbox 360",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 786,
+      "title": "Dynasty Warriors 8",
+      "console": "Xbox 360",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 794,
+      "title": "Elder Scrolls V: Skyrim Legendary Edition (2 Disc)",
+      "console": "Xbox 360",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 797,
+      "title": "Enslaved Odyssey to the West",
+      "console": "Xbox 360",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 798,
+      "title": "Epic Mickey 2",
+      "console": "Xbox 360",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 802,
+      "title": "Evil Within",
+      "console": "Xbox 360",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 805,
+      "title": "F1 2012",
+      "console": "Xbox 360",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 807,
+      "title": "Fable 2 GOTY Edition",
+      "console": "Xbox 360",
+      "new_price": 25,
+      "old_price": 22.0,
+      "variation_pct": 13.64
+    },
+    {
+      "game_id": 810,
+      "title": "Fable III/3",
+      "console": "Xbox 360",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 816,
+      "title": "Fallout 3 GOTY Ed 2 Disc",
+      "console": "Xbox 360",
+      "new_price": 28,
+      "old_price": 25.0,
+      "variation_pct": 12.0
+    },
+    {
+      "game_id": 835,
+      "title": "FIFA 18",
+      "console": "Xbox 360",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 836,
+      "title": "FIFA 19",
+      "console": "Xbox 360",
+      "new_price": 32,
+      "old_price": 35.0,
+      "variation_pct": -8.57
+    },
+    {
+      "game_id": 839,
+      "title": "Fight Night Champion",
+      "console": "Xbox 360",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 844,
+      "title": "Final Fantasy XIII Edizione Limitata Da Collezione",
+      "console": "Xbox 360",
+      "new_price": 30,
+      "old_price": 28.0,
+      "variation_pct": 7.14
+    },
+    {
+      "game_id": 846,
+      "title": "Fist of the North Star: Ken's Rage",
+      "console": "Xbox 360",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 852,
+      "title": "Forza Horizon",
+      "console": "Xbox 360",
+      "new_price": 28,
+      "old_price": 30.0,
+      "variation_pct": -6.67
+    },
+    {
+      "game_id": 861,
+      "title": "Fuse",
+      "console": "Xbox 360",
+      "new_price": 8,
+      "old_price": 6.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 864,
+      "title": "Game Party - In Motion",
+      "console": "Xbox 360",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 867,
+      "title": "Gears of War 3",
+      "console": "Xbox 360",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 876,
+      "title": "Grand Theft Auto Episodes From Liberty City",
+      "console": "Xbox 360",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 877,
+      "title": "Grand Theft Auto IV",
+      "console": "Xbox 360",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 878,
+      "title": "Grand Theft Auto San Andreas",
+      "console": "Xbox 360",
+      "new_price": 30,
+      "old_price": 28.0,
+      "variation_pct": 7.14
+    },
+    {
+      "game_id": 881,
+      "title": "Gray Matter",
+      "console": "Xbox 360",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 890,
+      "title": "Guitar Hero 6 - Warriors Of Rock (Solo)",
+      "console": "Xbox 360",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 895,
+      "title": "Halo 3",
+      "console": "Xbox 360",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 897,
+      "title": "Halo 3 ODST Truppe D'Assalto Orbitali (2 Dichi)",
+      "console": "Xbox 360",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 899,
+      "title": "Halo Reach",
+      "console": "Xbox 360",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 901,
+      "title": "Halo Wars + Halo 3",
+      "console": "Xbox 360",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 903,
+      "title": "Happy feet 2",
+      "console": "Xbox 360",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 909,
+      "title": "Hitman Absolution",
+      "console": "Xbox 360",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 910,
+      "title": "Hitman Trilogy",
+      "console": "Xbox 360",
+      "new_price": 20,
+      "old_price": 18.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 911,
+      "title": "Hitman: Blood Money",
+      "console": "Xbox 360",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 916,
+      "title": "Il Gatto con Gli Stivali",
+      "console": "Xbox 360",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 917,
+      "title": "Il Padrino 2",
+      "console": "Xbox 360",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 1586,
+      "title": "Incredibile Hulk",
+      "console": "Xbox 360",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 927,
+      "title": "Just Dance 2014",
+      "console": "Xbox 360",
+      "new_price": 8,
+      "old_price": 6.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 930,
+      "title": "Just Dance 2018",
+      "console": "Xbox 360",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 932,
+      "title": "Just Dance 4",
+      "console": "Xbox 360",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 935,
+      "title": "Kane & Lynch 2: Dogs Days",
+      "console": "Xbox 360",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 940,
+      "title": "Kinect Rush",
+      "console": "Xbox 360",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 942,
+      "title": "Kinect Sports Stagione 2",
+      "console": "Xbox 360",
+      "new_price": 8,
+      "old_price": 6.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 943,
+      "title": "Kinect Sports Ultimate Collection",
+      "console": "Xbox 360",
+      "new_price": 8,
+      "old_price": 15.0,
+      "variation_pct": -46.67
+    },
+    {
+      "game_id": 950,
+      "title": "L'era Glaciale 3 - L'alba Dei Dinosauri",
+      "console": "Xbox 360",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 951,
+      "title": "L'Era Glaciale 4 Giochi Polari",
+      "console": "Xbox 360",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 955,
+      "title": "Lara Croft Tomb Raider Leged",
+      "console": "Xbox 360",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 956,
+      "title": "Last Remnant (2 Dichi)",
+      "console": "Xbox 360",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 957,
+      "title": "Left 4 Dead 2",
+      "console": "Xbox 360",
+      "new_price": 22,
+      "old_price": 20.0,
+      "variation_pct": 10.0
+    },
+    {
+      "game_id": 962,
+      "title": "Lego Harry Potter Anni 5-7",
+      "console": "Xbox 360",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 1613,
+      "title": "LEGO Hobbit",
+      "console": "Xbox 360",
+      "new_price": 18,
+      "old_price": 20.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 963,
+      "title": "Lego Il Signore Degli Anelli",
+      "console": "Xbox 360",
+      "new_price": 22,
+      "old_price": 20.0,
+      "variation_pct": 10.0
+    },
+    {
+      "game_id": 964,
+      "title": "Lego Indiana Jones / Kung-Fu Panda 2 Disc",
+      "console": "Xbox 360",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 965,
+      "title": "Lego Indiana Jones 2 L'avventura Continua",
+      "console": "Xbox 360",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 975,
+      "title": "Lego Star Wars: La Saga Completa",
+      "console": "Xbox 360",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 985,
+      "title": "Lost Odyssey (4 Discs)",
+      "console": "Xbox 360",
+      "new_price": 30,
+      "old_price": 28.0,
+      "variation_pct": 7.14
+    },
+    {
+      "game_id": 1628,
+      "title": "Marvel La Grande Alleanza 2",
+      "console": "Xbox 360",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 1003,
+      "title": "Marvel Vs Capcom 3",
+      "console": "Xbox 360",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 1018,
+      "title": "Metal Gear Solid V: The Phantom Pain",
+      "console": "Xbox 360",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 1019,
+      "title": "Metal Gear Solid: HD Collection",
+      "console": "Xbox 360",
+      "new_price": 32,
+      "old_price": 30.0,
+      "variation_pct": 6.67
+    },
+    {
+      "game_id": 1023,
+      "title": "Midnight Club: Los Angeles",
+      "console": "Xbox 360",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 1024,
+      "title": "Minecraft",
+      "console": "Xbox 360",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 1036,
+      "title": "Mortal Kombat",
+      "console": "Xbox 360",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 1090,
+      "title": "Need For Speed ProStreet",
+      "console": "Xbox 360",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 1093,
+      "title": "Need for Speed: Carbon",
+      "console": "Xbox 360",
+      "new_price": 25,
+      "old_price": 22.0,
+      "variation_pct": 13.64
+    },
+    {
+      "game_id": 1668,
+      "title": "Ninja Gaiden 3 - Razor's Edge",
+      "console": "Xbox 360",
+      "new_price": 20,
+      "old_price": 18.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 1682,
+      "title": "Peter Jackson's King Kong",
+      "console": "Xbox 360",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 1694,
+      "title": "Pro Evolution Soccer (PES) 2017",
+      "console": "Xbox 360",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 1697,
+      "title": "Race Driver: Grid Reloaded",
+      "console": "Xbox 360",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 1705,
+      "title": "Rayman Legends",
+      "console": "Xbox 360",
+      "new_price": 20,
+      "old_price": 18.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 1146,
+      "title": "Rayman Origins",
+      "console": "Xbox 360",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 1152,
+      "title": "Resident Evil 5 - Gold Edition",
+      "console": "Xbox 360",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 1155,
+      "title": "Resident Evil: Operation Raccoon City",
+      "console": "Xbox 360",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 1713,
+      "title": "Resonance of Fate",
+      "console": "Xbox 360",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 1159,
+      "title": "Rise of Tomb Raider (18)",
+      "console": "Xbox 360",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 1171,
+      "title": "Saints Row 2",
+      "console": "Xbox 360",
+      "new_price": 8,
+      "old_price": 6.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 1737,
+      "title": "Serious Sam Collection",
+      "console": "Xbox 360",
+      "new_price": 25,
+      "old_price": 22.0,
+      "variation_pct": 13.64
+    },
+    {
+      "game_id": 1190,
+      "title": "Sherlock Holmes VS Jack The Ripper",
+      "console": "Xbox 360",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 1192,
+      "title": "Shrek 4 - E Vissero Felici E Contenti",
+      "console": "Xbox 360",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 1193,
+      "title": "Shrek Terzo",
+      "console": "Xbox 360",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 1194,
+      "title": "Signore Degli Anelli, Il: Guerra del Nord",
+      "console": "Xbox 360",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 1195,
+      "title": "Silent Hill Downpour",
+      "console": "Xbox 360",
+      "new_price": 38,
+      "old_price": 35.0,
+      "variation_pct": 8.57
+    },
+    {
+      "game_id": 1199,
+      "title": "Singularity",
+      "console": "Xbox 360",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 1215,
+      "title": "Sonic & Sega All-Stars Racing",
+      "console": "Xbox 360",
+      "new_price": 18,
+      "old_price": 20.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 1216,
+      "title": "Sonic Free Riders (Kinect)",
+      "console": "Xbox 360",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 13600,
+      "title": "Sonic Unleashed",
+      "console": "Xbox 360",
+      "new_price": 20,
+      "old_price": 18.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 1220,
+      "title": "Soul Calibur IV",
+      "console": "Xbox 360",
+      "new_price": 8,
+      "old_price": 6.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 1223,
+      "title": "Spec Ops: The Line",
+      "console": "Xbox 360",
+      "new_price": 32,
+      "old_price": 30.0,
+      "variation_pct": 6.67
+    },
+    {
+      "game_id": 1228,
+      "title": "Splinter Cell: Blacklist (2 Dichi)",
+      "console": "Xbox 360",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 1237,
+      "title": "Stars Wars Il Potere Della Forza Sith Edition (2 Disc)",
+      "console": "Xbox 360",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 1242,
+      "title": "Street Fighter IV",
+      "console": "Xbox 360",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 1243,
+      "title": "Street Fighter X Tekken",
+      "console": "Xbox 360",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 1259,
+      "title": "Tekken Tag Tournament 2",
+      "console": "Xbox 360",
+      "new_price": 20,
+      "old_price": 18.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 1262,
+      "title": "Terra Di Mezzo: L'Ombra Di Mordor (2 Dichi)",
+      "console": "Xbox 360",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 1263,
+      "title": "Test Drive Unlimited",
+      "console": "Xbox 360",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 1264,
+      "title": "Test Drive Unlimited 2",
+      "console": "Xbox 360",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 1275,
+      "title": "TMNT tartarughe ninja",
+      "console": "Xbox 360",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 1283,
+      "title": "Tomb Raider",
+      "console": "Xbox 360",
+      "new_price": 8,
+      "old_price": 6.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 1294,
+      "title": "Transformers: Dark Of The Moon",
+      "console": "Xbox 360",
+      "new_price": 20,
+      "old_price": 18.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 1814,
+      "title": "Una Notte Al Museo 2",
+      "console": "Xbox 360",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 1325,
+      "title": "Wanted: Weapon Of Fate",
+      "console": "Xbox 360",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 1349,
+      "title": "WWE All-Stars",
+      "console": "Xbox 360",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 1842,
+      "title": "X-Men Origins: Wolverine",
+      "console": "Xbox 360",
+      "new_price": 22,
+      "old_price": 20.0,
+      "variation_pct": 10.0
+    },
+    {
+      "game_id": 4886,
+      "title": "007: Quantum Of Solace",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 4887,
+      "title": "Ace Combat Assault Horizon",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5705,
+      "title": "Adventure Time: Finn E Jake Detective",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 4891,
+      "title": "After Hours Athletes",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 4893,
+      "title": "Air Conflicts: Vietnam",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 4895,
+      "title": "Alien Isolation",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 4896,
+      "title": "Aliens - Colonial Marines",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 4897,
+      "title": "Aliens vs Predator",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 4898,
+      "title": "Alone In The Dark: Inferno",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 4899,
+      "title": "Alpha Protocol",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 4903,
+      "title": "Angry Birds Star Wars",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 4905,
+      "title": "Apache",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 4909,
+      "title": "Army of Two",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 4910,
+      "title": "Army of Two Il Quarantesimo Giorno",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 6.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 4911,
+      "title": "Army Of Two: The Devil's Cartel",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 4914,
+      "title": "Assassin's Creed 2",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 4915,
+      "title": "Assassin's Creed Brotherhood",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 4916,
+      "title": "Assassin's Creed II/2 (15) GOTY Ed",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 4920,
+      "title": "Assassin's Creed Revelations",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 4926,
+      "title": "Bakugan 2 - I Difensori Della Terra",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 4927,
+      "title": "Bakugan: Battle Brawlers",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 4928,
+      "title": "Band Hero",
+      "console": "PS3",
+      "new_price": 2,
+      "old_price": 2.5,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 4930,
+      "title": "Batman Arkham Asylum GOTY",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 4933,
+      "title": "Batman: Arkham City",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 6.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 4937,
+      "title": "Battlefield 3",
+      "console": "PS3",
+      "new_price": 1.5,
+      "old_price": 2.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 4938,
+      "title": "Battlefield 3 Limited Edition",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 4939,
+      "title": "Battlefield 4",
+      "console": "PS3",
+      "new_price": 2,
+      "old_price": 2.5,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 4940,
+      "title": "Battlefield Bad Company 2",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 4941,
+      "title": "Battlefield Hardline",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 4943,
+      "title": "Battleship",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 4945,
+      "title": "Beatles Rock Band",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 6.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 4947,
+      "title": "Ben 10 Galactic Racing",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 4948,
+      "title": "Ben 10 Omniverse",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 4951,
+      "title": "Beyond: Due Anime",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 4952,
+      "title": "Binary Domain",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 6.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 4953,
+      "title": "Bionic Commando",
+      "console": "PS3",
+      "new_price": 3,
+      "old_price": 4.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 4954,
+      "title": "Bioshock",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 4957,
+      "title": "BioShock Infinite",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 4961,
+      "title": "Blazing Angels 2 Secret Missions",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 4966,
+      "title": "Borderlands",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 4967,
+      "title": "Borderlands 2",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 4968,
+      "title": "Borderlands: The Pre-Sequel",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 4970,
+      "title": "Brink",
+      "console": "PS3",
+      "new_price": 2,
+      "old_price": 1.5,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 4971,
+      "title": "Brothers In Arms Hell's Highway",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 4973,
+      "title": "Bulletstorm",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 6.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 4974,
+      "title": "Bureau - Xcom Declassified",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 4975,
+      "title": "Burnout Paradise",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 3.5,
+      "variation_pct": 42.86
+    },
+    {
+      "game_id": 4980,
+      "title": "Buzz! The Ultimate Music Quiz",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 4981,
+      "title": "Buzz! Un Mondo Di Quiz",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 4984,
+      "title": "Cabela's Camp Adventure (Move)",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 4989,
+      "title": "Call of Duty World At War",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 4994,
+      "title": "Call Of Duty: Modern Warfare 2",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5001,
+      "title": "Cars 2",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5003,
+      "title": "Cars 3",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5004,
+      "title": "Cars Race-O-Rama",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5005,
+      "title": "Castlevania: Lords Of Shadow",
+      "console": "PS3",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5008,
+      "title": "Child Of Eden (Move)",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 6.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5009,
+      "title": "Chronicles Of Riddick: Assault On Dark Athena",
+      "console": "PS3",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5010,
+      "title": "Civilization Revolution",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5013,
+      "title": "Colin McRae Dirt",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5014,
+      "title": "Colin McRae Dirt 2",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5015,
+      "title": "Command & Conquer Red Alert 3 Ultimate Edition",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5017,
+      "title": "Condemned 2 Bloodshot",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5018,
+      "title": "Conflict Denied Ops",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5021,
+      "title": "Crysis 2",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5022,
+      "title": "Crysis 3",
+      "console": "PS3",
+      "new_price": 1.5,
+      "old_price": 2.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5023,
+      "title": "CSI Cospiraione Letale",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5026,
+      "title": "Dance Dance Revolution : New Moves",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 5027,
+      "title": "Dance On Broadway (Move)",
+      "console": "PS3",
+      "new_price": 3,
+      "old_price": 3.5,
+      "variation_pct": -14.29
+    },
+    {
+      "game_id": 5029,
+      "title": "DanceStar Party Hits",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5031,
+      "title": "Dark Sector",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5035,
+      "title": "Dark Void",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 5036,
+      "title": "Darkness",
+      "console": "PS3",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5038,
+      "title": "Darksiders",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 6.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5039,
+      "title": "Darksiders II",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 6.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5040,
+      "title": "De Blob 2",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 6.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5044,
+      "title": "Dead Or Alive 5",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 6.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 5046,
+      "title": "Dead Rising 2",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5049,
+      "title": "Dead Space",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5050,
+      "title": "Dead Space 2",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5051,
+      "title": "Dead Space 2 Limited Edition",
+      "console": "PS3",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5052,
+      "title": "Dead Space 3",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 6.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5055,
+      "title": "Def Jam: Icon",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5057,
+      "title": "Destiny",
+      "console": "PS3",
+      "new_price": 1.5,
+      "old_price": 2.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5059,
+      "title": "Deus Ex: Human Revolution",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5792,
+      "title": "Devil May Cry 4",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5061,
+      "title": "Diablo 3",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5070,
+      "title": "Disney Sing It! Family Hits",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5075,
+      "title": "DJ Hero 2 (Game Only)",
+      "console": "PS3",
+      "new_price": 2,
+      "old_price": 2.5,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5076,
+      "title": "DmC: Devil May Cry",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5077,
+      "title": "Doom 3 Bfg Edition",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5078,
+      "title": "Dragon Age II",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5079,
+      "title": "Dragon Age Origins",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5080,
+      "title": "Dragon Age: Inquisition",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5084,
+      "title": "Dragon Ball Z: Ultimate Tenkaichi",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5090,
+      "title": "Dragonball Xenoverse",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5095,
+      "title": "Dynasty Warriors 6",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 3.0,
+      "variation_pct": 16.67
+    },
+    {
+      "game_id": 5096,
+      "title": "Dynasty Warriors 6 Empires",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5098,
+      "title": "Dynasty Warriors Gundam",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5102,
+      "title": "EA Sports MMA",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 3.0,
+      "variation_pct": 16.67
+    },
+    {
+      "game_id": 5103,
+      "title": "Eat Lead: The Return Of Matt Hazard",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5106,
+      "title": "Elder Scrolls IV: Oblivion",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5108,
+      "title": "Elder Scrolls V Skyrim Legendary Edition",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5111,
+      "title": "Enemy Front",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5112,
+      "title": "Enslaved Odyssey To The West",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5114,
+      "title": "Essentials Medieval Moves",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 5117,
+      "title": "Evil Within, The",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5119,
+      "title": "Eye Pet",
+      "console": "PS3",
+      "new_price": 1.5,
+      "old_price": 2.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5120,
+      "title": "Eye Pet Move Edition",
+      "console": "PS3",
+      "new_price": 2,
+      "old_price": 2.5,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5121,
+      "title": "Eyepet and Friends (Move)",
+      "console": "PS3",
+      "new_price": 2,
+      "old_price": 2.5,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5124,
+      "title": "F1 2012",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5126,
+      "title": "F1 2014",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5127,
+      "title": "F1 Race Stars",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5128,
+      "title": "Fallen Angel Sacred 2",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5129,
+      "title": "Falling Skies The Game",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5130,
+      "title": "Fallout 3",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5132,
+      "title": "Family Party 3",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5133,
+      "title": "Far Cry 2",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 3.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 5837,
+      "title": "Far Cry 3 & Far Cry 4 (Double Pack)",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5136,
+      "title": "Farming Simlulator 15",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 6.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 5137,
+      "title": "Fast & Furious: Showdown",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5139,
+      "title": "Ferrari - The Race Experience",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 6.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 5145,
+      "title": "FIFA 17",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5148,
+      "title": "FIFA Street",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5150,
+      "title": "Fight Night Champion",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5151,
+      "title": "Fight Night Round 3",
+      "console": "PS3",
+      "new_price": 3,
+      "old_price": 3.5,
+      "variation_pct": -14.29
+    },
+    {
+      "game_id": 5152,
+      "title": "Fight Night Round 4",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5155,
+      "title": "Final Fantasy XIII",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5156,
+      "title": "Final Fantasy XIII-2",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5158,
+      "title": "Fitness Coach Club (Move)",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5848,
+      "title": "Formula One Championship Ed.",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 3.0,
+      "variation_pct": 16.67
+    },
+    {
+      "game_id": 5160,
+      "title": "Fracture",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 5162,
+      "title": "Fuel",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5164,
+      "title": "Fuse",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5166,
+      "title": "Gatto Con Gli Stivali",
+      "console": "PS3",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5167,
+      "title": "Genji Days of The Blade",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 6.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 5168,
+      "title": "Get Fit With Mel B",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5171,
+      "title": "Ghost Recon Future Soldier",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 3.5,
+      "variation_pct": 42.86
+    },
+    {
+      "game_id": 5172,
+      "title": "Ghostbusters",
+      "console": "PS3",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5180,
+      "title": "Gran Turismo 5 Edizione da Collezione",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5182,
+      "title": "Gran Turismo 6",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5183,
+      "title": "Grand Slam Tennis 2",
+      "console": "PS3",
+      "new_price": 3,
+      "old_price": 4.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5184,
+      "title": "Grand Theft Auto Episodes from Liberty City",
+      "console": "PS3",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5185,
+      "title": "Grand Theft Auto IV",
+      "console": "PS3",
+      "new_price": 15,
+      "old_price": 10.0,
+      "variation_pct": 50.0
+    },
+    {
+      "game_id": 5187,
+      "title": "Grand Theft Auto V",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5189,
+      "title": "Grease - Il Videogioco (Move)",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5860,
+      "title": "Grid 2",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 6.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 5190,
+      "title": "Grid Autosport",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5191,
+      "title": "Guitar Hero 5 Solo Software",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 6.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5193,
+      "title": "Guitar Hero Aerosmith",
+      "console": "PS3",
+      "new_price": 3,
+      "old_price": 3.5,
+      "variation_pct": -14.29
+    },
+    {
+      "game_id": 5194,
+      "title": "Guitar Hero Greatest Hits",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5195,
+      "title": "Guitar Hero III: Legends Of Rock (Solus)",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5197,
+      "title": "Gundam Target In Sight",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5198,
+      "title": "Hannah Montana: The Movie",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5202,
+      "title": "Haze",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5203,
+      "title": "Heavenly Sword",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 6.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5204,
+      "title": "Heavy Rain",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5205,
+      "title": "Heavy Rain Move Edition",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 5206,
+      "title": "Heroes Over Europe",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 5207,
+      "title": "Hitman: Absolution",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5208,
+      "title": "Homefront",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 5212,
+      "title": "Hunter's Trophy",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 5214,
+      "title": "I Fantastici 4 E Silver Surfer",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 6.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5216,
+      "title": "Infamous",
+      "console": "PS3",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5218,
+      "title": "Injustice Gods Among Us - Ultimate Edition",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5219,
+      "title": "Injustice: Gods Among Us",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5221,
+      "title": "Invizimals Il regno scomparso",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5229,
+      "title": "Juiced 2: Hot Import Nights",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5232,
+      "title": "Just Dance 2015",
+      "console": "PS3",
+      "new_price": 1.5,
+      "old_price": 2.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5234,
+      "title": "Just Dance 3 (Move)",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 5235,
+      "title": "Just Dance 4",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 6.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5236,
+      "title": "Just Dance Kids (Move)",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5237,
+      "title": "Kane & Lynch 2 Dog Days",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5238,
+      "title": "Kane & Lynch: Dead Men",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5240,
+      "title": "Killzone 2",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 2.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5243,
+      "title": "Kingdom Hearts HD 2.5 ReMix",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5245,
+      "title": "Kingdoms of Amalur Reckoning",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5248,
+      "title": "Kung Fu Panda 2",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5249,
+      "title": "Kung Fu Rider - Corse Pazze A Hong Kong (Move)",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5251,
+      "title": "L'Era Glaciale 4 Giochi Polari",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 3.5,
+      "variation_pct": 14.29
+    },
+    {
+      "game_id": 5253,
+      "title": "L.A. Noire",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5255,
+      "title": "Lair",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5256,
+      "title": "Last of Us, The",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5259,
+      "title": "LEGO Batman: The Videogame",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5261,
+      "title": "Lego Harry Potter Anni 5-7",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5263,
+      "title": "Lego Indiana Jones 2",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5264,
+      "title": "LEGO Jurassic World",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5265,
+      "title": "LEGO Marvel Avengers",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5267,
+      "title": "Lego Movie Videogame, The",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5268,
+      "title": "LEGO Star Wars III: The Clone Wars",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5271,
+      "title": "Lego: Star Wars the Complete Saga",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5272,
+      "title": "Let's Dance With Mel B",
+      "console": "PS3",
+      "new_price": 3,
+      "old_price": 3.5,
+      "variation_pct": -14.29
+    },
+    {
+      "game_id": 5274,
+      "title": "Little Big Planet",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5275,
+      "title": "Little Big Planet 2",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5276,
+      "title": "Little Big Planet 3",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5278,
+      "title": "Londra 2012: Gioco Ufficiale Delle Olimpiadi",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5280,
+      "title": "Lost Planet 2",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5281,
+      "title": "Lost Planet 3",
+      "console": "PS3",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5282,
+      "title": "Madagascar 2",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5285,
+      "title": "Madden NFL 09",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 3.0,
+      "variation_pct": 16.67
+    },
+    {
+      "game_id": 5289,
+      "title": "Major League Baseball 2K11",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 3.0,
+      "variation_pct": 16.67
+    },
+    {
+      "game_id": 5293,
+      "title": "Marvel: La Grande Alleanza",
+      "console": "PS3",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5295,
+      "title": "Mass Effect 2",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5297,
+      "title": "Max Payne 3",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5298,
+      "title": "Medal Of Honor",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 5301,
+      "title": "Megamind La Resa Dei Conti",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 5302,
+      "title": "Mercenaries 2 Inferno Di Fuoco",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 2.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5306,
+      "title": "Metal Gear Solid V: The Phantom Pain",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5308,
+      "title": "Metro Last Light",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 3.0,
+      "variation_pct": 16.67
+    },
+    {
+      "game_id": 5309,
+      "title": "Michael Jackson The Experience",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5310,
+      "title": "Midnight Club: Los Angeles",
+      "console": "PS3",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5315,
+      "title": "Mirror's Edge",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 6.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5931,
+      "title": "Mlb 11: The Show (Move Compatible)",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 3.0,
+      "variation_pct": 16.67
+    },
+    {
+      "game_id": 5317,
+      "title": "Modnation Racers",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5318,
+      "title": "Mondiali Fifa Sud Africa 2010",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5933,
+      "title": "Monster High: Una Nuova Mostramica A Scuola",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5935,
+      "title": "Monster Madness: Grave Danger",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 2.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5322,
+      "title": "Mortal Kombat",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5324,
+      "title": "Mortal Kombat Vs DC Universe",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5329,
+      "title": "Moto GP 10/11",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 5331,
+      "title": "MotoGP 15",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5334,
+      "title": "Motorstorm Apocalypse",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5336,
+      "title": "Move Fitness",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5337,
+      "title": "Move Mind Benders",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5339,
+      "title": "Mx Vs ATV Alive",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5340,
+      "title": "Mx vs Atv Reflex",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 3.0,
+      "variation_pct": 16.67
+    },
+    {
+      "game_id": 5341,
+      "title": "MX vs ATV Untamed",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 5342,
+      "title": "MXGP: The Official Motocross Videogame",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 5345,
+      "title": "My Sims - Sky Heroes",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5346,
+      "title": "Narnia 2: Il Principe Caspian",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 3.0,
+      "variation_pct": 16.67
+    },
+    {
+      "game_id": 5348,
+      "title": "Naruto Shippuden Ultimate Ninja Storm 2",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5349,
+      "title": "Naruto Shippuden: Ultimate Ninja Storm 3",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 13700,
+      "title": "Naruto Shippuden: Ultimate Ninja Storm Generations",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 5351,
+      "title": "Naruto Shippuden: Ultimate Ninja Storm Revolution",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5353,
+      "title": "Nascar 09",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5357,
+      "title": "NBA 2K10",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5359,
+      "title": "NBA 2K12",
+      "console": "PS3",
+      "new_price": 1.5,
+      "old_price": 2.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5360,
+      "title": "NBA 2K13",
+      "console": "PS3",
+      "new_price": 1.5,
+      "old_price": 2.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5361,
+      "title": "NBA 2K14",
+      "console": "PS3",
+      "new_price": 3,
+      "old_price": 2.0,
+      "variation_pct": 50.0
+    },
+    {
+      "game_id": 5364,
+      "title": "NBA 2K17",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5365,
+      "title": "NBA 2K18",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5367,
+      "title": "NBA 2K8",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 3.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 5368,
+      "title": "NBA 2K9",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 2.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5953,
+      "title": "NCIS",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5373,
+      "title": "Need For Speed - Most Wanted 2012",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5374,
+      "title": "Need For Speed Hot Pursuit",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5379,
+      "title": "Need For Speed: Pro Street",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5380,
+      "title": "Need For Speed: Rivals",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 3.0,
+      "variation_pct": 16.67
+    },
+    {
+      "game_id": 5381,
+      "title": "Need For Speed: Shift",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 3.0,
+      "variation_pct": 16.67
+    },
+    {
+      "game_id": 5384,
+      "title": "NHL 11",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 3.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 5385,
+      "title": "NHL 13",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 2.5,
+      "variation_pct": 40.0
+    },
+    {
+      "game_id": 5387,
+      "title": "NHL 2K7",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5389,
+      "title": "Ni No Kuni La minaccia della Strega Cinerea",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5393,
+      "title": "One Piece: Pirate Warriors",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5394,
+      "title": "One Piece: Pirate Warriors 2",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5395,
+      "title": "One Piece: Pirate Warriors 3",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 6.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 5398,
+      "title": "Operation Flashpoint: Red River",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 5400,
+      "title": "Padrino 2, Il",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5402,
+      "title": "Payday 2",
+      "console": "PS3",
+      "new_price": 2,
+      "old_price": 3.0,
+      "variation_pct": -33.33
+    },
+    {
+      "game_id": 5405,
+      "title": "Pictionary Sfida Finale (Udraw)",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5406,
+      "title": "Pinguini di Madagascar, I",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5407,
+      "title": "Pirati dei Caraibi 3",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5408,
+      "title": "Planet 51",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 5410,
+      "title": "Playstation Move Heroes",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5411,
+      "title": "Prince Of Persia",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5416,
+      "title": "Pro Evolution Soccer 2008",
+      "console": "PS3",
+      "new_price": 1.5,
+      "old_price": 1.0,
+      "variation_pct": 50.0
+    },
+    {
+      "game_id": 5420,
+      "title": "Pro Evolution Soccer 2015",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 2.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5423,
+      "title": "Prototype",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5424,
+      "title": "Prototype 2",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5987,
+      "title": "Pure Football",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 3.0,
+      "variation_pct": 16.67
+    },
+    {
+      "game_id": 5426,
+      "title": "R.U.S.E.",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 5429,
+      "title": "Racedriver Grid",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 3.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 5430,
+      "title": "Racket Sports (Move)",
+      "console": "PS3",
+      "new_price": 1.5,
+      "old_price": 2.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5431,
+      "title": "Rage",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5432,
+      "title": "Rainbow Six Vegas",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5433,
+      "title": "Rainbow Six Vegas 2",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5434,
+      "title": "Rapala Fishing Frenzy 2009",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 6.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5440,
+      "title": "Ratchet & Clank: Ricerca Del Tesoro",
+      "console": "PS3",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5443,
+      "title": "Rayman Legends",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5445,
+      "title": "Rayman Origins",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5449,
+      "title": "Red Faction Armageddon",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5452,
+      "title": "Resident Evil 5",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5458,
+      "title": "Resistance 2",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5460,
+      "title": "Resistance: Fall of Man",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5463,
+      "title": "Ride to Hell Retribution",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5464,
+      "title": "Ridge Racer 7",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5467,
+      "title": "Rio",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5469,
+      "title": "Risen 2: Dark Waters",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 6.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5472,
+      "title": "Rocksmith (2014) (Game Only)",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 5473,
+      "title": "Rocksmith (Game Only)",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 5474,
+      "title": "Rogue Warrior",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5477,
+      "title": "Rugby World Cup 2015",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5479,
+      "title": "Sacred 3",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5484,
+      "title": "Saints Row IV",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5487,
+      "title": "Saints Row The Third",
+      "console": "PS3",
+      "new_price": 3,
+      "old_price": 4.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5489,
+      "title": "SBK 08 Superbike World Championship",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5490,
+      "title": "SBK 09 Superbike World Championship",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 2.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5491,
+      "title": "SBK 2011 FIM Superbike World Championship",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 5492,
+      "title": "SBK X: Superbike World Championship",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 5494,
+      "title": "Scontro Tra Titani",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5496,
+      "title": "Sega Mega Drive Ultimate Collection",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5501,
+      "title": "Shaun White Skateboarding",
+      "console": "PS3",
+      "new_price": 3,
+      "old_price": 3.5,
+      "variation_pct": -14.29
+    },
+    {
+      "game_id": 5502,
+      "title": "Shaun White Snowboarding",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 3.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 5511,
+      "title": "Sims, The 3",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 6.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 5512,
+      "title": "Singstar + Singstore",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5513,
+      "title": "Singstar - Queen (Solus)",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5514,
+      "title": "Singstar A Tutto Pop",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5515,
+      "title": "Singstar Abba",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 6019,
+      "title": "Singstar Cantautori Italiani",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5518,
+      "title": "Singstar Motown",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5519,
+      "title": "Singstar Vasco",
+      "console": "PS3",
+      "new_price": 1,
+      "old_price": 1.5,
+      "variation_pct": -33.33
+    },
+    {
+      "game_id": 5523,
+      "title": "Singularity",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5525,
+      "title": "Skate 2",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5526,
+      "title": "Skate 3",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 6026,
+      "title": "Skylander Imaginators Starter Pack",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 6.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 6033,
+      "title": "Skylanders Trap Team Starter Pack",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5527,
+      "title": "Sleeping Dogs",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5528,
+      "title": "Sniper Elite 3",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5530,
+      "title": "Sniper Elite V2",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5535,
+      "title": "Socom: Forze Speciali",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5536,
+      "title": "Soldier of Fortune Payback",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5537,
+      "title": "Sonic & Sega All Star Racing",
+      "console": "PS3",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5538,
+      "title": "Sonic All Star Racing Transformed (Senza DLC)",
+      "console": "PS3",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5541,
+      "title": "Sorcery",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5545,
+      "title": "South Park: Il Bastone Della Verit?",
+      "console": "PS3",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5549,
+      "title": "Splinter Cell: Blacklist",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5550,
+      "title": "Split: Second Velocity",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 5559,
+      "title": "Star Wars: The Clone Wars: Gli Eroi Della Repubblica",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5560,
+      "title": "Star Wars: The Force Unleashed",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 6052,
+      "title": "Street Fighter IV (4)",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 6.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5568,
+      "title": "Street Fighter X Tekken",
+      "console": "PS3",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5569,
+      "title": "Stuntman Ignition",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5570,
+      "title": "Summer Stars 2012",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5578,
+      "title": "Tales Of Xillia",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5580,
+      "title": "Teenage Mutant Ninja Turtles: Danger of the Ooze",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5586,
+      "title": "Terminator Salvation",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5587,
+      "title": "Terraria",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5588,
+      "title": "Test Drive Ferrari Racing Legends",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5593,
+      "title": "Tiger Woods PGA Tour 07",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5594,
+      "title": "Tiger Woods PGA Tour 08",
+      "console": "PS3",
+      "new_price": 1.5,
+      "old_price": 2.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5597,
+      "title": "Tiger Woods PGA Tour 11",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5598,
+      "title": "Tiger Woods PGA Tour 13",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5602,
+      "title": "Tivial Pursuit",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 6.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5603,
+      "title": "TNA Impact",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 5607,
+      "title": "Tom Clancy's Splinter Cell Double Agent",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5610,
+      "title": "Tomb Raider Underworld",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5611,
+      "title": "Tony Hawk's Project 8",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5616,
+      "title": "Tour De France 2012",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5617,
+      "title": "Tour De France 2013",
+      "console": "PS3",
+      "new_price": 2,
+      "old_price": 2.5,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5618,
+      "title": "Tour De France 2014, Le",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5621,
+      "title": "Toy Story Mania",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5622,
+      "title": "Transformers 3",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5625,
+      "title": "Transformers: La Vendetta Del Caduto",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5626,
+      "title": "Tron Evolution - Il Videogioco",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5627,
+      "title": "Turning Point: Fall of Liberty",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 5631,
+      "title": "UEFA Euro 2008",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5632,
+      "title": "UEFA Euro 2016 (include PES 2016)",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 6.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 5633,
+      "title": "UFC 2009: Undisputed",
+      "console": "PS3",
+      "new_price": 2,
+      "old_price": 2.5,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5635,
+      "title": "UFC Personal Trainer (Move)",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 5640,
+      "title": "Uncharted 3: L'inganno di Drake",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 5641,
+      "title": "Uncharted 3: L'inganno di Drake GOTY",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5643,
+      "title": "Unreal Tournament III",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 6095,
+      "title": "Valkyria Chronicles",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5646,
+      "title": "Vanquish",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5647,
+      "title": "Viking: Battle for Asgard",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5648,
+      "title": "Virtua Fighter 5",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5651,
+      "title": "Virtua Tennis 4",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5655,
+      "title": "WALL-E",
+      "console": "PS3",
+      "new_price": 5,
+      "old_price": 4.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5657,
+      "title": "Warhammer 40000: Space Marine",
+      "console": "PS3",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5658,
+      "title": "Warhawk (Solo Gioco)",
+      "console": "PS3",
+      "new_price": 2,
+      "old_price": 2.5,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 6102,
+      "title": "Warriors Legends of Troy",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 6.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 5664,
+      "title": "Wolfenstein",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5665,
+      "title": "Wolfenstein - The New Order",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 6.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 5666,
+      "title": "Wonderbook - Il Libro Delle Pozioni (Game Only)",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5667,
+      "title": "Wonderbook: A Spasso Con I Dinosauri (Solo Gioco)",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5669,
+      "title": "Wonderbook: Il Libro Delle Pozioni (Game+Book)",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5671,
+      "title": "World Series Of Poker 2008",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 5674,
+      "title": "WRC 3 - Fia World Rally Championship",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5675,
+      "title": "WRC 5: World Rally Championship 5",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5676,
+      "title": "WRC FIA World Rally Championship",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 5679,
+      "title": "WWE 2K14",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5681,
+      "title": "WWE 2K16",
+      "console": "PS3",
+      "new_price": 2.5,
+      "old_price": 3.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 5682,
+      "title": "WWE 2K17",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5683,
+      "title": "WWE All-Stars",
+      "console": "PS3",
+      "new_price": 8,
+      "old_price": 5.0,
+      "variation_pct": 60.0
+    },
+    {
+      "game_id": 5684,
+      "title": "WWE Legends Of Wrestlemania",
+      "console": "PS3",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5685,
+      "title": "WWE Smackdown Vs Raw 2008",
+      "console": "PS3",
+      "new_price": 3.5,
+      "old_price": 4.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 5686,
+      "title": "WWE Smackdown VS Raw 2010",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5687,
+      "title": "WWE Smackdown VS Raw 2011",
+      "console": "PS3",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5689,
+      "title": "WWE Smackdown Vs. Raw 2009",
+      "console": "PS3",
+      "new_price": 4,
+      "old_price": 5.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 5690,
+      "title": "X Factor - Il Videogioco",
+      "console": "PS3",
+      "new_price": 1.5,
+      "old_price": 2.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 5692,
+      "title": "XCOM - Enemy Unknown",
+      "console": "PS3",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 5694,
+      "title": "Yakuza 4",
+      "console": "PS3",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 4889,
+      "title": "Adventure Time Esplora I Sotterranei",
+      "console": "PS3",
+      "new_price": 22,
+      "old_price": 20.0,
+      "variation_pct": 10.0
+    },
+    {
+      "game_id": 4890,
+      "title": "Afro Samurai",
+      "console": "PS3",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 4901,
+      "title": "Amazing Spider-Man 2, The",
+      "console": "PS3",
+      "new_price": 20,
+      "old_price": 15.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 5727,
+      "title": "Assassin's Creed Heritage Collection",
+      "console": "PS3",
+      "new_price": 25,
+      "old_price": 22.0,
+      "variation_pct": 13.64
+    },
+    {
+      "game_id": 5738,
+      "title": "Back To The Future: The Game",
+      "console": "PS3",
+      "new_price": 70,
+      "old_price": 65.0,
+      "variation_pct": 7.69
+    },
+    {
+      "game_id": 4944,
+      "title": "Bayonetta",
+      "console": "PS3",
+      "new_price": 20,
+      "old_price": 22.0,
+      "variation_pct": -9.09
+    },
+    {
+      "game_id": 4979,
+      "title": "Buzz! Quiz TV (With Wireless Buzzers)",
+      "console": "PS3",
+      "new_price": 22,
+      "old_price": 25.0,
+      "variation_pct": -12.0
+    },
+    {
+      "game_id": 4998,
+      "title": "Captain America Il Super Soldato",
+      "console": "PS3",
+      "new_price": 75,
+      "old_price": 70.0,
+      "variation_pct": 7.14
+    },
+    {
+      "game_id": 5030,
+      "title": "Dante's Inferno",
+      "console": "PS3",
+      "new_price": 20,
+      "old_price": 18.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 5782,
+      "title": "Dante's Inferno Death Edition (No Codes)",
+      "console": "PS3",
+      "new_price": 25,
+      "old_price": 22.0,
+      "variation_pct": 13.64
+    },
+    {
+      "game_id": 5034,
+      "title": "Dark Souls Prepare To Die Edition",
+      "console": "PS3",
+      "new_price": 28,
+      "old_price": 30.0,
+      "variation_pct": -6.67
+    },
+    {
+      "game_id": 5037,
+      "title": "Darkness 2",
+      "console": "PS3",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5045,
+      "title": "Dead Or Alive 5 Ultimate",
+      "console": "PS3",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5786,
+      "title": "Deadly Premonition",
+      "console": "PS3",
+      "new_price": 52,
+      "old_price": 50.0,
+      "variation_pct": 4.0
+    },
+    {
+      "game_id": 5082,
+      "title": "Dragon Ball Z Budokai HD Collection",
+      "console": "PS3",
+      "new_price": 55,
+      "old_price": 60.0,
+      "variation_pct": -8.33
+    },
+    {
+      "game_id": 5086,
+      "title": "Dragon Ball: Raging Blast 2",
+      "console": "PS3",
+      "new_price": 18,
+      "old_price": 20.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 5100,
+      "title": "Dynasty Warriors: Gundam 2",
+      "console": "PS3",
+      "new_price": 28,
+      "old_price": 25.0,
+      "variation_pct": 12.0
+    },
+    {
+      "game_id": 5107,
+      "title": "Elder Scrolls IV: Oblivion 5th Anniversary Ed.",
+      "console": "PS3",
+      "new_price": 22,
+      "old_price": 20.0,
+      "variation_pct": 10.0
+    },
+    {
+      "game_id": 5125,
+      "title": "F1 2013",
+      "console": "PS3",
+      "new_price": 18,
+      "old_price": 20.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 5131,
+      "title": "Fallout: New Vegas (18)",
+      "console": "PS3",
+      "new_price": 18,
+      "old_price": 20.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 5838,
+      "title": "Far Cry 3 Insane Ed + Figure",
+      "console": "PS3",
+      "new_price": 32,
+      "old_price": 30.0,
+      "variation_pct": 6.67
+    },
+    {
+      "game_id": 5147,
+      "title": "FIFA 19",
+      "console": "PS3",
+      "new_price": 20,
+      "old_price": 22.0,
+      "variation_pct": -9.09
+    },
+    {
+      "game_id": 5157,
+      "title": "Fist of the North Star: Ken's Rage",
+      "console": "PS3",
+      "new_price": 20,
+      "old_price": 18.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 5173,
+      "title": "Ghostbusters, Il Videogioco",
+      "console": "PS3",
+      "new_price": 20,
+      "old_price": 22.0,
+      "variation_pct": -9.09
+    },
+    {
+      "game_id": 5175,
+      "title": "God of War Ascension",
+      "console": "PS3",
+      "new_price": 18,
+      "old_price": 20.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 5176,
+      "title": "God of War Collection",
+      "console": "PS3",
+      "new_price": 40,
+      "old_price": 45.0,
+      "variation_pct": -11.11
+    },
+    {
+      "game_id": 5177,
+      "title": "God of War Collection Vol. 2 HD",
+      "console": "PS3",
+      "new_price": 65,
+      "old_price": 70.0,
+      "variation_pct": -7.14
+    },
+    {
+      "game_id": 5186,
+      "title": "Grand Theft Auto IV & Episodes From Liberty City",
+      "console": "PS3",
+      "new_price": 35,
+      "old_price": 32.0,
+      "variation_pct": 9.38
+    },
+    {
+      "game_id": 5188,
+      "title": "Grand Theft Auto: San Andreas",
+      "console": "PS3",
+      "new_price": 38,
+      "old_price": 32.0,
+      "variation_pct": 18.75
+    },
+    {
+      "game_id": 5866,
+      "title": "Harry Potter E I Doni Della Morte, Part 2",
+      "console": "PS3",
+      "new_price": 48,
+      "old_price": 45.0,
+      "variation_pct": 6.67
+    },
+    {
+      "game_id": 5200,
+      "title": "Harry Potter E I Doni Della Morte. Part 1",
+      "console": "PS3",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5201,
+      "title": "Harry Potter e il Principe Mezzosangue",
+      "console": "PS3",
+      "new_price": 28,
+      "old_price": 25.0,
+      "variation_pct": 12.0
+    },
+    {
+      "game_id": 5210,
+      "title": "House Of The Dead Overkill (Move)",
+      "console": "PS3",
+      "new_price": 22,
+      "old_price": 25.0,
+      "variation_pct": -12.0
+    },
+    {
+      "game_id": 5213,
+      "title": "Hyperdimension Neptunia",
+      "console": "PS3",
+      "new_price": 32,
+      "old_price": 30.0,
+      "variation_pct": 6.67
+    },
+    {
+      "game_id": 5217,
+      "title": "Infamous 2",
+      "console": "PS3",
+      "new_price": 18,
+      "old_price": 20.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 5227,
+      "title": "Jojo's Bizarre Adventure: All Star Battle",
+      "console": "PS3",
+      "new_price": 22,
+      "old_price": 20.0,
+      "variation_pct": 10.0
+    },
+    {
+      "game_id": 5239,
+      "title": "Killer Is Dead",
+      "console": "PS3",
+      "new_price": 20,
+      "old_price": 18.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 5254,
+      "title": "LA Noire Complete Edition",
+      "console": "PS3",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5270,
+      "title": "Lego: Pirati Dei Caraibi",
+      "console": "PS3",
+      "new_price": 18,
+      "old_price": 20.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 5273,
+      "title": "Lightning Returns: Final Fantasy Xiii",
+      "console": "PS3",
+      "new_price": 32,
+      "old_price": 30.0,
+      "variation_pct": 6.67
+    },
+    {
+      "game_id": 5277,
+      "title": "Lollipop Chainsaw",
+      "console": "PS3",
+      "new_price": 75,
+      "old_price": 70.0,
+      "variation_pct": 7.14
+    },
+    {
+      "game_id": 5283,
+      "title": "Madagascar Kartz",
+      "console": "PS3",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5303,
+      "title": "Metal Gear Rising: Revengeance",
+      "console": "PS3",
+      "new_price": 22,
+      "old_price": 25.0,
+      "variation_pct": -12.0
+    },
+    {
+      "game_id": 5305,
+      "title": "Metal Gear Solid V: Ground Zeroes",
+      "console": "PS3",
+      "new_price": 28,
+      "old_price": 25.0,
+      "variation_pct": 12.0
+    },
+    {
+      "game_id": 5319,
+      "title": "Monkey Island Collezione Edizioni Speciali",
+      "console": "PS3",
+      "new_price": 75,
+      "old_price": 70.0,
+      "variation_pct": 7.14
+    },
+    {
+      "game_id": 5323,
+      "title": "Mortal Kombat Complete Edition",
+      "console": "PS3",
+      "new_price": 20,
+      "old_price": 18.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 5939,
+      "title": "MotorStorm Complete",
+      "console": "PS3",
+      "new_price": 25,
+      "old_price": 22.0,
+      "variation_pct": 13.64
+    },
+    {
+      "game_id": 13805,
+      "title": "Move Street Cricket 2",
+      "console": "PS3",
+      "new_price": 22,
+      "old_price": 20.0,
+      "variation_pct": 10.0
+    },
+    {
+      "game_id": 5955,
+      "title": "Neverdead",
+      "console": "PS3",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5968,
+      "title": "Orange Box, The",
+      "console": "PS3",
+      "new_price": 32,
+      "old_price": 30.0,
+      "variation_pct": 6.67
+    },
+    {
+      "game_id": 5401,
+      "title": "Painkiller: Hell & Damnation w/Manual",
+      "console": "PS3",
+      "new_price": 72,
+      "old_price": 70.0,
+      "variation_pct": 2.86
+    },
+    {
+      "game_id": 5983,
+      "title": "Portal 2",
+      "console": "PS3",
+      "new_price": 25,
+      "old_price": 22.0,
+      "variation_pct": 13.64
+    },
+    {
+      "game_id": 5984,
+      "title": "Prince of Persia Trilogy",
+      "console": "PS3",
+      "new_price": 65,
+      "old_price": 60.0,
+      "variation_pct": 8.33
+    },
+    {
+      "game_id": 5986,
+      "title": "Puppeteer Kutaro e le Forbici Magiche",
+      "console": "PS3",
+      "new_price": 40,
+      "old_price": 38.0,
+      "variation_pct": 5.26
+    },
+    {
+      "game_id": 5436,
+      "title": "Ratchet & Clank Nexus",
+      "console": "PS3",
+      "new_price": 52,
+      "old_price": 50.0,
+      "variation_pct": 4.0
+    },
+    {
+      "game_id": 5437,
+      "title": "Ratchet & Clank Q-Force",
+      "console": "PS3",
+      "new_price": 22,
+      "old_price": 20.0,
+      "variation_pct": 10.0
+    },
+    {
+      "game_id": 5441,
+      "title": "Ratchet & Clank: Tutti Per Uno",
+      "console": "PS3",
+      "new_price": 22,
+      "old_price": 25.0,
+      "variation_pct": -12.0
+    },
+    {
+      "game_id": 5447,
+      "title": "Red Dead Redemption GOTY",
+      "console": "PS3",
+      "new_price": 28,
+      "old_price": 25.0,
+      "variation_pct": 12.0
+    },
+    {
+      "game_id": 6006,
+      "title": "Saint Seiya Soldiers' Soul",
+      "console": "PS3",
+      "new_price": 35,
+      "old_price": 32.0,
+      "variation_pct": 9.38
+    },
+    {
+      "game_id": 5481,
+      "title": "Saint Seiya: Cav. Zodiaco Battaglia Del Santuario",
+      "console": "PS3",
+      "new_price": 25,
+      "old_price": 28.0,
+      "variation_pct": -10.71
+    },
+    {
+      "game_id": 5488,
+      "title": "Saw 2: Flesh & Blood",
+      "console": "PS3",
+      "new_price": 65,
+      "old_price": 60.0,
+      "variation_pct": 8.33
+    },
+    {
+      "game_id": 5500,
+      "title": "Shadow Of The Damned",
+      "console": "PS3",
+      "new_price": 20,
+      "old_price": 22.0,
+      "variation_pct": -9.09
+    },
+    {
+      "game_id": 5504,
+      "title": "Short Peace Ranko Tsukigime's Longest Day",
+      "console": "PS3",
+      "new_price": 42,
+      "old_price": 40.0,
+      "variation_pct": 5.0
+    },
+    {
+      "game_id": 6016,
+      "title": "Shrek 4 - E Vissero Felici E Contenti",
+      "console": "PS3",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5507,
+      "title": "Signore degli Anelli, Il: La Guerra del Nord",
+      "console": "PS3",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 13702,
+      "title": "Silent Hill Homecoming",
+      "console": "PS3",
+      "new_price": 42,
+      "old_price": 40.0,
+      "variation_pct": 5.0
+    },
+    {
+      "game_id": 5509,
+      "title": "Simpson, Il Videogioco",
+      "console": "PS3",
+      "new_price": 35,
+      "old_price": 32.0,
+      "variation_pct": 9.38
+    },
+    {
+      "game_id": 6036,
+      "title": "Sly Trilogy",
+      "console": "PS3",
+      "new_price": 85,
+      "old_price": 80.0,
+      "variation_pct": 6.25
+    },
+    {
+      "game_id": 5540,
+      "title": "Sonic Unleashed",
+      "console": "PS3",
+      "new_price": 20,
+      "old_price": 18.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 5546,
+      "title": "Spec Ops: The Line",
+      "console": "PS3",
+      "new_price": 28,
+      "old_price": 30.0,
+      "variation_pct": -6.67
+    },
+    {
+      "game_id": 6044,
+      "title": "Splatterhouse",
+      "console": "PS3",
+      "new_price": 90,
+      "old_price": 85.0,
+      "variation_pct": 5.88
+    },
+    {
+      "game_id": 5553,
+      "title": "Spyro L'Alba Del Drago",
+      "console": "PS3",
+      "new_price": 30,
+      "old_price": 28.0,
+      "variation_pct": 7.14
+    },
+    {
+      "game_id": 5581,
+      "title": "Teenage Mutant Ninja Turtles: Mutanti a Manhattan",
+      "console": "PS3",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 5583,
+      "title": "Tekken 6/Soul Calibur 5/Tekken Tag Tournament 2",
+      "console": "PS3",
+      "new_price": 22,
+      "old_price": 25.0,
+      "variation_pct": -12.0
+    },
+    {
+      "game_id": 5592,
+      "title": "Thor: Il Dio Del Tuono - Il Videogioco",
+      "console": "PS3",
+      "new_price": 22,
+      "old_price": 25.0,
+      "variation_pct": -12.0
+    },
+    {
+      "game_id": 5609,
+      "title": "Tomb Raider - Trilogy",
+      "console": "PS3",
+      "new_price": 25,
+      "old_price": 28.0,
+      "variation_pct": -10.71
+    },
+    {
+      "game_id": 5620,
+      "title": "Toy Story 3",
+      "console": "PS3",
+      "new_price": 18,
+      "old_price": 20.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 5654,
+      "title": "Walking Dead: Survival Instinct",
+      "console": "PS3",
+      "new_price": 20,
+      "old_price": 22.0,
+      "variation_pct": -9.09
+    },
+    {
+      "game_id": 5661,
+      "title": "Way of the Samurai 3",
+      "console": "PS3",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 13704,
+      "title": "Witch & The Hundred Knight, The",
+      "console": "PS3",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 6112,
+      "title": "Wolverine Le Origini",
+      "console": "PS3",
+      "new_price": 45,
+      "old_price": 42.0,
+      "variation_pct": 7.14
+    },
+    {
+      "game_id": 5693,
+      "title": "Yakuza 3",
+      "console": "PS3",
+      "new_price": 22,
+      "old_price": 20.0,
+      "variation_pct": 10.0
+    }
+  ],
+  "availability_changes": [],
+  "errors": []
+}
