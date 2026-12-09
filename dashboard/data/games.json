@@ -1,12 +1,12 @@
 {
   "metadata": {
-    "exported_at": "2026-12-09T03:33:28.294938",
+    "exported_at": "2026-12-09T09:18:24.767273",
     "total_games": 13847,
-    "version": "20261209_033328",
+    "version": "20261209_091824",
     "statistics": {
       "total_games": 13847,
-      "available_games": 8202,
-      "unavailable_games": 5645,
+      "available_games": 8203,
+      "unavailable_games": 5644,
       "by_console": {
         "PS2": 2038,
         "PS4": 1750,
@@ -30,16 +30,16 @@
       "daily_summary": {
         "new_games": 0,
         "price_changes": 754,
-        "availability_changes": 0,
-        "unchanged": 13090,
+        "availability_changes": 1,
+        "unchanged": 26933,
         "errors": 0
       }
     }
   },
   "statistics": {
     "total_games": 13847,
-    "available_games": 8202,
-    "unavailable_games": 5645,
+    "available_games": 8203,
+    "unavailable_games": 5644,
     "by_console": {
       "PS2": 2038,
       "PS4": 1750,
@@ -63,8 +63,8 @@
     "daily_summary": {
       "new_games": 0,
       "price_changes": 754,
-      "availability_changes": 0,
-      "unchanged": 13090,
+      "availability_changes": 1,
+      "unchanged": 26933,
       "errors": 0
     }
   },
@@ -189649,8 +189649,8 @@
       "current_price": 8.0,
       "cash_price": 3.0,
       "exchange_price": 4.0,
-      "ecom_quantity": 39,
-      "collection_quantity": 39,
+      "ecom_quantity": 38,
+      "collection_quantity": 38,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -189676,8 +189676,8 @@
       "current_price": 5.0,
       "cash_price": 2.0,
       "exchange_price": 2.0,
-      "ecom_quantity": 17,
-      "collection_quantity": 17,
+      "ecom_quantity": 16,
+      "collection_quantity": 16,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -198536,8 +198536,8 @@
       "current_price": 12.0,
       "cash_price": 4.0,
       "exchange_price": 6.0,
-      "ecom_quantity": 18,
-      "collection_quantity": 18,
+      "ecom_quantity": 17,
+      "collection_quantity": 17,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -200239,8 +200239,8 @@
       "current_price": 35.0,
       "cash_price": 9.0,
       "exchange_price": 14.0,
-      "ecom_quantity": 17,
-      "collection_quantity": 17,
+      "ecom_quantity": 16,
+      "collection_quantity": 16,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -225920,12 +225920,13 @@
       "current_price": 15.0,
       "cash_price": 6.0,
       "exchange_price": 8.0,
-      "ecom_quantity": 17,
-      "collection_quantity": 17,
+      "ecom_quantity": 16,
+      "collection_quantity": 16,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
-        "Reggio Emilia San Pietro"
+        "Reggio Emilia San Pietro",
+        "La Romanina"
       ],
       "is_available": 1,
       "condition": null,
@@ -304218,8 +304219,8 @@
       "current_price": 25.0,
       "cash_price": 12.0,
       "exchange_price": 16.0,
-      "ecom_quantity": 40,
-      "collection_quantity": 40,
+      "ecom_quantity": 39,
+      "collection_quantity": 39,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -322857,8 +322858,8 @@
       "current_price": 35.0,
       "cash_price": 17.0,
       "exchange_price": 23.0,
-      "ecom_quantity": 40,
-      "collection_quantity": 40,
+      "ecom_quantity": 39,
+      "collection_quantity": 39,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -323105,8 +323106,8 @@
       "current_price": 20.0,
       "cash_price": 10.0,
       "exchange_price": 13.0,
-      "ecom_quantity": 2,
-      "collection_quantity": 2,
+      "ecom_quantity": 1,
+      "collection_quantity": 1,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -323117,6 +323118,7 @@
         "Gran Roma",
         "La Romanina",
         "The Wow Side",
+        "Le Corti Venete",
         "Merlata Bloom"
       ],
       "is_available": 1,
@@ -378898,8 +378900,8 @@
       "current_price": 20.0,
       "cash_price": 6.0,
       "exchange_price": 11.0,
-      "ecom_quantity": 4,
-      "collection_quantity": 4,
+      "ecom_quantity": 3,
+      "collection_quantity": 3,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -403303,14 +403305,8 @@
       "last_availability_change": "2026-11-22",
       "image_url": null,
       "box_id": "5030917053332",
-      "price_history_30d": [
-        {
-          "old_price": 8.0,
-          "new_price": 10.0,
-          "changed_at": "2026-11-09 04:21:37"
-        }
-      ],
-      "price_trend_pct": 25.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1369,
@@ -403856,14 +403852,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "4260231340801",
-      "price_history_30d": [
-        {
-          "old_price": 4.0,
-          "new_price": 6.0,
-          "changed_at": "2026-11-09 04:21:33"
-        }
-      ],
-      "price_trend_pct": 50.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 589,
@@ -404004,11 +403994,6 @@
           "old_price": 5.0,
           "new_price": 4.0,
           "changed_at": "2026-12-09 03:32:45"
-        },
-        {
-          "old_price": 8.0,
-          "new_price": 5.0,
-          "changed_at": "2026-11-09 04:21:33"
         }
       ],
       "price_trend_pct": -20.0
@@ -404082,14 +404067,8 @@
       "last_availability_change": "2026-11-14",
       "image_url": null,
       "box_id": "5030947097141",
-      "price_history_30d": [
-        {
-          "old_price": 48.0,
-          "new_price": 50.0,
-          "changed_at": "2026-11-09 04:21:37"
-        }
-      ],
-      "price_trend_pct": 4.17
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1387,
@@ -404480,14 +404459,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5055277021048",
-      "price_history_30d": [
-        {
-          "old_price": 5.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-09 04:21:37"
-        }
-      ],
-      "price_trend_pct": 60.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1392,
@@ -405610,14 +405583,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5055060963012",
-      "price_history_30d": [
-        {
-          "old_price": 40.0,
-          "new_price": 45.0,
-          "changed_at": "2026-11-09 04:21:37"
-        }
-      ],
-      "price_trend_pct": 12.5
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 615,
@@ -406000,14 +405967,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5051891057753",
-      "price_history_30d": [
-        {
-          "old_price": 4.0,
-          "new_price": 6.0,
-          "changed_at": "2026-11-09 04:21:33"
-        }
-      ],
-      "price_trend_pct": 50.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 623,
@@ -406080,14 +406041,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5051891105720",
-      "price_history_30d": [
-        {
-          "old_price": 15.0,
-          "new_price": 18.0,
-          "changed_at": "2026-11-09 04:21:37"
-        }
-      ],
-      "price_trend_pct": 20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 624,
@@ -406159,11 +406114,6 @@
           "old_price": 18.0,
           "new_price": 20.0,
           "changed_at": "2026-12-09 03:32:46"
-        },
-        {
-          "old_price": 15.0,
-          "new_price": 18.0,
-          "changed_at": "2026-11-09 04:21:37"
         }
       ],
       "price_trend_pct": 11.11
@@ -406336,14 +406286,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5030947049966",
-      "price_history_30d": [
-        {
-          "old_price": 4.0,
-          "new_price": 6.0,
-          "changed_at": "2026-11-09 04:21:33"
-        }
-      ],
-      "price_trend_pct": 50.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 626,
@@ -406668,14 +406612,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5055277000746",
-      "price_history_30d": [
-        {
-          "old_price": 20.0,
-          "new_price": 18.0,
-          "changed_at": "2026-11-09 04:21:37"
-        }
-      ],
-      "price_trend_pct": -10.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 634,
@@ -406928,14 +406866,8 @@
       "last_availability_change": "2026-11-21",
       "image_url": null,
       "box_id": "3391891956888",
-      "price_history_30d": [
-        {
-          "old_price": 4.0,
-          "new_price": 6.0,
-          "changed_at": "2026-11-09 04:21:33"
-        }
-      ],
-      "price_trend_pct": 50.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 637,
@@ -407222,11 +407154,6 @@
           "old_price": 8.0,
           "new_price": 10.0,
           "changed_at": "2026-12-09 03:32:46"
-        },
-        {
-          "old_price": 5.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-09 04:21:37"
         }
       ],
       "price_trend_pct": 25.0
@@ -407873,14 +407800,8 @@
       "last_availability_change": "2026-11-28",
       "image_url": null,
       "box_id": "3512289016391",
-      "price_history_30d": [
-        {
-          "old_price": 5.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-09 04:21:37"
-        }
-      ],
-      "price_trend_pct": 60.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 13767,
@@ -407949,14 +407870,8 @@
       "last_availability_change": "2026-11-21",
       "image_url": null,
       "box_id": "882224476737",
-      "price_history_30d": [
-        {
-          "old_price": 22.0,
-          "new_price": 25.0,
-          "changed_at": "2026-11-09 04:21:37"
-        }
-      ],
-      "price_trend_pct": 13.64
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 651,
@@ -408172,11 +408087,6 @@
           "old_price": 5.0,
           "new_price": 6.0,
           "changed_at": "2026-12-09 03:32:45"
-        },
-        {
-          "old_price": 6.0,
-          "new_price": 5.0,
-          "changed_at": "2026-11-09 04:21:33"
         }
       ],
       "price_trend_pct": 20.0
@@ -408245,14 +408155,8 @@
       "last_availability_change": "2026-11-08",
       "image_url": null,
       "box_id": "5026555255196",
-      "price_history_30d": [
-        {
-          "old_price": 4.0,
-          "new_price": 6.0,
-          "changed_at": "2026-11-09 04:21:33"
-        }
-      ],
-      "price_trend_pct": 50.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1436,
@@ -408502,14 +408406,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3348542219014",
-      "price_history_30d": [
-        {
-          "old_price": 8.0,
-          "new_price": 5.0,
-          "changed_at": "2026-11-09 04:21:33"
-        }
-      ],
-      "price_trend_pct": -37.5
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1440,
@@ -409632,14 +409530,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5030917085871",
-      "price_history_30d": [
-        {
-          "old_price": 10.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-09 04:21:37"
-        }
-      ],
-      "price_trend_pct": -20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 679,
@@ -409995,14 +409887,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5030917057052",
-      "price_history_30d": [
-        {
-          "old_price": 10.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-09 04:21:37"
-        }
-      ],
-      "price_trend_pct": -20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1453,
@@ -410570,14 +410456,8 @@
       "last_availability_change": "2026-12-01",
       "image_url": null,
       "box_id": "44020628088941",
-      "price_history_30d": [
-        {
-          "old_price": 20.0,
-          "new_price": 22.0,
-          "changed_at": "2026-11-09 04:21:37"
-        }
-      ],
-      "price_trend_pct": 10.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 690,
@@ -410894,14 +410774,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5024866342062",
-      "price_history_30d": [
-        {
-          "old_price": 5.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-09 04:21:37"
-        }
-      ],
-      "price_trend_pct": 60.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 697,
@@ -411295,11 +411169,6 @@
           "old_price": 25.0,
           "new_price": 28.0,
           "changed_at": "2026-12-09 03:32:46"
-        },
-        {
-          "old_price": 30.0,
-          "new_price": 25.0,
-          "changed_at": "2026-11-09 04:21:37"
         }
       ],
       "price_trend_pct": 12.0
@@ -412116,11 +411985,6 @@
           "old_price": 15.0,
           "new_price": 18.0,
           "changed_at": "2026-12-09 03:32:46"
-        },
-        {
-          "old_price": 12.0,
-          "new_price": 15.0,
-          "changed_at": "2026-11-09 04:21:37"
         }
       ],
       "price_trend_pct": 20.0
@@ -413097,11 +412961,6 @@
           "old_price": 8.0,
           "new_price": 6.0,
           "changed_at": "2026-12-09 03:32:45"
-        },
-        {
-          "old_price": 10.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-09 04:21:37"
         }
       ],
       "price_trend_pct": -25.0
@@ -413547,11 +413406,6 @@
           "old_price": 40.0,
           "new_price": 42.0,
           "changed_at": "2026-12-09 03:32:47"
-        },
-        {
-          "old_price": 38.0,
-          "new_price": 40.0,
-          "changed_at": "2026-11-09 04:21:37"
         }
       ],
       "price_trend_pct": 5.0
@@ -413970,11 +413824,6 @@
           "old_price": 8.0,
           "new_price": 6.0,
           "changed_at": "2026-12-09 03:32:45"
-        },
-        {
-          "old_price": 10.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-09 04:21:37"
         }
       ],
       "price_trend_pct": -25.0
@@ -414407,14 +414256,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "8717418340896",
-      "price_history_30d": [
-        {
-          "old_price": 12.0,
-          "new_price": 10.0,
-          "changed_at": "2026-11-09 04:21:37"
-        }
-      ],
-      "price_trend_pct": -16.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1504,
@@ -414976,14 +414819,8 @@
       "last_availability_change": "2026-11-21",
       "image_url": null,
       "box_id": "3391891957229",
-      "price_history_30d": [
-        {
-          "old_price": 5.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-09 04:21:37"
-        }
-      ],
-      "price_trend_pct": 60.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 771,
@@ -415322,14 +415159,8 @@
       "last_availability_change": "2026-12-04",
       "image_url": null,
       "box_id": "3296580804856",
-      "price_history_30d": [
-        {
-          "old_price": 5.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-09 04:21:37"
-        }
-      ],
-      "price_trend_pct": 60.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1510,
@@ -415624,14 +415455,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5021290046252",
-      "price_history_30d": [
-        {
-          "old_price": 4.0,
-          "new_price": 6.0,
-          "changed_at": "2026-11-09 04:21:34"
-        }
-      ],
-      "price_trend_pct": 50.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 784,
@@ -416005,14 +415830,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5030947091804",
-      "price_history_30d": [
-        {
-          "old_price": 5.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-09 04:21:37"
-        }
-      ],
-      "price_trend_pct": 60.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1519,
@@ -416292,14 +416111,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5026555245272",
-      "price_history_30d": [
-        {
-          "old_price": 8.0,
-          "new_price": 5.0,
-          "changed_at": "2026-11-09 04:21:34"
-        }
-      ],
-      "price_trend_pct": -37.5
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 792,
@@ -417000,11 +416813,6 @@
           "old_price": 8.0,
           "new_price": 10.0,
           "changed_at": "2026-12-09 03:32:47"
-        },
-        {
-          "old_price": 5.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-09 04:21:37"
         }
       ],
       "price_trend_pct": 25.0
@@ -417442,11 +417250,6 @@
           "old_price": 8.0,
           "new_price": 6.0,
           "changed_at": "2026-12-09 03:32:45"
-        },
-        {
-          "old_price": 10.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-09 04:21:38"
         }
       ],
       "price_trend_pct": -25.0
@@ -417556,14 +417359,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "885370664126",
-      "price_history_30d": [
-        {
-          "old_price": 25.0,
-          "new_price": 22.0,
-          "changed_at": "2026-11-09 04:21:37"
-        }
-      ],
-      "price_trend_pct": -12.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 809,
@@ -417908,14 +417705,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "093155125537",
-      "price_history_30d": [
-        {
-          "old_price": 8.0,
-          "new_price": 10.0,
-          "changed_at": "2026-11-09 04:21:37"
-        }
-      ],
-      "price_trend_pct": 25.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1532,
@@ -417950,14 +417741,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "093155120686",
-      "price_history_30d": [
-        {
-          "old_price": 6.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-09 04:21:37"
-        }
-      ],
-      "price_trend_pct": 33.33
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 815,
@@ -418413,14 +418198,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3307210220059",
-      "price_history_30d": [
-        {
-          "old_price": 8.0,
-          "new_price": 10.0,
-          "changed_at": "2026-11-09 04:21:38"
-        }
-      ],
-      "price_trend_pct": 25.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 823,
@@ -418430,14 +418209,15 @@
       "current_price": 15.0,
       "cash_price": 4.0,
       "exchange_price": 7.0,
-      "ecom_quantity": 3,
-      "collection_quantity": 3,
+      "ecom_quantity": 2,
+      "collection_quantity": 2,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
         "IT Ecommerce",
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
+        "Parma Repubblica",
         "Gran Roma",
         "La Romanina",
         "The Wow Side",
@@ -419048,14 +418828,8 @@
       "last_availability_change": "2026-11-04",
       "image_url": null,
       "box_id": "5017783025392",
-      "price_history_30d": [
-        {
-          "old_price": 4.0,
-          "new_price": 6.0,
-          "changed_at": "2026-11-09 04:21:34"
-        }
-      ],
-      "price_trend_pct": 50.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 848,
@@ -419153,14 +418927,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5024866363500",
-      "price_history_30d": [
-        {
-          "old_price": 15.0,
-          "new_price": 12.0,
-          "changed_at": "2026-11-09 04:21:38"
-        }
-      ],
-      "price_trend_pct": -20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 851,
@@ -419336,14 +419104,8 @@
       "last_availability_change": "2026-12-07",
       "image_url": null,
       "box_id": "885370861624",
-      "price_history_30d": [
-        {
-          "old_price": 22.0,
-          "new_price": 25.0,
-          "changed_at": "2026-11-09 04:21:38"
-        }
-      ],
-      "price_trend_pct": 13.64
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 853,
@@ -419475,11 +419237,6 @@
           "old_price": 5.0,
           "new_price": 4.0,
           "changed_at": "2026-12-09 03:32:45"
-        },
-        {
-          "old_price": 6.0,
-          "new_price": 5.0,
-          "changed_at": "2026-11-09 04:21:34"
         }
       ],
       "price_trend_pct": -20.0
@@ -420180,14 +419937,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "882224721134",
-      "price_history_30d": [
-        {
-          "old_price": 10.0,
-          "new_price": 12.0,
-          "changed_at": "2026-11-09 04:21:38"
-        }
-      ],
-      "price_trend_pct": 20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1553,
@@ -420221,14 +419972,8 @@
       "last_availability_change": "2026-11-23",
       "image_url": null,
       "box_id": "882224721301",
-      "price_history_30d": [
-        {
-          "old_price": 25.0,
-          "new_price": 28.0,
-          "changed_at": "2026-11-09 04:21:38"
-        }
-      ],
-      "price_trend_pct": 12.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 867,
@@ -420263,11 +420008,6 @@
           "old_price": 8.0,
           "new_price": 10.0,
           "changed_at": "2026-12-09 03:32:47"
-        },
-        {
-          "old_price": 5.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-09 04:21:38"
         }
       ],
       "price_trend_pct": 25.0
@@ -420796,14 +420536,8 @@
       "last_availability_change": "2026-12-05",
       "image_url": null,
       "box_id": "5026555252942",
-      "price_history_30d": [
-        {
-          "old_price": 32.0,
-          "new_price": 35.0,
-          "changed_at": "2026-11-09 04:21:38"
-        }
-      ],
-      "price_trend_pct": 9.38
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 878,
@@ -421301,14 +421035,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5030917068720",
-      "price_history_30d": [
-        {
-          "old_price": 35.0,
-          "new_price": 38.0,
-          "changed_at": "2026-11-09 04:21:38"
-        }
-      ],
-      "price_trend_pct": 8.57
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 887,
@@ -421405,14 +421133,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5030917072147",
-      "price_history_30d": [
-        {
-          "old_price": 12.0,
-          "new_price": 10.0,
-          "changed_at": "2026-11-09 04:21:38"
-        }
-      ],
-      "price_trend_pct": -16.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 890,
@@ -422292,14 +422014,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5030947057329",
-      "price_history_30d": [
-        {
-          "old_price": 15.0,
-          "new_price": 12.0,
-          "changed_at": "2026-11-09 04:21:38"
-        }
-      ],
-      "price_trend_pct": -20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1574,
@@ -422542,14 +422258,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3307215658307",
-      "price_history_30d": [
-        {
-          "old_price": 4.0,
-          "new_price": 6.0,
-          "changed_at": "2026-11-09 04:21:34"
-        }
-      ],
-      "price_trend_pct": 50.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1579,
@@ -423090,11 +422800,6 @@
           "old_price": 12.0,
           "new_price": 10.0,
           "changed_at": "2026-12-09 03:32:47"
-        },
-        {
-          "old_price": 15.0,
-          "new_price": 12.0,
-          "changed_at": "2026-11-09 04:21:38"
         }
       ],
       "price_trend_pct": -16.67
@@ -423382,11 +423087,6 @@
           "old_price": 5.0,
           "new_price": 6.0,
           "changed_at": "2026-12-09 03:32:45"
-        },
-        {
-          "old_price": 6.0,
-          "new_price": 5.0,
-          "changed_at": "2026-11-09 04:21:35"
         }
       ],
       "price_trend_pct": 20.0
@@ -423823,11 +423523,6 @@
           "old_price": 8.0,
           "new_price": 6.0,
           "changed_at": "2026-12-09 03:32:45"
-        },
-        {
-          "old_price": 10.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-09 04:21:38"
         }
       ],
       "price_trend_pct": -25.0
@@ -424148,14 +423843,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3307215591499",
-      "price_history_30d": [
-        {
-          "old_price": 6.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-09 04:21:38"
-        }
-      ],
-      "price_trend_pct": 33.33
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1598,
@@ -424190,14 +423879,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3307215736401",
-      "price_history_30d": [
-        {
-          "old_price": 4.0,
-          "new_price": 6.0,
-          "changed_at": "2026-11-09 04:21:35"
-        }
-      ],
-      "price_trend_pct": 50.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 934,
@@ -425276,11 +424959,6 @@
           "old_price": 8.0,
           "new_price": 6.0,
           "changed_at": "2026-12-09 03:32:45"
-        },
-        {
-          "old_price": 10.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-09 04:21:38"
         }
       ],
       "price_trend_pct": -25.0
@@ -425492,14 +425170,8 @@
       "last_availability_change": "2026-11-16",
       "image_url": null,
       "box_id": "5030930063115",
-      "price_history_30d": [
-        {
-          "old_price": 18.0,
-          "new_price": 20.0,
-          "changed_at": "2026-11-09 04:21:38"
-        }
-      ],
-      "price_trend_pct": 11.11
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 957,
@@ -425572,14 +425244,8 @@
       "last_availability_change": "2026-11-22",
       "image_url": null,
       "box_id": "3348542220188",
-      "price_history_30d": [
-        {
-          "old_price": 15.0,
-          "new_price": 18.0,
-          "changed_at": "2026-11-09 04:21:38"
-        }
-      ],
-      "price_trend_pct": 20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1609,
@@ -425751,14 +425417,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5021290028326",
-      "price_history_30d": [
-        {
-          "old_price": 10.0,
-          "new_price": 12.0,
-          "changed_at": "2026-11-09 04:21:38"
-        }
-      ],
-      "price_trend_pct": 20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1611,
@@ -425869,11 +425529,6 @@
           "old_price": 15.0,
           "new_price": 18.0,
           "changed_at": "2026-12-09 03:32:47"
-        },
-        {
-          "old_price": 12.0,
-          "new_price": 15.0,
-          "changed_at": "2026-11-09 04:21:38"
         }
       ],
       "price_trend_pct": 20.0
@@ -426023,14 +425678,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "023272006167",
-      "price_history_30d": [
-        {
-          "old_price": 8.0,
-          "new_price": 5.0,
-          "changed_at": "2026-11-09 04:21:35"
-        }
-      ],
-      "price_trend_pct": -37.5
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 970,
@@ -426277,14 +425926,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5051891012523",
-      "price_history_30d": [
-        {
-          "old_price": 12.0,
-          "new_price": 10.0,
-          "changed_at": "2026-11-09 04:21:38"
-        }
-      ],
-      "price_trend_pct": -16.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 977,
@@ -426494,14 +426137,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "0882224741415",
-      "price_history_30d": [
-        {
-          "old_price": 6.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-09 04:21:38"
-        }
-      ],
-      "price_trend_pct": 33.33
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 980,
@@ -427204,11 +426841,6 @@
           "old_price": 5.0,
           "new_price": 4.0,
           "changed_at": "2026-12-09 03:32:45"
-        },
-        {
-          "old_price": 8.0,
-          "new_price": 5.0,
-          "changed_at": "2026-11-09 04:21:35"
         }
       ],
       "price_trend_pct": -20.0
@@ -428167,14 +427799,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "882224484213",
-      "price_history_30d": [
-        {
-          "old_price": 18.0,
-          "new_price": 20.0,
-          "changed_at": "2026-11-09 04:21:38"
-        }
-      ],
-      "price_trend_pct": 11.11
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1005,
@@ -428387,14 +428013,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5026555249010",
-      "price_history_30d": [
-        {
-          "old_price": 10.0,
-          "new_price": 12.0,
-          "changed_at": "2026-11-09 04:21:38"
-        }
-      ],
-      "price_trend_pct": 20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1010,
@@ -428439,8 +428059,8 @@
       "current_price": 5.0,
       "cash_price": 1.3,
       "exchange_price": 2.0,
-      "ecom_quantity": 0,
-      "collection_quantity": 0,
+      "ecom_quantity": 2,
+      "collection_quantity": 2,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -428453,13 +428073,13 @@
         "Le Corti Venete",
         "Merlata Bloom"
       ],
-      "is_available": 0,
+      "is_available": 1,
       "condition": null,
       "url": "https://it.webuy.com/product-detail/?id=5030947059095",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-09",
       "last_price_change": "2026-12-09",
-      "last_availability_change": "2026-12-08",
+      "last_availability_change": "2026-12-09",
       "image_url": null,
       "box_id": "5030947059095",
       "price_history_30d": [
@@ -428753,11 +428373,6 @@
           "old_price": 5.0,
           "new_price": 6.0,
           "changed_at": "2026-12-09 03:32:45"
-        },
-        {
-          "old_price": 8.0,
-          "new_price": 5.0,
-          "changed_at": "2026-11-09 04:21:35"
         }
       ],
       "price_trend_pct": 20.0
@@ -428979,14 +428594,8 @@
       "last_availability_change": "2026-11-22",
       "image_url": null,
       "box_id": "3307219938641",
-      "price_history_30d": [
-        {
-          "old_price": 4.0,
-          "new_price": 6.0,
-          "changed_at": "2026-11-09 04:21:35"
-        }
-      ],
-      "price_trend_pct": 50.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1635,
@@ -429312,14 +428921,8 @@
       "last_availability_change": "2026-12-05",
       "image_url": null,
       "box_id": "5021290038011",
-      "price_history_30d": [
-        {
-          "old_price": 5.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-09 04:21:38"
-        }
-      ],
-      "price_trend_pct": 60.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1027,
@@ -429495,14 +429098,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "023272010980",
-      "price_history_30d": [
-        {
-          "old_price": 22.0,
-          "new_price": 25.0,
-          "changed_at": "2026-11-09 04:21:38"
-        }
-      ],
-      "price_trend_pct": 13.64
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1033,
@@ -429892,8 +429489,8 @@
       "current_price": 4.0,
       "cash_price": 1.0,
       "exchange_price": 1.6,
-      "ecom_quantity": 6,
-      "collection_quantity": 6,
+      "ecom_quantity": 5,
+      "collection_quantity": 5,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -429930,8 +429527,8 @@
       "current_price": 2.0,
       "cash_price": 0.5,
       "exchange_price": 0.8,
-      "ecom_quantity": 11,
-      "collection_quantity": 11,
+      "ecom_quantity": 10,
+      "collection_quantity": 10,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -430673,14 +430270,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5026555245159",
-      "price_history_30d": [
-        {
-          "old_price": 4.0,
-          "new_price": 6.0,
-          "changed_at": "2026-11-09 04:21:35"
-        }
-      ],
-      "price_trend_pct": 50.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1079,
@@ -431623,11 +431214,6 @@
           "old_price": 5.0,
           "new_price": 4.0,
           "changed_at": "2026-12-09 03:32:45"
-        },
-        {
-          "old_price": 8.0,
-          "new_price": 5.0,
-          "changed_at": "2026-11-09 04:21:35"
         }
       ],
       "price_trend_pct": -20.0
@@ -432089,14 +431675,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "8023171023083",
-      "price_history_30d": [
-        {
-          "old_price": 5.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-09 04:21:38"
-        }
-      ],
-      "price_trend_pct": 60.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1649,
@@ -432300,14 +431880,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5030947067434",
-      "price_history_30d": [
-        {
-          "old_price": 8.0,
-          "new_price": 5.0,
-          "changed_at": "2026-11-09 04:21:35"
-        }
-      ],
-      "price_trend_pct": -37.5
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1094,
@@ -432689,14 +432263,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "882224746090",
-      "price_history_30d": [
-        {
-          "old_price": 18.0,
-          "new_price": 20.0,
-          "changed_at": "2026-11-09 04:21:38"
-        }
-      ],
-      "price_trend_pct": 11.11
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1103,
@@ -433452,14 +433020,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "882224053686",
-      "price_history_30d": [
-        {
-          "old_price": 4.0,
-          "new_price": 6.0,
-          "changed_at": "2026-11-09 04:21:36"
-        }
-      ],
-      "price_trend_pct": 50.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1679,
@@ -433607,11 +433169,6 @@
           "old_price": 12.0,
           "new_price": 15.0,
           "changed_at": "2026-12-09 03:32:47"
-        },
-        {
-          "old_price": 10.0,
-          "new_price": 12.0,
-          "changed_at": "2026-11-09 04:21:38"
         }
       ],
       "price_trend_pct": 25.0
@@ -433925,14 +433482,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "8717418124601",
-      "price_history_30d": [
-        {
-          "old_price": 12.0,
-          "new_price": 15.0,
-          "changed_at": "2026-11-09 04:21:38"
-        }
-      ],
-      "price_trend_pct": 25.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1687,
@@ -434074,14 +433625,8 @@
       "last_availability_change": "2026-11-11",
       "image_url": null,
       "box_id": "5030947102128",
-      "price_history_30d": [
-        {
-          "old_price": 20.0,
-          "new_price": 22.0,
-          "changed_at": "2026-11-09 04:21:38"
-        }
-      ],
-      "price_trend_pct": 10.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1690,
@@ -434367,11 +433912,6 @@
           "old_price": 10.0,
           "new_price": 12.0,
           "changed_at": "2026-12-09 03:32:47"
-        },
-        {
-          "old_price": 8.0,
-          "new_price": 10.0,
-          "changed_at": "2026-11-09 04:21:38"
         }
       ],
       "price_trend_pct": 20.0
@@ -434546,14 +434086,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "4012927130957",
-      "price_history_30d": [
-        {
-          "old_price": 20.0,
-          "new_price": 15.0,
-          "changed_at": "2026-11-09 04:21:38"
-        }
-      ],
-      "price_trend_pct": -25.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1126,
@@ -435205,11 +434739,6 @@
           "old_price": 5.0,
           "new_price": 4.0,
           "changed_at": "2026-12-09 03:32:46"
-        },
-        {
-          "old_price": 6.0,
-          "new_price": 5.0,
-          "changed_at": "2026-11-09 04:21:36"
         }
       ],
       "price_trend_pct": -20.0
@@ -436129,14 +435658,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5055060964026",
-      "price_history_30d": [
-        {
-          "old_price": 12.0,
-          "new_price": 15.0,
-          "changed_at": "2026-11-09 04:21:38"
-        }
-      ],
-      "price_trend_pct": 25.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1154,
@@ -436246,14 +435769,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5055060965498",
-      "price_history_30d": [
-        {
-          "old_price": 18.0,
-          "new_price": 20.0,
-          "changed_at": "2026-11-09 04:21:39"
-        }
-      ],
-      "price_trend_pct": 11.11
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1713,
@@ -436610,11 +436127,6 @@
           "old_price": 10.0,
           "new_price": 12.0,
           "changed_at": "2026-12-09 03:32:47"
-        },
-        {
-          "old_price": 12.0,
-          "new_price": 10.0,
-          "changed_at": "2026-11-09 04:21:39"
         }
       ],
       "price_trend_pct": 20.0
@@ -436865,14 +436377,8 @@
       "last_availability_change": "2026-11-15",
       "image_url": null,
       "box_id": "5030947094379",
-      "price_history_30d": [
-        {
-          "old_price": 12.0,
-          "new_price": 15.0,
-          "changed_at": "2026-11-09 04:21:39"
-        }
-      ],
-      "price_trend_pct": 25.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1722,
@@ -437529,11 +437035,6 @@
           "old_price": 8.0,
           "new_price": 6.0,
           "changed_at": "2026-12-09 03:32:46"
-        },
-        {
-          "old_price": 10.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-09 04:21:39"
         }
       ],
       "price_trend_pct": -25.0
@@ -438529,14 +438030,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5030947095543",
-      "price_history_30d": [
-        {
-          "old_price": 10.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-09 04:21:39"
-        }
-      ],
-      "price_trend_pct": -20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1192,
@@ -438761,14 +438256,8 @@
       "last_availability_change": "2026-12-05",
       "image_url": null,
       "box_id": "4012927036587",
-      "price_history_30d": [
-        {
-          "old_price": 60.0,
-          "new_price": 65.0,
-          "changed_at": "2026-11-09 04:21:39"
-        }
-      ],
-      "price_trend_pct": 8.33
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1196,
@@ -438992,14 +438481,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5030947064945",
-      "price_history_30d": [
-        {
-          "old_price": 12.0,
-          "new_price": 15.0,
-          "changed_at": "2026-11-09 04:21:39"
-        }
-      ],
-      "price_trend_pct": 25.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1200,
@@ -439137,14 +438620,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5030917115721",
-      "price_history_30d": [
-        {
-          "old_price": 15.0,
-          "new_price": 18.0,
-          "changed_at": "2026-11-09 04:21:39"
-        }
-      ],
-      "price_trend_pct": 20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1746,
@@ -439717,14 +439194,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "8023171029412",
-      "price_history_30d": [
-        {
-          "old_price": 10.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-09 04:21:39"
-        }
-      ],
-      "price_trend_pct": -20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1210,
@@ -439829,14 +439300,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5907813593901",
-      "price_history_30d": [
-        {
-          "old_price": 12.0,
-          "new_price": 10.0,
-          "changed_at": "2026-11-09 04:21:39"
-        }
-      ],
-      "price_trend_pct": -16.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1754,
@@ -440161,11 +439626,6 @@
           "old_price": 18.0,
           "new_price": 20.0,
           "changed_at": "2026-12-09 03:32:48"
-        },
-        {
-          "old_price": 20.0,
-          "new_price": 18.0,
-          "changed_at": "2026-11-09 04:21:39"
         }
       ],
       "price_trend_pct": 11.11
@@ -440923,11 +440383,6 @@
           "old_price": 5.0,
           "new_price": 4.0,
           "changed_at": "2026-12-09 03:32:46"
-        },
-        {
-          "old_price": 8.0,
-          "new_price": 5.0,
-          "changed_at": "2026-11-09 04:21:36"
         }
       ],
       "price_trend_pct": -20.0
@@ -441287,11 +440742,6 @@
           "old_price": 18.0,
           "new_price": 15.0,
           "changed_at": "2026-12-09 03:32:48"
-        },
-        {
-          "old_price": 20.0,
-          "new_price": 18.0,
-          "changed_at": "2026-11-09 04:21:39"
         }
       ],
       "price_trend_pct": -16.67
@@ -441511,11 +440961,6 @@
           "old_price": 10.0,
           "new_price": 12.0,
           "changed_at": "2026-12-09 03:32:48"
-        },
-        {
-          "old_price": 8.0,
-          "new_price": 10.0,
-          "changed_at": "2026-11-09 04:21:39"
         }
       ],
       "price_trend_pct": 20.0
@@ -441557,11 +441002,6 @@
           "old_price": 10.0,
           "new_price": 12.0,
           "changed_at": "2026-12-09 03:32:48"
-        },
-        {
-          "old_price": 12.0,
-          "new_price": 10.0,
-          "changed_at": "2026-11-09 04:21:39"
         }
       ],
       "price_trend_pct": 20.0
@@ -441885,14 +441325,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "8033102491218",
-      "price_history_30d": [
-        {
-          "old_price": 4.0,
-          "new_price": 6.0,
-          "changed_at": "2026-11-09 04:21:36"
-        }
-      ],
-      "price_trend_pct": 50.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1251,
@@ -442070,14 +441504,8 @@
       "last_availability_change": "2026-11-16",
       "image_url": null,
       "box_id": "5030947099527",
-      "price_history_30d": [
-        {
-          "old_price": 5.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-09 04:21:39"
-        }
-      ],
-      "price_trend_pct": 60.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1275,
@@ -442114,11 +441542,6 @@
           "old_price": 10.0,
           "new_price": 8.0,
           "changed_at": "2026-12-09 03:32:48"
-        },
-        {
-          "old_price": 12.0,
-          "new_price": 10.0,
-          "changed_at": "2026-11-09 04:21:39"
         }
       ],
       "price_trend_pct": -20.0
@@ -442860,11 +442283,6 @@
           "old_price": 15.0,
           "new_price": 12.0,
           "changed_at": "2026-12-09 03:32:48"
-        },
-        {
-          "old_price": 18.0,
-          "new_price": 15.0,
-          "changed_at": "2026-11-09 04:21:39"
         }
       ],
       "price_trend_pct": -20.0
@@ -444469,14 +443887,8 @@
       "last_availability_change": "2026-12-07",
       "image_url": null,
       "box_id": "5030917082344",
-      "price_history_30d": [
-        {
-          "old_price": 22.0,
-          "new_price": 25.0,
-          "changed_at": "2026-11-09 04:21:39"
-        }
-      ],
-      "price_trend_pct": 13.64
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1800,
@@ -444620,11 +444032,6 @@
           "old_price": 5.0,
           "new_price": 6.0,
           "changed_at": "2026-12-09 03:32:46"
-        },
-        {
-          "old_price": 8.0,
-          "new_price": 5.0,
-          "changed_at": "2026-11-09 04:21:36"
         }
       ],
       "price_trend_pct": 20.0
@@ -445926,14 +445333,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5060138436534",
-      "price_history_30d": [
-        {
-          "old_price": 10.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-09 04:21:39"
-        }
-      ],
-      "price_trend_pct": -20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1818,
@@ -446211,14 +445612,8 @@
       "last_availability_change": "2026-11-04",
       "image_url": null,
       "box_id": "882224523400",
-      "price_history_30d": [
-        {
-          "old_price": 5.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-09 04:21:39"
-        }
-      ],
-      "price_trend_pct": 60.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1323,
@@ -446533,11 +445928,6 @@
           "old_price": 8.0,
           "new_price": 6.0,
           "changed_at": "2026-12-09 03:32:46"
-        },
-        {
-          "old_price": 10.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-09 04:21:39"
         }
       ],
       "price_trend_pct": -25.0
@@ -446847,14 +446237,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "4005209137164",
-      "price_history_30d": [
-        {
-          "old_price": 12.0,
-          "new_price": 10.0,
-          "changed_at": "2026-11-09 04:21:39"
-        }
-      ],
-      "price_trend_pct": -16.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1351,
@@ -447666,14 +447050,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3391891962698",
-      "price_history_30d": [
-        {
-          "old_price": 25.0,
-          "new_price": 28.0,
-          "changed_at": "2026-11-09 04:21:39"
-        }
-      ],
-      "price_trend_pct": 12.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 1335,
@@ -463980,8 +463358,8 @@
       "current_price": 20.0,
       "cash_price": 8.0,
       "exchange_price": 11.0,
-      "ecom_quantity": 13,
-      "collection_quantity": 13,
+      "ecom_quantity": 12,
+      "collection_quantity": 12,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",

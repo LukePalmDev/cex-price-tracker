@@ -1,15 +1,15 @@
 {
   "metadata": {
-    "generated_at": "2026-12-09T03:33:28.166563",
+    "generated_at": "2026-12-09T09:18:24.634679",
     "date": "2026-12-09",
-    "duration_sec": 140.9,
-    "total_scraped": 13844
+    "duration_sec": 151.2,
+    "total_scraped": 27688
   },
   "summary": {
     "new_games": 0,
     "price_changes": 754,
-    "availability_changes": 0,
-    "unchanged": 13090,
+    "availability_changes": 1,
+    "unchanged": 26933,
     "errors": 0
   },
   "new_games": [],
@@ -6047,6 +6047,14 @@
       "variation_pct": 10.0
     }
   ],
-  "availability_changes": [],
+  "availability_changes": [
+    {
+      "game_id": 1011,
+      "title": "Medal of Honor Airborne",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    }
+  ],
   "errors": []
 }
