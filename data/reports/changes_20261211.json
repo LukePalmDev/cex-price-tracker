@@ -1,18 +1,25 @@
 {
   "metadata": {
-    "generated_at": "2026-12-11T09:04:24.076312",
+    "generated_at": "2026-12-11T13:25:50.064282",
     "date": "2026-12-11",
-    "duration_sec": 149.8,
-    "total_scraped": 27690
+    "duration_sec": 153.4,
+    "total_scraped": 41536
   },
   "summary": {
-    "new_games": 0,
+    "new_games": 1,
     "price_changes": 0,
-    "availability_changes": 5,
-    "unchanged": 27685,
+    "availability_changes": 28,
+    "unchanged": 41507,
     "errors": 0
   },
-  "new_games": [],
+  "new_games": [
+    {
+      "game_id": 13849,
+      "title": "Long Dark, The",
+      "console": "PS4",
+      "price": 10
+    }
+  ],
   "price_changes": [],
   "availability_changes": [
     {
@@ -47,6 +54,167 @@
       "game_id": 7810,
       "title": "Bloodstained: Ritual of the Night",
       "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 876,
+      "title": "Grand Theft Auto Episodes From Liberty City",
+      "console": "Xbox 360",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 1666,
+      "title": "Ninja Blade",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1896,
+      "title": "Batman: Return To Arkham (2 Disc)",
+      "console": "Xbox One",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 2749,
+      "title": "Star Wars: Squadrons",
+      "console": "Xbox CrossGen",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 3973,
+      "title": "Arcade USA",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 5409,
+      "title": "Playstation All-Stars Battle Royale",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 5507,
+      "title": "Signore degli Anelli, Il: La Guerra del Nord",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6345,
+      "title": "Juiced 2 Hot Import Nights",
+      "console": "PSP",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 6467,
+      "title": "NFL Street 3",
+      "console": "PSP",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 9372,
+      "title": "Il Signore Degli Anelli - Le Due Torri",
+      "console": "GameCube",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 10610,
+      "title": "Book Of Unwritten Tales 2, The",
+      "console": "Wii U",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 10737,
+      "title": "Warriors Orochi 3",
+      "console": "Wii U",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11596,
+      "title": "Jackass",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11893,
+      "title": "Street Football 2",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11462,
+      "title": "Diner Dash",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11615,
+      "title": "Kirby Mass Attack",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11975,
+      "title": "Wario Ware: Do It Yourself",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11990,
+      "title": "Yoshi Touch & Go",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 12238,
+      "title": "NCIS",
+      "console": "3DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 12384,
+      "title": "Turbo: Acrobazie In Pista",
+      "console": "3DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 12952,
+      "title": "Spongebob Squarepants: The Cosmic Shake",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 12571,
+      "title": "Final Fantasy I-VI Collection Anniversary Edition: Pixel Remaster",
+      "console": "Switch",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 13402,
+      "title": "Ori: The Collection",
+      "console": "Switch",
       "new_status": "Disponibile",
       "old_status": "Esaurito"
     }
