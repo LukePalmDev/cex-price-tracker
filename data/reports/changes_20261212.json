@@ -1,18 +1,25 @@
 {
   "metadata": {
-    "generated_at": "2026-12-12T09:19:56.759287",
+    "generated_at": "2026-12-12T13:30:34.976172",
     "date": "2026-12-12",
-    "duration_sec": 136.8,
-    "total_scraped": 27692
+    "duration_sec": 151.4,
+    "total_scraped": 41539
   },
   "summary": {
-    "new_games": 0,
+    "new_games": 1,
     "price_changes": 0,
-    "availability_changes": 3,
-    "unchanged": 27689,
+    "availability_changes": 35,
+    "unchanged": 41503,
     "errors": 0
   },
-  "new_games": [],
+  "new_games": [
+    {
+      "game_id": 13850,
+      "title": "Guida Louvre",
+      "console": "3DS",
+      "price": 120
+    }
+  ],
   "price_changes": [],
   "availability_changes": [
     {
@@ -35,6 +42,230 @@
       "console": "PS3",
       "new_status": "Esaurito",
       "old_status": "Disponibile"
+    },
+    {
+      "game_id": 331,
+      "title": "Need For Speed Hot Pursuit 2",
+      "console": "Xbox",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1245,
+      "title": "Summer Athletics",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1418,
+      "title": "Ben 10 Alien Force: Vilgax Attacks",
+      "console": "Xbox 360",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 876,
+      "title": "Grand Theft Auto Episodes From Liberty City",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1037,
+      "title": "Mortal Kombat Komplete Edition",
+      "console": "Xbox 360",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 1694,
+      "title": "Pro Evolution Soccer (PES) 2017",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1808,
+      "title": "uDraw HD E Sei Subito Artista! + Tavoletta",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1896,
+      "title": "Batman: Return To Arkham (2 Disc)",
+      "console": "Xbox One",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 2328,
+      "title": "Prey (2017) (Senza DLC)",
+      "console": "Xbox One",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 2868,
+      "title": "NBA 2K23 (Senza DLC)",
+      "console": "Xbox Series",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4252,
+      "title": "Garfield Salvate Arlene",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4338,
+      "title": "James Pond: Codename Robocod",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 3435,
+      "title": "Legend Of Kay",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4635,
+      "title": "Scooby Doo and the Night of 100 Frights",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 5237,
+      "title": "Kane & Lynch 2 Dog Days",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 5478,
+      "title": "Saboteur",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 6415,
+      "title": "Micro Machines V4",
+      "console": "PSP",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 7843,
+      "title": "Dakar 18",
+      "console": "PS4",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 7711,
+      "title": ".hack//G.U. Last Recode",
+      "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 13820,
+      "title": "Bluey's Quest For The Gold Pen",
+      "console": "PS4",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 7627,
+      "title": "Tomb Raider I-III Remastered",
+      "console": "PS4",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13749,
+      "title": "WRC Generations",
+      "console": "PS4",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 8834,
+      "title": "Like a Dragon: Ishin!",
+      "console": "PS5",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 10311,
+      "title": "Beat The Beat - Rhythm Paradise",
+      "console": "Wii",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 10677,
+      "title": "Minecraft: Wii U Edition",
+      "console": "Wii U",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 12476,
+      "title": "Carnival Games",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13367,
+      "title": "Moving Out",
+      "console": "Switch",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 12820,
+      "title": "Oddworld Collection",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13494,
+      "title": "SteamWorld Dig 2",
+      "console": "Switch",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 13551,
+      "title": "Unravel 2",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 12632,
+      "title": "Hyrule Warriors: Definitive Edition",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 12738,
+      "title": "Marvel Ultimate Alliance 3: The Black Order",
+      "console": "Switch",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
     }
   ],
   "errors": []
