@@ -1,12 +1,12 @@
 {
   "metadata": {
-    "exported_at": "2026-12-13T03:56:12.164787",
+    "exported_at": "2026-12-13T07:27:55.260935",
     "total_games": 13850,
-    "version": "20261213_035612",
+    "version": "20261213_072755",
     "statistics": {
       "total_games": 13850,
-      "available_games": 8215,
-      "unavailable_games": 5635,
+      "available_games": 8214,
+      "unavailable_games": 5636,
       "by_console": {
         "PS2": 2038,
         "PS4": 1751,
@@ -30,16 +30,16 @@
       "daily_summary": {
         "new_games": 0,
         "price_changes": 0,
-        "availability_changes": 2,
-        "unchanged": 13845,
+        "availability_changes": 3,
+        "unchanged": 27691,
         "errors": 0
       }
     }
   },
   "statistics": {
     "total_games": 13850,
-    "available_games": 8215,
-    "unavailable_games": 5635,
+    "available_games": 8214,
+    "unavailable_games": 5636,
     "by_console": {
       "PS2": 2038,
       "PS4": 1751,
@@ -63,8 +63,8 @@
     "daily_summary": {
       "new_games": 0,
       "price_changes": 0,
-      "availability_changes": 2,
-      "unchanged": 13845,
+      "availability_changes": 3,
+      "unchanged": 27691,
       "errors": 0
     }
   },
@@ -219496,8 +219496,8 @@
       "current_price": 8.0,
       "cash_price": 3.0,
       "exchange_price": 4.0,
-      "ecom_quantity": 1,
-      "collection_quantity": 1,
+      "ecom_quantity": 0,
+      "collection_quantity": 0,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -219511,13 +219511,13 @@
         "Le Corti Venete",
         "Merlata Bloom"
       ],
-      "is_available": 1,
+      "is_available": 0,
       "condition": null,
       "url": "https://it.webuy.com/product-detail/?id=810100861025",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-13",
       "last_price_change": null,
-      "last_availability_change": "2026-12-12",
+      "last_availability_change": "2026-12-13",
       "image_url": null,
       "box_id": "810100861025",
       "price_history_30d": [],
@@ -251670,11 +251670,6 @@
           "old_price": 55.0,
           "new_price": 50.0,
           "changed_at": "2026-11-20 05:31:15"
-        },
-        {
-          "old_price": 58.0,
-          "new_price": 55.0,
-          "changed_at": "2026-11-13 04:49:51"
         }
       ],
       "price_trend_pct": -9.09
@@ -271792,14 +271787,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "4012927151990",
-      "price_history_30d": [
-        {
-          "old_price": 45.0,
-          "new_price": 42.0,
-          "changed_at": "2026-11-13 04:49:54"
-        }
-      ],
-      "price_trend_pct": -6.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 9076,

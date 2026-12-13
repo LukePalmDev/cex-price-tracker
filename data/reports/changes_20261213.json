@@ -1,15 +1,15 @@
 {
   "metadata": {
-    "generated_at": "2026-12-13T03:56:12.011664",
+    "generated_at": "2026-12-13T07:27:55.095540",
     "date": "2026-12-13",
-    "duration_sec": 223.2,
-    "total_scraped": 13847
+    "duration_sec": 147.5,
+    "total_scraped": 27694
   },
   "summary": {
     "new_games": 0,
     "price_changes": 0,
-    "availability_changes": 2,
-    "unchanged": 13845,
+    "availability_changes": 3,
+    "unchanged": 27691,
     "errors": 0
   },
   "new_games": [],
@@ -26,6 +26,13 @@
       "game_id": 5188,
       "title": "Grand Theft Auto: San Andreas",
       "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 8080,
+      "title": "Monster Menu: The Scavenger's Cookbook - Deluxe Edition",
+      "console": "PS4",
       "new_status": "Esaurito",
       "old_status": "Disponibile"
     }
