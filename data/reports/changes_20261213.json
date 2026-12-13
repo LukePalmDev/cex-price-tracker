@@ -1,18 +1,37 @@
 {
   "metadata": {
-    "generated_at": "2026-12-13T11:26:28.316458",
+    "generated_at": "2026-12-13T21:04:15.899487",
     "date": "2026-12-13",
-    "duration_sec": 142.0,
-    "total_scraped": 41541
+    "duration_sec": 143.2,
+    "total_scraped": 55391
   },
   "summary": {
-    "new_games": 0,
+    "new_games": 3,
     "price_changes": 0,
-    "availability_changes": 28,
-    "unchanged": 41513,
+    "availability_changes": 66,
+    "unchanged": 55322,
     "errors": 0
   },
-  "new_games": [],
+  "new_games": [
+    {
+      "game_id": 13851,
+      "title": "Minecraft Dungeons: Ultimate Edition",
+      "console": "Xbox CrossGen",
+      "price": 35
+    },
+    {
+      "game_id": 13852,
+      "title": "Legends Of Wrestling",
+      "console": "PS2",
+      "price": 3
+    },
+    {
+      "game_id": 13853,
+      "title": "Spongebob Squarepants: The Cosmic Shake",
+      "console": "PS5",
+      "price": 20
+    }
+  ],
   "price_changes": [],
   "availability_changes": [
     {
@@ -207,6 +226,272 @@
     {
       "game_id": 13804,
       "title": "Ys Memoire: The Oath in Felghana",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 91,
+      "title": "Conflict Desert Storm",
+      "console": "Xbox",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 231,
+      "title": "International Superstar Soccer 2",
+      "console": "Xbox",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 1376,
+      "title": "Adidas Micoach (Kinect)",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1184,
+      "title": "Scudetto 2007",
+      "console": "Xbox 360",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 2174,
+      "title": "Lego Hobbit",
+      "console": "Xbox One",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 2299,
+      "title": "Occupation, The",
+      "console": "Xbox One",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 4475,
+      "title": "Nascar 08",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4040,
+      "title": "Broken Sword: The Sleeping Dragon",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 3355,
+      "title": "Hello Kitty Roller Rescue",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13670,
+      "title": "Warriors, The",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6052,
+      "title": "Street Fighter IV (4)",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 5572,
+      "title": "Super Street Fighter IV (4) Arcade Ed",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 5955,
+      "title": "Neverdead",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 5963,
+      "title": "Ninja Gaiden 3 Razor's Edge",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 5488,
+      "title": "Saw 2: Flesh & Blood",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6720,
+      "title": "Adventure Time: I Pirati Dell'Enchiridion",
+      "console": "PS4",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 7007,
+      "title": "F1 24",
+      "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 8347,
+      "title": "Walking Dead, The - Telltale Season 1",
+      "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 13749,
+      "title": "WRC Generations",
+      "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 8436,
+      "title": "Armored Core VI: Fires of Rubicon",
+      "console": "PS5",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 8640,
+      "title": "Evil Dead: The Game",
+      "console": "PS5",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 9001,
+      "title": "Quarry, The",
+      "console": "PS5",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9012,
+      "title": "Red Dead Redemption",
+      "console": "PS5",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 10310,
+      "title": "Battleship",
+      "console": "Wii",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 10512,
+      "title": "Sakura Wars: So Long, My Love",
+      "console": "Wii",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 10703,
+      "title": "Scribblenauts Unlimited",
+      "console": "Wii U",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11568,
+      "title": "Hello Kitty Avventura Di Compleanno",
+      "console": "DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 10958,
+      "title": "Hello Kitty Daily",
+      "console": "DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 11224,
+      "title": "Shamu's Deep Sea Adventures",
+      "console": "DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 11356,
+      "title": "Assassin's creed",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11770,
+      "title": "Pac'n Roll",
+      "console": "DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 12100,
+      "title": "Fast & Furious Showdown",
+      "console": "3DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 12408,
+      "title": "30 Sport Games in 1",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 12752,
+      "title": "Miraculous: Paris Under Siege",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 12905,
+      "title": "Rune Factory 5",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 12952,
+      "title": "Spongebob Squarepants: The Cosmic Shake",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13056,
+      "title": "WRC 9",
+      "console": "Switch",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 12744,
+      "title": "Metroid Dread",
       "console": "Switch",
       "new_status": "Esaurito",
       "old_status": "Disponibile"
