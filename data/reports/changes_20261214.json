@@ -1,19 +1,97 @@
 {
   "metadata": {
-    "generated_at": "2026-12-14T07:35:41.153043",
+    "generated_at": "2026-12-14T12:10:27.135189",
     "date": "2026-12-14",
-    "duration_sec": 163.8,
-    "total_scraped": 27700
+    "duration_sec": 135.0,
+    "total_scraped": 41550
   },
   "summary": {
     "new_games": 0,
     "price_changes": 0,
-    "availability_changes": 0,
-    "unchanged": 27700,
+    "availability_changes": 11,
+    "unchanged": 41539,
     "errors": 0
   },
   "new_games": [],
   "price_changes": [],
-  "availability_changes": [],
+  "availability_changes": [
+    {
+      "game_id": 2403,
+      "title": "Shadow Of The Tomb Raider - Definitive Edition",
+      "console": "Xbox One",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 3570,
+      "title": "Off Road Wide Open",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 5793,
+      "title": "Devil May Cry 4 - Collector's Edition",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 4900,
+      "title": "Amazing Spider-Man",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 7007,
+      "title": "F1 24",
+      "console": "PS4",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 8063,
+      "title": "Mass Effect: Legendary Edition (2 Disc)",
+      "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9129,
+      "title": "Subnautica: Below Zero",
+      "console": "PS5",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 9384,
+      "title": "L Signore Degli Anelli Il Ritorno Del Re",
+      "console": "GameCube",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 10079,
+      "title": "Real Heroes: Firefighter",
+      "console": "Wii",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 11599,
+      "title": "Jelly Belly: Ballistic Beans",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 13531,
+      "title": "Tokyo Mirage Sessions FE Encore",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    }
+  ],
   "errors": []
 }
