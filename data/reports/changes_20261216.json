@@ -1,15 +1,15 @@
 {
   "metadata": {
-    "generated_at": "2026-12-16T20:47:16.692573",
+    "generated_at": "2026-12-16T23:56:07.794710",
     "date": "2026-12-16",
-    "duration_sec": 138.6,
-    "total_scraped": 83110
+    "duration_sec": 132.3,
+    "total_scraped": 96965
   },
   "summary": {
     "new_games": 5,
     "price_changes": 355,
-    "availability_changes": 122,
-    "unchanged": 82628,
+    "availability_changes": 126,
+    "unchanged": 96479,
     "errors": 0
   },
   "new_games": [
@@ -3738,6 +3738,34 @@
       "game_id": 12193,
       "title": "Lego Ninjago: L'ombra Di Ronin",
       "console": "3DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 9321,
+      "title": "Disney party",
+      "console": "GameCube",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 9474,
+      "title": "Sonic Adventure 2 Battle",
+      "console": "GameCube",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 9475,
+      "title": "Sonic Adventure DX - Director's Cut",
+      "console": "GameCube",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 11632,
+      "title": "Legend of Spyro: A New Beginning",
+      "console": "DS",
       "new_status": "Esaurito",
       "old_status": "Disponibile"
     }
