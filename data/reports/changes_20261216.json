@@ -1,19 +1,2860 @@
 {
   "metadata": {
-    "generated_at": "2026-12-16T02:02:34.829566",
+    "generated_at": "2026-12-16T05:35:01.607254",
     "date": "2026-12-16",
-    "duration_sec": 136.9,
-    "total_scraped": 13850
+    "duration_sec": 176.7,
+    "total_scraped": 27700
   },
   "summary": {
     "new_games": 0,
-    "price_changes": 0,
+    "price_changes": 355,
     "availability_changes": 10,
-    "unchanged": 13840,
+    "unchanged": 27335,
     "errors": 0
   },
   "new_games": [],
-  "price_changes": [],
+  "price_changes": [
+    {
+      "game_id": 8399,
+      "title": "007 First Light",
+      "console": "PS5",
+      "new_price": 50,
+      "old_price": 55.0,
+      "variation_pct": -9.09
+    },
+    {
+      "game_id": 8416,
+      "title": "Air Twister",
+      "console": "PS5",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 8424,
+      "title": "Alone In The Dark",
+      "console": "PS5",
+      "new_price": 20,
+      "old_price": 22.0,
+      "variation_pct": -9.09
+    },
+    {
+      "game_id": 8441,
+      "title": "Assassin's Creed Black Flag Resynced (Senza DLC)",
+      "console": "PS5",
+      "new_price": 45,
+      "old_price": 50.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 8442,
+      "title": "Assassin's Creed Shadows (Senza DLC)",
+      "console": "PS5",
+      "new_price": 28,
+      "old_price": 32.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 8443,
+      "title": "Assassin's Creed Valhalla (Senza DLC)",
+      "console": "PS5",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 8444,
+      "title": "Assassin's Creed: Mirage (Senza DLC)",
+      "console": "PS5",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 8445,
+      "title": "Assetto Corsa Competizione",
+      "console": "PS5",
+      "new_price": 22,
+      "old_price": 28.0,
+      "variation_pct": -21.43
+    },
+    {
+      "game_id": 8462,
+      "title": "Avatar: Frontiers of Pandora",
+      "console": "PS5",
+      "new_price": 15,
+      "old_price": 20.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 8471,
+      "title": "Battlefield 6 (Senza DLC)",
+      "console": "PS5",
+      "new_price": 25,
+      "old_price": 30.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 8472,
+      "title": "Beast of Reincarnation (Senza DLC)",
+      "console": "PS5",
+      "new_price": 52,
+      "old_price": 58.0,
+      "variation_pct": -10.34
+    },
+    {
+      "game_id": 8476,
+      "title": "Biomutant",
+      "console": "PS5",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 8477,
+      "title": "Black Myth Wukong",
+      "console": "PS5",
+      "new_price": 55,
+      "old_price": 60.0,
+      "variation_pct": -8.33
+    },
+    {
+      "game_id": 8481,
+      "title": "Bleach: Rebirth of Souls (Senza DLC)",
+      "console": "PS5",
+      "new_price": 40,
+      "old_price": 48.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 8483,
+      "title": "Blood of Dawnwalker, The",
+      "console": "PS5",
+      "new_price": 55,
+      "old_price": 60.0,
+      "variation_pct": -8.33
+    },
+    {
+      "game_id": 8487,
+      "title": "Borderlands 4 (Senza DLC)",
+      "console": "PS5",
+      "new_price": 30,
+      "old_price": 35.0,
+      "variation_pct": -14.29
+    },
+    {
+      "game_id": 8493,
+      "title": "Call of Duty: Black Ops 6 (Senza DLC)",
+      "console": "PS5",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 8494,
+      "title": "Call Of Duty: Black Ops 7",
+      "console": "PS5",
+      "new_price": 28,
+      "old_price": 32.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 8495,
+      "title": "Call of Duty: Black Ops Cold War (Senza DLC)",
+      "console": "PS5",
+      "new_price": 20,
+      "old_price": 25.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 8496,
+      "title": "Call of Duty: Modern Warfare 2 (2022)",
+      "console": "PS5",
+      "new_price": 20,
+      "old_price": 25.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 8497,
+      "title": "Call of Duty: Modern Warfare 4 (Senza DLC)",
+      "console": "PS5",
+      "new_price": 72,
+      "old_price": 78.0,
+      "variation_pct": -7.69
+    },
+    {
+      "game_id": 8498,
+      "title": "Call of Duty: Modern Warfare III",
+      "console": "PS5",
+      "new_price": 20,
+      "old_price": 25.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 8499,
+      "title": "Call of Duty: Vanguard (Senza DLC)",
+      "console": "PS5",
+      "new_price": 18,
+      "old_price": 20.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 8514,
+      "title": "City Bus Manager",
+      "console": "PS5",
+      "new_price": 10,
+      "old_price": 15.0,
+      "variation_pct": -33.33
+    },
+    {
+      "game_id": 8518,
+      "title": "Classified: France '44",
+      "console": "PS5",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 8522,
+      "title": "Commandos Origins",
+      "console": "PS5",
+      "new_price": 50,
+      "old_price": 55.0,
+      "variation_pct": -9.09
+    },
+    {
+      "game_id": 8526,
+      "title": "Control - Ultimate Edition",
+      "console": "PS5",
+      "new_price": 32,
+      "old_price": 35.0,
+      "variation_pct": -8.57
+    },
+    {
+      "game_id": 8532,
+      "title": "Crimson Desert (Senza DLC)",
+      "console": "PS5",
+      "new_price": 50,
+      "old_price": 58.0,
+      "variation_pct": -13.79
+    },
+    {
+      "game_id": 8537,
+      "title": "Cronos: The New Dawn",
+      "console": "PS5",
+      "new_price": 30,
+      "old_price": 35.0,
+      "variation_pct": -14.29
+    },
+    {
+      "game_id": 8547,
+      "title": "Cyberpunk 2077 (Base Game Only)",
+      "console": "PS5",
+      "new_price": 38,
+      "old_price": 40.0,
+      "variation_pct": -5.0
+    },
+    {
+      "game_id": 8550,
+      "title": "Dakar Desert Rally",
+      "console": "PS5",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 8551,
+      "title": "Dark Pictures Anthology, The: House of Ashes",
+      "console": "PS5",
+      "new_price": 20,
+      "old_price": 22.0,
+      "variation_pct": -9.09
+    },
+    {
+      "game_id": 8565,
+      "title": "Dead Space",
+      "console": "PS5",
+      "new_price": 18,
+      "old_price": 20.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 8566,
+      "title": "Death Stranding 2: On the Beach",
+      "console": "PS5",
+      "new_price": 35,
+      "old_price": 40.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 8573,
+      "title": "Demon Slayer Kimetsu No Yaiba: The Hinokami Chronicles",
+      "console": "PS5",
+      "new_price": 20,
+      "old_price": 25.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 8577,
+      "title": "Devil May Cry 5 Special Edition",
+      "console": "PS5",
+      "new_price": 22,
+      "old_price": 25.0,
+      "variation_pct": -12.0
+    },
+    {
+      "game_id": 8578,
+      "title": "Diablo IV (Senza DLC)",
+      "console": "PS5",
+      "new_price": 25,
+      "old_price": 28.0,
+      "variation_pct": -10.71
+    },
+    {
+      "game_id": 8593,
+      "title": "Doom: The Dark Ages (Senza DLC)",
+      "console": "PS5",
+      "new_price": 42,
+      "old_price": 40.0,
+      "variation_pct": 5.0
+    },
+    {
+      "game_id": 8594,
+      "title": "Double Dragon Gaiden: Rise Of The Dragons",
+      "console": "PS5",
+      "new_price": 22,
+      "old_price": 20.0,
+      "variation_pct": 10.0
+    },
+    {
+      "game_id": 8597,
+      "title": "Dragon Age: The Veilguard (Senza DLC)",
+      "console": "PS5",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 8598,
+      "title": "Dragon Ball Xenoverse 2",
+      "console": "PS5",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 8601,
+      "title": "Dragon Ball: Sparking! Zero",
+      "console": "PS5",
+      "new_price": 25,
+      "old_price": 30.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 8603,
+      "title": "Dragon Quest I & II HD-2D Remake",
+      "console": "PS5",
+      "new_price": 52,
+      "old_price": 58.0,
+      "variation_pct": -10.34
+    },
+    {
+      "game_id": 8605,
+      "title": "Dragon Quest VII Reimagined",
+      "console": "PS5",
+      "new_price": 42,
+      "old_price": 45.0,
+      "variation_pct": -6.67
+    },
+    {
+      "game_id": 8610,
+      "title": "Dune: Awakening",
+      "console": "PS5",
+      "new_price": 42,
+      "old_price": 45.0,
+      "variation_pct": -6.67
+    },
+    {
+      "game_id": 8613,
+      "title": "Dying Light 2: Stay Human (Senza DLC)",
+      "console": "PS5",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 8618,
+      "title": "EA Sports FC 25 (Senza DLC)",
+      "console": "PS5",
+      "new_price": 5,
+      "old_price": 8.0,
+      "variation_pct": -37.5
+    },
+    {
+      "game_id": 8619,
+      "title": "EA Sports FC 26",
+      "console": "PS5",
+      "new_price": 20,
+      "old_price": 25.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 8626,
+      "title": "Elden Ring (Senza DLC)",
+      "console": "PS5",
+      "new_price": 25,
+      "old_price": 30.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 8627,
+      "title": "Elden Ring: Nightreign (Senza DLC)",
+      "console": "PS5",
+      "new_price": 20,
+      "old_price": 22.0,
+      "variation_pct": -9.09
+    },
+    {
+      "game_id": 8640,
+      "title": "Evil Dead: The Game",
+      "console": "PS5",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 8659,
+      "title": "Far Cry 6",
+      "console": "PS5",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 8661,
+      "title": "Farming Simulator 25",
+      "console": "PS5",
+      "new_price": 38,
+      "old_price": 35.0,
+      "variation_pct": 8.57
+    },
+    {
+      "game_id": 8662,
+      "title": "Fast & Furious Arcade Edition",
+      "console": "PS5",
+      "new_price": 25,
+      "old_price": 30.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 13791,
+      "title": "Final Fantasy Resonance",
+      "console": "PS5",
+      "new_price": 50,
+      "old_price": 55.0,
+      "variation_pct": -9.09
+    },
+    {
+      "game_id": 8670,
+      "title": "Final Fantasy Tactics The Ivalice Chronicles",
+      "console": "PS5",
+      "new_price": 35,
+      "old_price": 40.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 8674,
+      "title": "Final Fantasy XVI",
+      "console": "PS5",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 8677,
+      "title": "First Berserker, The: Khazan",
+      "console": "PS5",
+      "new_price": 30,
+      "old_price": 35.0,
+      "variation_pct": -14.29
+    },
+    {
+      "game_id": 8705,
+      "title": "Gears of War: Reloaded",
+      "console": "PS5",
+      "new_price": 30,
+      "old_price": 32.0,
+      "variation_pct": -6.25
+    },
+    {
+      "game_id": 8707,
+      "title": "Ghost of Yotei",
+      "console": "PS5",
+      "new_price": 48,
+      "old_price": 52.0,
+      "variation_pct": -7.69
+    },
+    {
+      "game_id": 8725,
+      "title": "Grand Theft Auto V",
+      "console": "PS5",
+      "new_price": 22,
+      "old_price": 28.0,
+      "variation_pct": -21.43
+    },
+    {
+      "game_id": 8731,
+      "title": "Grid Legends",
+      "console": "PS5",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 8733,
+      "title": "Guardians of the Galaxy (Senza DLC)",
+      "console": "PS5",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 8737,
+      "title": "Halo: Campaign Evolved (Senza DLC)",
+      "console": "PS5",
+      "new_price": 50,
+      "old_price": 58.0,
+      "variation_pct": -13.79
+    },
+    {
+      "game_id": 8745,
+      "title": "Helldivers 2",
+      "console": "PS5",
+      "new_price": 18,
+      "old_price": 20.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 13812,
+      "title": "Hellraiser: Revival",
+      "console": "PS5",
+      "new_price": 38,
+      "old_price": 35.0,
+      "variation_pct": 8.57
+    },
+    {
+      "game_id": 8748,
+      "title": "High on Life",
+      "console": "PS5",
+      "new_price": 42,
+      "old_price": 45.0,
+      "variation_pct": -6.67
+    },
+    {
+      "game_id": 8752,
+      "title": "Hitman: World of Assassination",
+      "console": "PS5",
+      "new_price": 32,
+      "old_price": 35.0,
+      "variation_pct": -8.57
+    },
+    {
+      "game_id": 8753,
+      "title": "Hogwarts Legacy",
+      "console": "PS5",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 13822,
+      "title": "Hollow Knight",
+      "console": "PS5",
+      "new_price": 40,
+      "old_price": 38.0,
+      "variation_pct": 5.26
+    },
+    {
+      "game_id": 8754,
+      "title": "Horizon Forbidden West (Senza DLC)",
+      "console": "PS5",
+      "new_price": 20,
+      "old_price": 25.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 8757,
+      "title": "Hot Wheels - Infinite Rush",
+      "console": "PS5",
+      "new_price": 38,
+      "old_price": 40.0,
+      "variation_pct": -5.0
+    },
+    {
+      "game_id": 8758,
+      "title": "Hot Wheels Unleashed",
+      "console": "PS5",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 8760,
+      "title": "Hot Wheels: Unleashed Collection",
+      "console": "PS5",
+      "new_price": 35,
+      "old_price": 38.0,
+      "variation_pct": -7.89
+    },
+    {
+      "game_id": 8777,
+      "title": "Indiana Jones e L'Antico Cerchio (Senza DLC)",
+      "console": "PS5",
+      "new_price": 55,
+      "old_price": 58.0,
+      "variation_pct": -5.17
+    },
+    {
+      "game_id": 8793,
+      "title": "Jurassic World Evolution 2",
+      "console": "PS5",
+      "new_price": 25,
+      "old_price": 22.0,
+      "variation_pct": 13.64
+    },
+    {
+      "game_id": 8794,
+      "title": "Jurassic World Evolution 3",
+      "console": "PS5",
+      "new_price": 50,
+      "old_price": 55.0,
+      "variation_pct": -9.09
+    },
+    {
+      "game_id": 8796,
+      "title": "Just Dance 2022",
+      "console": "PS5",
+      "new_price": 6,
+      "old_price": 5.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 8798,
+      "title": "Kena: Bridge of Spirits",
+      "console": "PS5",
+      "new_price": 25,
+      "old_price": 28.0,
+      "variation_pct": -10.71
+    },
+    {
+      "game_id": 8803,
+      "title": "Klonoa Phantasy Reverie Series",
+      "console": "PS5",
+      "new_price": 20,
+      "old_price": 18.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 8810,
+      "title": "Last of Us Part II Remastered, The",
+      "console": "PS5",
+      "new_price": 32,
+      "old_price": 35.0,
+      "variation_pct": -8.57
+    },
+    {
+      "game_id": 8819,
+      "title": "Lego 2K Drive (Senza DLC)",
+      "console": "PS5",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 8820,
+      "title": "LEGO Batman: Leredita Del Cavaliere Oscuro",
+      "console": "PS5",
+      "new_price": 45,
+      "old_price": 50.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 8821,
+      "title": "LEGO Brawls",
+      "console": "PS5",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 8822,
+      "title": "Lego Harry Potter Collection",
+      "console": "PS5",
+      "new_price": 30,
+      "old_price": 35.0,
+      "variation_pct": -14.29
+    },
+    {
+      "game_id": 8823,
+      "title": "LEGO Horizon Adventures",
+      "console": "PS5",
+      "new_price": 20,
+      "old_price": 25.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 8824,
+      "title": "LEGO Star Wars: La Saga Degli Skywalker",
+      "console": "PS5",
+      "new_price": 20,
+      "old_price": 22.0,
+      "variation_pct": -9.09
+    },
+    {
+      "game_id": 8831,
+      "title": "Life is Strange: Double Exposure",
+      "console": "PS5",
+      "new_price": 25,
+      "old_price": 28.0,
+      "variation_pct": -10.71
+    },
+    {
+      "game_id": 8848,
+      "title": "Lost Soul Aside",
+      "console": "PS5",
+      "new_price": 22,
+      "old_price": 25.0,
+      "variation_pct": -12.0
+    },
+    {
+      "game_id": 8852,
+      "title": "Madden NFL 26",
+      "console": "PS5",
+      "new_price": 40,
+      "old_price": 42.0,
+      "variation_pct": -4.76
+    },
+    {
+      "game_id": 8855,
+      "title": "Mafia: The Old Country",
+      "console": "PS5",
+      "new_price": 25,
+      "old_price": 30.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 8867,
+      "title": "Metal Gear Solid Delta: Snake Eater (Senza DLC)",
+      "console": "PS5",
+      "new_price": 38,
+      "old_price": 42.0,
+      "variation_pct": -9.52
+    },
+    {
+      "game_id": 8868,
+      "title": "Metal Gear Solid: Master Collection Vol. 1",
+      "console": "PS5",
+      "new_price": 40,
+      "old_price": 42.0,
+      "variation_pct": -4.76
+    },
+    {
+      "game_id": 8889,
+      "title": "Monster Hunter Stories 3: Twisted Reflection",
+      "console": "PS5",
+      "new_price": 55,
+      "old_price": 60.0,
+      "variation_pct": -8.33
+    },
+    {
+      "game_id": 8890,
+      "title": "Monster Hunter Wilds",
+      "console": "PS5",
+      "new_price": 20,
+      "old_price": 22.0,
+      "variation_pct": -9.09
+    },
+    {
+      "game_id": 8894,
+      "title": "Mortal Kombat 1 (Senza DLC)",
+      "console": "PS5",
+      "new_price": 22,
+      "old_price": 25.0,
+      "variation_pct": -12.0
+    },
+    {
+      "game_id": 8896,
+      "title": "Mortal Kombat 11 (Senza Ultimate DLC)",
+      "console": "PS5",
+      "new_price": 20,
+      "old_price": 25.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 8900,
+      "title": "Mortal Shell: Enhanced Edition",
+      "console": "PS5",
+      "new_price": 28,
+      "old_price": 25.0,
+      "variation_pct": 12.0
+    },
+    {
+      "game_id": 8902,
+      "title": "MotoGP 2026",
+      "console": "PS5",
+      "new_price": 40,
+      "old_price": 50.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 8916,
+      "title": "Naruto X Boruto Ultimate Ninja Storm Connections",
+      "console": "PS5",
+      "new_price": 18,
+      "old_price": 22.0,
+      "variation_pct": -18.18
+    },
+    {
+      "game_id": 8926,
+      "title": "Need for Speed: Unbound",
+      "console": "PS5",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 8949,
+      "title": "Onimusha: Way of the Sword",
+      "console": "PS5",
+      "new_price": 70,
+      "old_price": 75.0,
+      "variation_pct": -6.67
+    },
+    {
+      "game_id": 8953,
+      "title": "Outer Worlds 2, The (Senza DLC)",
+      "console": "PS5",
+      "new_price": 35,
+      "old_price": 38.0,
+      "variation_pct": -7.89
+    },
+    {
+      "game_id": 8971,
+      "title": "Persona 3 Reload",
+      "console": "PS5",
+      "new_price": 30,
+      "old_price": 32.0,
+      "variation_pct": -6.25
+    },
+    {
+      "game_id": 8979,
+      "title": "Plague Tale, A: Innocence",
+      "console": "PS5",
+      "new_price": 18,
+      "old_price": 20.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 8980,
+      "title": "Plague Tale, A: Requiem",
+      "console": "PS5",
+      "new_price": 35,
+      "old_price": 32.0,
+      "variation_pct": 9.38
+    },
+    {
+      "game_id": 9001,
+      "title": "Quarry, The",
+      "console": "PS5",
+      "new_price": 22,
+      "old_price": 20.0,
+      "variation_pct": 10.0
+    },
+    {
+      "game_id": 9006,
+      "title": "Ratchet & Clank: Rift Apart",
+      "console": "PS5",
+      "new_price": 28,
+      "old_price": 32.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 9012,
+      "title": "Red Dead Redemption",
+      "console": "PS5",
+      "new_price": 35,
+      "old_price": 32.0,
+      "variation_pct": 9.38
+    },
+    {
+      "game_id": 9022,
+      "title": "Resident Evil 7: Biohazard - Gold Edition (No DLC)",
+      "console": "PS5",
+      "new_price": 35,
+      "old_price": 40.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 9023,
+      "title": "Resident Evil Requiem (Senza DLC)",
+      "console": "PS5",
+      "new_price": 48,
+      "old_price": 55.0,
+      "variation_pct": -12.73
+    },
+    {
+      "game_id": 9024,
+      "title": "Resident Evil: Village",
+      "console": "PS5",
+      "new_price": 15,
+      "old_price": 20.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 9029,
+      "title": "Reynatis: Deluxe Edition",
+      "console": "PS5",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 9033,
+      "title": "Ride 6",
+      "console": "PS5",
+      "new_price": 40,
+      "old_price": 48.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 9034,
+      "title": "Riders Republic (Senza DLC)",
+      "console": "PS5",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 9059,
+      "title": "Scorn (Senza DLC)",
+      "console": "PS5",
+      "new_price": 55,
+      "old_price": 50.0,
+      "variation_pct": 10.0
+    },
+    {
+      "game_id": 9060,
+      "title": "Screamer (Sin DLC)",
+      "console": "PS5",
+      "new_price": 35,
+      "old_price": 40.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 9065,
+      "title": "Shadow of the Ninja - Reborn",
+      "console": "PS5",
+      "new_price": 22,
+      "old_price": 20.0,
+      "variation_pct": 10.0
+    },
+    {
+      "game_id": 9069,
+      "title": "Shinobi: Art of Vengeance",
+      "console": "PS5",
+      "new_price": 30,
+      "old_price": 32.0,
+      "variation_pct": -6.25
+    },
+    {
+      "game_id": 9071,
+      "title": "Sid Meier's Civilization VII",
+      "console": "PS5",
+      "new_price": 32,
+      "old_price": 38.0,
+      "variation_pct": -15.79
+    },
+    {
+      "game_id": 9074,
+      "title": "Silent Hill F",
+      "console": "PS5",
+      "new_price": 40,
+      "old_price": 45.0,
+      "variation_pct": -11.11
+    },
+    {
+      "game_id": 9075,
+      "title": "Silent Hill: Townfall",
+      "console": "PS5",
+      "new_price": 38,
+      "old_price": 42.0,
+      "variation_pct": -9.52
+    },
+    {
+      "game_id": 9078,
+      "title": "Skull and Bones (Senza DLC)",
+      "console": "PS5",
+      "new_price": 6,
+      "old_price": 8.0,
+      "variation_pct": -25.0
+    },
+    {
+      "game_id": 9082,
+      "title": "Sniper Elite 5",
+      "console": "PS5",
+      "new_price": 25,
+      "old_price": 30.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 9084,
+      "title": "Sniper Ghost Warrior Contracts 2",
+      "console": "PS5",
+      "new_price": 22,
+      "old_price": 25.0,
+      "variation_pct": -12.0
+    },
+    {
+      "game_id": 9088,
+      "title": "Sonic Frontiers",
+      "console": "PS5",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 9099,
+      "title": "Spider-Man 2 (Senza DLC)",
+      "console": "PS5",
+      "new_price": 40,
+      "old_price": 50.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 9100,
+      "title": "Spider-Man: Miles Morales (Senza DLC)",
+      "console": "PS5",
+      "new_price": 20,
+      "old_price": 25.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 9104,
+      "title": "Split Fiction (Senza DLC)",
+      "console": "PS5",
+      "new_price": 40,
+      "old_price": 42.0,
+      "variation_pct": -4.76
+    },
+    {
+      "game_id": 9108,
+      "title": "Stalker 2: Heart of Chornobyl",
+      "console": "PS5",
+      "new_price": 45,
+      "old_price": 50.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 9115,
+      "title": "Star Wars Outlaws (Senza DLC)",
+      "console": "PS5",
+      "new_price": 18,
+      "old_price": 20.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 9117,
+      "title": "Star Wars: Galactic Racer (Senza DLC)",
+      "console": "PS5",
+      "new_price": 50,
+      "old_price": 58.0,
+      "variation_pct": -13.79
+    },
+    {
+      "game_id": 9119,
+      "title": "Starfield (Senza DLC)",
+      "console": "PS5",
+      "new_price": 35,
+      "old_price": 40.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 9122,
+      "title": "Stellar Blade (Senza DLC)",
+      "console": "PS5",
+      "new_price": 50,
+      "old_price": 55.0,
+      "variation_pct": -9.09
+    },
+    {
+      "game_id": 9123,
+      "title": "Still Wakes The Deep",
+      "console": "PS5",
+      "new_price": 22,
+      "old_price": 25.0,
+      "variation_pct": -12.0
+    },
+    {
+      "game_id": 9124,
+      "title": "Stranger of Paradise: Final Fantasy Origin",
+      "console": "PS5",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 9145,
+      "title": "Tales of Arise",
+      "console": "PS5",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 9161,
+      "title": "Test Drive: Unlimited Solar Crown",
+      "console": "PS5",
+      "new_price": 18,
+      "old_price": 20.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 9165,
+      "title": "Thymesia",
+      "console": "PS5",
+      "new_price": 22,
+      "old_price": 25.0,
+      "variation_pct": -12.0
+    },
+    {
+      "game_id": 9187,
+      "title": "Trails in the Sky 1st Chapter",
+      "console": "PS5",
+      "new_price": 45,
+      "old_price": 50.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 9207,
+      "title": "UFC 5",
+      "console": "PS5",
+      "new_price": 22,
+      "old_price": 25.0,
+      "variation_pct": -12.0
+    },
+    {
+      "game_id": 9208,
+      "title": "UFC 6",
+      "console": "PS5",
+      "new_price": 55,
+      "old_price": 60.0,
+      "variation_pct": -8.33
+    },
+    {
+      "game_id": 9209,
+      "title": "Ufo Robot Goldrake - Il Banchetto Dei Lupi",
+      "console": "PS5",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 9211,
+      "title": "Uncharted: Legacy of Thieves Collection",
+      "console": "PS5",
+      "new_price": 22,
+      "old_price": 25.0,
+      "variation_pct": -12.0
+    },
+    {
+      "game_id": 9216,
+      "title": "Until Dawn",
+      "console": "PS5",
+      "new_price": 30,
+      "old_price": 32.0,
+      "variation_pct": -6.25
+    },
+    {
+      "game_id": 9218,
+      "title": "Valor Mortis",
+      "console": "PS5",
+      "new_price": 40,
+      "old_price": 38.0,
+      "variation_pct": 5.26
+    },
+    {
+      "game_id": 9220,
+      "title": "Vampire: The Masquerade - Bloodlines 2",
+      "console": "PS5",
+      "new_price": 30,
+      "old_price": 35.0,
+      "variation_pct": -14.29
+    },
+    {
+      "game_id": 9224,
+      "title": "Walking Dead, The: Destinies",
+      "console": "PS5",
+      "new_price": 22,
+      "old_price": 25.0,
+      "variation_pct": -12.0
+    },
+    {
+      "game_id": 9230,
+      "title": "Warhammer 40k: Space Marine II (Senza DLC)",
+      "console": "PS5",
+      "new_price": 25,
+      "old_price": 38.0,
+      "variation_pct": -34.21
+    },
+    {
+      "game_id": 9244,
+      "title": "Winter Games 2023",
+      "console": "PS5",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 9245,
+      "title": "Witcher 3: Wild Hunt Complete Edition",
+      "console": "PS5",
+      "new_price": 40,
+      "old_price": 38.0,
+      "variation_pct": 5.26
+    },
+    {
+      "game_id": 9249,
+      "title": "Wolverine",
+      "console": "PS5",
+      "new_price": 55,
+      "old_price": 65.0,
+      "variation_pct": -15.38
+    },
+    {
+      "game_id": 9252,
+      "title": "WRC 10",
+      "console": "PS5",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 9261,
+      "title": "WWE 2K25 (Senza DLC)",
+      "console": "PS5",
+      "new_price": 28,
+      "old_price": 30.0,
+      "variation_pct": -6.67
+    },
+    {
+      "game_id": 9262,
+      "title": "WWE 2K26",
+      "console": "PS5",
+      "new_price": 40,
+      "old_price": 50.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 9266,
+      "title": "Yakuza Kiwami 3 & Dark Ties",
+      "console": "PS5",
+      "new_price": 40,
+      "old_price": 48.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 9274,
+      "title": "Ys VIII: Lacrimosa Of Dana",
+      "console": "PS5",
+      "new_price": 20,
+      "old_price": 18.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 12407,
+      "title": "30 in 1 Game Collection Vol. 2",
+      "console": "Switch",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 12408,
+      "title": "30 Sport Games in 1",
+      "console": "Switch",
+      "new_price": 30,
+      "old_price": 28.0,
+      "variation_pct": 7.14
+    },
+    {
+      "game_id": 12414,
+      "title": "AEW: Fight Forever",
+      "console": "Switch",
+      "new_price": 20,
+      "old_price": 25.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 12419,
+      "title": "Among Us Crewmate Edition",
+      "console": "Switch",
+      "new_price": 25,
+      "old_price": 30.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 12422,
+      "title": "Another Code: Recollection",
+      "console": "Switch",
+      "new_price": 25,
+      "old_price": 28.0,
+      "variation_pct": -10.71
+    },
+    {
+      "game_id": 12423,
+      "title": "AO Tennis 2",
+      "console": "Switch",
+      "new_price": 20,
+      "old_price": 22.0,
+      "variation_pct": -9.09
+    },
+    {
+      "game_id": 12425,
+      "title": "Aqua Moto Racing Utopia",
+      "console": "Switch",
+      "new_price": 5,
+      "old_price": 8.0,
+      "variation_pct": -37.5
+    },
+    {
+      "game_id": 12430,
+      "title": "Asterix & Obelix XXL - Romastered",
+      "console": "Switch",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 12435,
+      "title": "Atari 50: The Anniversary Celebration",
+      "console": "Switch",
+      "new_price": 22,
+      "old_price": 25.0,
+      "variation_pct": -12.0
+    },
+    {
+      "game_id": 12436,
+      "title": "Atari 50: The Anniversary Celebration - Expanded Edition",
+      "console": "Switch",
+      "new_price": 22,
+      "old_price": 25.0,
+      "variation_pct": -12.0
+    },
+    {
+      "game_id": 12439,
+      "title": "Barbie Dreamhouse Adventures",
+      "console": "Switch",
+      "new_price": 22,
+      "old_price": 18.0,
+      "variation_pct": 22.22
+    },
+    {
+      "game_id": 12451,
+      "title": "Bendy and the Ink Machine",
+      "console": "Switch",
+      "new_price": 28,
+      "old_price": 30.0,
+      "variation_pct": -6.67
+    },
+    {
+      "game_id": 12453,
+      "title": "Big Helmet",
+      "console": "Switch",
+      "new_price": 18,
+      "old_price": 20.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 12454,
+      "title": "Big Rumble Boxing - Creed Champions",
+      "console": "Switch",
+      "new_price": 28,
+      "old_price": 32.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 12458,
+      "title": "Blacksad: Under The Skin",
+      "console": "Switch",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 12461,
+      "title": "Bomb Rush Cyberfunk",
+      "console": "Switch",
+      "new_price": 30,
+      "old_price": 28.0,
+      "variation_pct": 7.14
+    },
+    {
+      "game_id": 12462,
+      "title": "Borderlands 1 Only (Senza DLC)",
+      "console": "Switch",
+      "new_price": 28,
+      "old_price": 30.0,
+      "variation_pct": -6.67
+    },
+    {
+      "game_id": 12470,
+      "title": "Burnout Paradise Remastered",
+      "console": "Switch",
+      "new_price": 25,
+      "old_price": 20.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 12473,
+      "title": "Captain Toad - Treasure Tracker",
+      "console": "Switch",
+      "new_price": 28,
+      "old_price": 32.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 12476,
+      "title": "Carnival Games",
+      "console": "Switch",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 12478,
+      "title": "Cartoon Network Battle Crashers",
+      "console": "Switch",
+      "new_price": 22,
+      "old_price": 25.0,
+      "variation_pct": -12.0
+    },
+    {
+      "game_id": 12482,
+      "title": "Chocobo GP",
+      "console": "Switch",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 12496,
+      "title": "Cult of the Lamb",
+      "console": "Switch",
+      "new_price": 30,
+      "old_price": 32.0,
+      "variation_pct": -6.25
+    },
+    {
+      "game_id": 12498,
+      "title": "Daemon X Machina",
+      "console": "Switch",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 12500,
+      "title": "Darksiders - Warmastered Edition",
+      "console": "Switch",
+      "new_price": 30,
+      "old_price": 32.0,
+      "variation_pct": -6.25
+    },
+    {
+      "game_id": 13194,
+      "title": "Dead Cells",
+      "console": "Switch",
+      "new_price": 22,
+      "old_price": 20.0,
+      "variation_pct": 10.0
+    },
+    {
+      "game_id": 12512,
+      "title": "DioField Chronicle, The",
+      "console": "Switch",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 12513,
+      "title": "Disaster Report 4: Summer Memories",
+      "console": "Switch",
+      "new_price": 25,
+      "old_price": 22.0,
+      "variation_pct": 13.64
+    },
+    {
+      "game_id": 12515,
+      "title": "Disney Epic Mickey: Rebrushed",
+      "console": "Switch",
+      "new_price": 30,
+      "old_price": 32.0,
+      "variation_pct": -6.25
+    },
+    {
+      "game_id": 12516,
+      "title": "Disney Illusion Island",
+      "console": "Switch",
+      "new_price": 20,
+      "old_price": 22.0,
+      "variation_pct": -9.09
+    },
+    {
+      "game_id": 13214,
+      "title": "Disney Tsum Tsum Festival",
+      "console": "Switch",
+      "new_price": 20,
+      "old_price": 18.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 12517,
+      "title": "Disney: Magical World 2 - Enchanted Edition",
+      "console": "Switch",
+      "new_price": 22,
+      "old_price": 20.0,
+      "variation_pct": 10.0
+    },
+    {
+      "game_id": 12531,
+      "title": "Dragon Quest Treasures",
+      "console": "Switch",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 12533,
+      "title": "Dragon Quest: Builders",
+      "console": "Switch",
+      "new_price": 18,
+      "old_price": 20.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 12534,
+      "title": "Dragons: L?Alba Dei Nuovi Cavalieri",
+      "console": "Switch",
+      "new_price": 18,
+      "old_price": 20.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 12539,
+      "title": "Dysmantle",
+      "console": "Switch",
+      "new_price": 20,
+      "old_price": 25.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 12550,
+      "title": "Evil Nun: The Broken Mask",
+      "console": "Switch",
+      "new_price": 25,
+      "old_price": 22.0,
+      "variation_pct": 13.64
+    },
+    {
+      "game_id": 12552,
+      "title": "Fae Farm",
+      "console": "Switch",
+      "new_price": 28,
+      "old_price": 30.0,
+      "variation_pct": -6.67
+    },
+    {
+      "game_id": 12554,
+      "title": "Famiglia Addams, La: Caos in Casa",
+      "console": "Switch",
+      "new_price": 22,
+      "old_price": 25.0,
+      "variation_pct": -12.0
+    },
+    {
+      "game_id": 12556,
+      "title": "Fantasy Friends",
+      "console": "Switch",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 12558,
+      "title": "Farming Simulator 17",
+      "console": "Switch",
+      "new_price": 22,
+      "old_price": 25.0,
+      "variation_pct": -12.0
+    },
+    {
+      "game_id": 12561,
+      "title": "Fashion Dreamer",
+      "console": "Switch",
+      "new_price": 20,
+      "old_price": 22.0,
+      "variation_pct": -9.09
+    },
+    {
+      "game_id": 12564,
+      "title": "FIA European Truck Racing Championship",
+      "console": "Switch",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 12565,
+      "title": "FIFA 18",
+      "console": "Switch",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 12575,
+      "title": "Final Fantasy XII The Zodiac Age",
+      "console": "Switch",
+      "new_price": 30,
+      "old_price": 35.0,
+      "variation_pct": -14.29
+    },
+    {
+      "game_id": 12576,
+      "title": "Fire Emblem Warriors",
+      "console": "Switch",
+      "new_price": 20,
+      "old_price": 22.0,
+      "variation_pct": -9.09
+    },
+    {
+      "game_id": 12582,
+      "title": "Five Nights At Freddy's: Core Collection",
+      "console": "Switch",
+      "new_price": 30,
+      "old_price": 32.0,
+      "variation_pct": -6.25
+    },
+    {
+      "game_id": 12585,
+      "title": "Fort Boyard",
+      "console": "Switch",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 12591,
+      "title": "Garfield Kart 2 - All You Can Drift",
+      "console": "Switch",
+      "new_price": 28,
+      "old_price": 32.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 12594,
+      "title": "Gear Club Unlimited 2",
+      "console": "Switch",
+      "new_price": 18,
+      "old_price": 20.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 12596,
+      "title": "Gerda: A Flame in Winter",
+      "console": "Switch",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 12600,
+      "title": "Giana Sisters: Twisted Dreams",
+      "console": "Switch",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 12603,
+      "title": "Goat Simulator: The Goaty",
+      "console": "Switch",
+      "new_price": 25,
+      "old_price": 22.0,
+      "variation_pct": 13.64
+    },
+    {
+      "game_id": 12615,
+      "title": "Has-Been Heroes",
+      "console": "Switch",
+      "new_price": 5,
+      "old_price": 8.0,
+      "variation_pct": -37.5
+    },
+    {
+      "game_id": 12618,
+      "title": "Hello Neighbor",
+      "console": "Switch",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 12620,
+      "title": "Hello Neighbor: Hide & Seek",
+      "console": "Switch",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 12621,
+      "title": "Hogwarts Legacy (Senza DLC)",
+      "console": "Switch",
+      "new_price": 28,
+      "old_price": 25.0,
+      "variation_pct": 12.0
+    },
+    {
+      "game_id": 12628,
+      "title": "House Of The Dead: Remake",
+      "console": "Switch",
+      "new_price": 28,
+      "old_price": 25.0,
+      "variation_pct": 12.0
+    },
+    {
+      "game_id": 12641,
+      "title": "Instant Sports Tennis",
+      "console": "Switch",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 12643,
+      "title": "Instant Sports: Summer Games",
+      "console": "Switch",
+      "new_price": 22,
+      "old_price": 20.0,
+      "variation_pct": 10.0
+    },
+    {
+      "game_id": 12648,
+      "title": "Jojo's Bizarre Adventure: All Star Battle",
+      "console": "Switch",
+      "new_price": 30,
+      "old_price": 28.0,
+      "variation_pct": 7.14
+    },
+    {
+      "game_id": 12688,
+      "title": "LEGO City Undercover",
+      "console": "Switch",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 12691,
+      "title": "LEGO Harry Potter Collection",
+      "console": "Switch",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 12692,
+      "title": "LEGO Horizon Adventures",
+      "console": "Switch",
+      "new_price": 22,
+      "old_price": 25.0,
+      "variation_pct": -12.0
+    },
+    {
+      "game_id": 12702,
+      "title": "Let's Sing 2019 (Solo Gioco)",
+      "console": "Switch",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 12703,
+      "title": "Let's Sing 2022 (Solo Gioco)",
+      "console": "Switch",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 12712,
+      "title": "Little Friends - Dogs and Cats",
+      "console": "Switch",
+      "new_price": 25,
+      "old_price": 22.0,
+      "variation_pct": 13.64
+    },
+    {
+      "game_id": 12719,
+      "title": "Looney Tunes: Wacky World of Sports",
+      "console": "Switch",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 12740,
+      "title": "Matchpoint - Tennis Championships",
+      "console": "Switch",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 12749,
+      "title": "Minecraft Dungeons: Hero Edition",
+      "console": "Switch",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 12750,
+      "title": "Minecraft Dungeons: Ultimate Edition",
+      "console": "Switch",
+      "new_price": 28,
+      "old_price": 32.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 12752,
+      "title": "Miraculous: Paris Under Siege",
+      "console": "Switch",
+      "new_price": 20,
+      "old_price": 18.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 12753,
+      "title": "Miraculous: Rise of the Sphinx",
+      "console": "Switch",
+      "new_price": 25,
+      "old_price": 30.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 13361,
+      "title": "Monster Hunter Rise: Sunbreak",
+      "console": "Switch",
+      "new_price": 30,
+      "old_price": 28.0,
+      "variation_pct": 7.14
+    },
+    {
+      "game_id": 12760,
+      "title": "Monster Jam Steel Titans 2",
+      "console": "Switch",
+      "new_price": 28,
+      "old_price": 30.0,
+      "variation_pct": -6.67
+    },
+    {
+      "game_id": 12762,
+      "title": "Mortal Kombat 11 (Senza DLC)",
+      "console": "Switch",
+      "new_price": 22,
+      "old_price": 20.0,
+      "variation_pct": 10.0
+    },
+    {
+      "game_id": 12765,
+      "title": "MotoGP 18",
+      "console": "Switch",
+      "new_price": 25,
+      "old_price": 22.0,
+      "variation_pct": 13.64
+    },
+    {
+      "game_id": 12769,
+      "title": "Mutant Year Zero: Road to Eden",
+      "console": "Switch",
+      "new_price": 20,
+      "old_price": 18.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 13369,
+      "title": "MXGP3: The Official Motocross Videogame",
+      "console": "Switch",
+      "new_price": 15,
+      "old_price": 12.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 12770,
+      "title": "My Hero One's Justice",
+      "console": "Switch",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 12771,
+      "title": "My Hero One's Justice 2",
+      "console": "Switch",
+      "new_price": 25,
+      "old_price": 22.0,
+      "variation_pct": 13.64
+    },
+    {
+      "game_id": 12772,
+      "title": "My Little Pony: Avventura a Maretime Bay",
+      "console": "Switch",
+      "new_price": 25,
+      "old_price": 28.0,
+      "variation_pct": -10.71
+    },
+    {
+      "game_id": 12775,
+      "title": "My Time At Portia",
+      "console": "Switch",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 13375,
+      "title": "Namco Museum Arcade Pac",
+      "console": "Switch",
+      "new_price": 28,
+      "old_price": 25.0,
+      "variation_pct": 12.0
+    },
+    {
+      "game_id": 12790,
+      "title": "NBA 2K19",
+      "console": "Switch",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 12791,
+      "title": "NBA 2K20 (Senza DLC)",
+      "console": "Switch",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 12792,
+      "title": "NBA 2K21",
+      "console": "Switch",
+      "new_price": 5,
+      "old_price": 8.0,
+      "variation_pct": -37.5
+    },
+    {
+      "game_id": 12799,
+      "title": "Need for Speed: Hot Pursuit Remastered",
+      "console": "Switch",
+      "new_price": 20,
+      "old_price": 18.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 12804,
+      "title": "New Super Lucky's Tale",
+      "console": "Switch",
+      "new_price": 22,
+      "old_price": 20.0,
+      "variation_pct": 10.0
+    },
+    {
+      "game_id": 12808,
+      "title": "Nickelodeon Kart Racers 2: Grand Prix",
+      "console": "Switch",
+      "new_price": 28,
+      "old_price": 30.0,
+      "variation_pct": -6.67
+    },
+    {
+      "game_id": 12820,
+      "title": "Oddworld Collection",
+      "console": "Switch",
+      "new_price": 28,
+      "old_price": 25.0,
+      "variation_pct": 12.0
+    },
+    {
+      "game_id": 12831,
+      "title": "Outward Definitive Edition",
+      "console": "Switch",
+      "new_price": 20,
+      "old_price": 22.0,
+      "variation_pct": -9.09
+    },
+    {
+      "game_id": 13406,
+      "title": "Overcooked 2",
+      "console": "Switch",
+      "new_price": 20,
+      "old_price": 18.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 12833,
+      "title": "Pac-Man World Re-Pac",
+      "console": "Switch",
+      "new_price": 30,
+      "old_price": 32.0,
+      "variation_pct": -6.25
+    },
+    {
+      "game_id": 13415,
+      "title": "Paw Patrol World: La Patrulla Canina",
+      "console": "Switch",
+      "new_price": 30,
+      "old_price": 28.0,
+      "variation_pct": 7.14
+    },
+    {
+      "game_id": 12838,
+      "title": "Paw Patrol: Al Lavoro",
+      "console": "Switch",
+      "new_price": 20,
+      "old_price": 22.0,
+      "variation_pct": -9.09
+    },
+    {
+      "game_id": 13416,
+      "title": "Paw Patrol: Gran Premio",
+      "console": "Switch",
+      "new_price": 22,
+      "old_price": 20.0,
+      "variation_pct": 10.0
+    },
+    {
+      "game_id": 12844,
+      "title": "Persona 5 Tactica (Senza DLC)",
+      "console": "Switch",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 12851,
+      "title": "Planescape Torment and Icewind Dale",
+      "console": "Switch",
+      "new_price": 25,
+      "old_price": 22.0,
+      "variation_pct": 13.64
+    },
+    {
+      "game_id": 12870,
+      "title": "Princess Guide, The",
+      "console": "Switch",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 12873,
+      "title": "Prodeus",
+      "console": "Switch",
+      "new_price": 25,
+      "old_price": 22.0,
+      "variation_pct": 13.64
+    },
+    {
+      "game_id": 12875,
+      "title": "Puffi 2 Prigioniero Della Pietra Verde",
+      "console": "Switch",
+      "new_price": 18,
+      "old_price": 22.0,
+      "variation_pct": -18.18
+    },
+    {
+      "game_id": 12877,
+      "title": "Puyo Puyo Tetris",
+      "console": "Switch",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 12887,
+      "title": "Remnant: From the Ashes (Senza DLC)",
+      "console": "Switch",
+      "new_price": 30,
+      "old_price": 28.0,
+      "variation_pct": 7.14
+    },
+    {
+      "game_id": 12889,
+      "title": "Retro Realms: Halloween & Ash vs Evil Dead",
+      "console": "Switch",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 12892,
+      "title": "RiMS Racing",
+      "console": "Switch",
+      "new_price": 22,
+      "old_price": 20.0,
+      "variation_pct": 10.0
+    },
+    {
+      "game_id": 12897,
+      "title": "Rocket League",
+      "console": "Switch",
+      "new_price": 20,
+      "old_price": 15.0,
+      "variation_pct": 33.33
+    },
+    {
+      "game_id": 12900,
+      "title": "Romancing SaGa 2: Revenge Of The Seven",
+      "console": "Switch",
+      "new_price": 25,
+      "old_price": 30.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 12903,
+      "title": "Rugrats Adventures in Gameland",
+      "console": "Switch",
+      "new_price": 20,
+      "old_price": 25.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 12905,
+      "title": "Rune Factory 5",
+      "console": "Switch",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 12908,
+      "title": "Saints Row The Third: The Full Package",
+      "console": "Switch",
+      "new_price": 18,
+      "old_price": 20.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 12910,
+      "title": "Samurai Shodown",
+      "console": "Switch",
+      "new_price": 20,
+      "old_price": 18.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 12912,
+      "title": "Sea of Solitude - Director's Cut",
+      "console": "Switch",
+      "new_price": 18,
+      "old_price": 15.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 13469,
+      "title": "Sifu",
+      "console": "Switch",
+      "new_price": 28,
+      "old_price": 25.0,
+      "variation_pct": 12.0
+    },
+    {
+      "game_id": 12931,
+      "title": "Snipperclips Plus: Diamoci Un Taglio!",
+      "console": "Switch",
+      "new_price": 15,
+      "old_price": 18.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 12932,
+      "title": "SNK Heroines Tag Team Frenzy",
+      "console": "Switch",
+      "new_price": 12,
+      "old_price": 10.0,
+      "variation_pct": 20.0
+    },
+    {
+      "game_id": 12937,
+      "title": "Sonic Frontiers",
+      "console": "Switch",
+      "new_price": 18,
+      "old_price": 20.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 12942,
+      "title": "Sonic x Shadow Generations",
+      "console": "Switch",
+      "new_price": 22,
+      "old_price": 20.0,
+      "variation_pct": 10.0
+    },
+    {
+      "game_id": 12944,
+      "title": "South Park: Snow Day",
+      "console": "Switch",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 12948,
+      "title": "Spirit of the Island: Paradise Edition",
+      "console": "Switch",
+      "new_price": 18,
+      "old_price": 20.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 12950,
+      "title": "Splatoon 3",
+      "console": "Switch",
+      "new_price": 28,
+      "old_price": 25.0,
+      "variation_pct": 12.0
+    },
+    {
+      "game_id": 12952,
+      "title": "Spongebob Squarepants: The Cosmic Shake",
+      "console": "Switch",
+      "new_price": 20,
+      "old_price": 18.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 12954,
+      "title": "Sports Party",
+      "console": "Switch",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 13500,
+      "title": "Stubbs the Zombie in Rebel Without a Pulse",
+      "console": "Switch",
+      "new_price": 20,
+      "old_price": 18.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 12969,
+      "title": "Super Bomberman R",
+      "console": "Switch",
+      "new_price": 25,
+      "old_price": 28.0,
+      "variation_pct": -10.71
+    },
+    {
+      "game_id": 12980,
+      "title": "Super Monkey Ball: Banana Rumble",
+      "console": "Switch",
+      "new_price": 22,
+      "old_price": 25.0,
+      "variation_pct": -12.0
+    },
+    {
+      "game_id": 12982,
+      "title": "Super Putty Squad",
+      "console": "Switch",
+      "new_price": 22,
+      "old_price": 25.0,
+      "variation_pct": -12.0
+    },
+    {
+      "game_id": 12984,
+      "title": "Surviving the Aftermath",
+      "console": "Switch",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 12985,
+      "title": "Survivor",
+      "console": "Switch",
+      "new_price": 22,
+      "old_price": 25.0,
+      "variation_pct": -12.0
+    },
+    {
+      "game_id": 12986,
+      "title": "Sword Art Online - Alicization Lycoris",
+      "console": "Switch",
+      "new_price": 20,
+      "old_price": 18.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 12988,
+      "title": "Sword Art Online: Hollow Realisation Deluxe Edition",
+      "console": "Switch",
+      "new_price": 25,
+      "old_price": 22.0,
+      "variation_pct": 13.64
+    },
+    {
+      "game_id": 13005,
+      "title": "Tetris 99 (No Subscription Code)",
+      "console": "Switch",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 13020,
+      "title": "Trials of Mana",
+      "console": "Switch",
+      "new_price": 28,
+      "old_price": 25.0,
+      "variation_pct": 12.0
+    },
+    {
+      "game_id": 13021,
+      "title": "Trials Rising (Senza DLC)",
+      "console": "Switch",
+      "new_price": 12,
+      "old_price": 15.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 13031,
+      "title": "Two Point Campus (Senza DLC)",
+      "console": "Switch",
+      "new_price": 10,
+      "old_price": 8.0,
+      "variation_pct": 25.0
+    },
+    {
+      "game_id": 13032,
+      "title": "Two Point Hospital",
+      "console": "Switch",
+      "new_price": 25,
+      "old_price": 28.0,
+      "variation_pct": -10.71
+    },
+    {
+      "game_id": 13551,
+      "title": "Unravel 2",
+      "console": "Switch",
+      "new_price": 25,
+      "old_price": 22.0,
+      "variation_pct": 13.64
+    },
+    {
+      "game_id": 13039,
+      "title": "Vampyr",
+      "console": "Switch",
+      "new_price": 20,
+      "old_price": 18.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 13043,
+      "title": "WarioWare: Move it",
+      "console": "Switch",
+      "new_price": 30,
+      "old_price": 32.0,
+      "variation_pct": -6.25
+    },
+    {
+      "game_id": 13051,
+      "title": "World of Goo 2",
+      "console": "Switch",
+      "new_price": 10,
+      "old_price": 12.0,
+      "variation_pct": -16.67
+    },
+    {
+      "game_id": 13055,
+      "title": "WRC 8",
+      "console": "Switch",
+      "new_price": 25,
+      "old_price": 28.0,
+      "variation_pct": -10.71
+    },
+    {
+      "game_id": 13065,
+      "title": "Xenon Racer",
+      "console": "Switch",
+      "new_price": 18,
+      "old_price": 20.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 13068,
+      "title": "Yonder: The Cloud Catcher Chronicles",
+      "console": "Switch",
+      "new_price": 25,
+      "old_price": 28.0,
+      "variation_pct": -10.71
+    },
+    {
+      "game_id": 13074,
+      "title": "Yu-Gi-Oh! Legacy of The Duelist Link Evolution",
+      "console": "Switch",
+      "new_price": 25,
+      "old_price": 28.0,
+      "variation_pct": -10.71
+    },
+    {
+      "game_id": 13075,
+      "title": "Zorro The Chronicles",
+      "console": "Switch",
+      "new_price": 8,
+      "old_price": 10.0,
+      "variation_pct": -20.0
+    },
+    {
+      "game_id": 13076,
+      "title": "Zumba Burn It Up",
+      "console": "Switch",
+      "new_price": 22,
+      "old_price": 25.0,
+      "variation_pct": -12.0
+    },
+    {
+      "game_id": 13077,
+      "title": "13 Sentinels - Aegis Rim",
+      "console": "Switch",
+      "new_price": 40,
+      "old_price": 35.0,
+      "variation_pct": 14.29
+    },
+    {
+      "game_id": 12412,
+      "title": "Ace Combat 7: Skies Unknown (Senza DLC)",
+      "console": "Switch",
+      "new_price": 35,
+      "old_price": 38.0,
+      "variation_pct": -7.89
+    },
+    {
+      "game_id": 12429,
+      "title": "Assassin's Creed: The Ezio Collection",
+      "console": "Switch",
+      "new_price": 38,
+      "old_price": 35.0,
+      "variation_pct": 8.57
+    },
+    {
+      "game_id": 13116,
+      "title": "Avatar The Last Airbender: Quest For Balance",
+      "console": "Switch",
+      "new_price": 32,
+      "old_price": 30.0,
+      "variation_pct": 6.67
+    },
+    {
+      "game_id": 12445,
+      "title": "Bayonetta 2 (Senza DLC)",
+      "console": "Switch",
+      "new_price": 42,
+      "old_price": 40.0,
+      "variation_pct": 5.0
+    },
+    {
+      "game_id": 12457,
+      "title": "Bioshock: The Collection",
+      "console": "Switch",
+      "new_price": 38,
+      "old_price": 35.0,
+      "variation_pct": 8.57
+    },
+    {
+      "game_id": 12487,
+      "title": "Colors Live + Sonar Pen",
+      "console": "Switch",
+      "new_price": 35,
+      "old_price": 40.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 12529,
+      "title": "Dragon Quest I & II HD-2D Remake",
+      "console": "Switch",
+      "new_price": 50,
+      "old_price": 55.0,
+      "variation_pct": -9.09
+    },
+    {
+      "game_id": 12538,
+      "title": "Dying Light Platinum Edition",
+      "console": "Switch",
+      "new_price": 45,
+      "old_price": 40.0,
+      "variation_pct": 12.5
+    },
+    {
+      "game_id": 12546,
+      "title": "Emio – L'uomo che sorride Famicom Detective Club",
+      "console": "Switch",
+      "new_price": 40,
+      "old_price": 45.0,
+      "variation_pct": -11.11
+    },
+    {
+      "game_id": 12577,
+      "title": "Fire Emblem Warriors: Three Hopes",
+      "console": "Switch",
+      "new_price": 32,
+      "old_price": 35.0,
+      "variation_pct": -8.57
+    },
+    {
+      "game_id": 12578,
+      "title": "Fire Emblem: Three Houses",
+      "console": "Switch",
+      "new_price": 60,
+      "old_price": 65.0,
+      "variation_pct": -7.69
+    },
+    {
+      "game_id": 13272,
+      "title": "Grand Mountain Adventure: Wonderlands",
+      "console": "Switch",
+      "new_price": 32,
+      "old_price": 35.0,
+      "variation_pct": -8.57
+    },
+    {
+      "game_id": 12624,
+      "title": "Hot Wheels Let's Race: Ultimate Speed",
+      "console": "Switch",
+      "new_price": 35,
+      "old_price": 40.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 12632,
+      "title": "Hyrule Warriors: Definitive Edition",
+      "console": "Switch",
+      "new_price": 55,
+      "old_price": 50.0,
+      "variation_pct": 10.0
+    },
+    {
+      "game_id": 12679,
+      "title": "Legend of Nayuta, The: Boundless Trails",
+      "console": "Switch",
+      "new_price": 40,
+      "old_price": 38.0,
+      "variation_pct": 5.26
+    },
+    {
+      "game_id": 12680,
+      "title": "Legend of Zelda: Breath of the Wild",
+      "console": "Switch",
+      "new_price": 45,
+      "old_price": 42.0,
+      "variation_pct": 7.14
+    },
+    {
+      "game_id": 12681,
+      "title": "Legend of Zelda: Echoes of Wisdom",
+      "console": "Switch",
+      "new_price": 40,
+      "old_price": 38.0,
+      "variation_pct": 5.26
+    },
+    {
+      "game_id": 12682,
+      "title": "Legend of Zelda: Link's Awakening",
+      "console": "Switch",
+      "new_price": 45,
+      "old_price": 42.0,
+      "variation_pct": 7.14
+    },
+    {
+      "game_id": 13328,
+      "title": "Legend of Zelda: Link's Awakening Limited Ed. w/Artbook & Steelbook",
+      "console": "Switch",
+      "new_price": 95,
+      "old_price": 90.0,
+      "variation_pct": 5.56
+    },
+    {
+      "game_id": 12683,
+      "title": "Legend of Zelda: Skyward Sword HD",
+      "console": "Switch",
+      "new_price": 55,
+      "old_price": 52.0,
+      "variation_pct": 5.77
+    },
+    {
+      "game_id": 12684,
+      "title": "Legend of Zelda: Tears of the Kingdom",
+      "console": "Switch",
+      "new_price": 50,
+      "old_price": 45.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 12710,
+      "title": "Life is Strange: Double Exposure",
+      "console": "Switch",
+      "new_price": 38,
+      "old_price": 42.0,
+      "variation_pct": -9.52
+    },
+    {
+      "game_id": 12722,
+      "title": "Luigi's Mansion 3",
+      "console": "Switch",
+      "new_price": 38,
+      "old_price": 35.0,
+      "variation_pct": 8.57
+    },
+    {
+      "game_id": 12723,
+      "title": "Lunar Remastered Collection",
+      "console": "Switch",
+      "new_price": 50,
+      "old_price": 45.0,
+      "variation_pct": 11.11
+    },
+    {
+      "game_id": 12738,
+      "title": "Marvel Ultimate Alliance 3: The Black Order",
+      "console": "Switch",
+      "new_price": 40,
+      "old_price": 38.0,
+      "variation_pct": 5.26
+    },
+    {
+      "game_id": 12744,
+      "title": "Metroid Dread",
+      "console": "Switch",
+      "new_price": 45,
+      "old_price": 42.0,
+      "variation_pct": 7.14
+    },
+    {
+      "game_id": 12745,
+      "title": "Metroid Prime 4 Beyond",
+      "console": "Switch",
+      "new_price": 35,
+      "old_price": 40.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 12805,
+      "title": "New Super Mario Bros. U Deluxe",
+      "console": "Switch",
+      "new_price": 38,
+      "old_price": 35.0,
+      "variation_pct": 8.57
+    },
+    {
+      "game_id": 13386,
+      "title": "Ni No Kuni: La Minaccia Della Strega Cinerea",
+      "console": "Switch",
+      "new_price": 35,
+      "old_price": 32.0,
+      "variation_pct": 9.38
+    },
+    {
+      "game_id": 12810,
+      "title": "Nier Automata: The End of YoRHa Edition",
+      "console": "Switch",
+      "new_price": 40,
+      "old_price": 45.0,
+      "variation_pct": -11.11
+    },
+    {
+      "game_id": 12811,
+      "title": "Nights of Azure 2",
+      "console": "Switch",
+      "new_price": 32,
+      "old_price": 35.0,
+      "variation_pct": -8.57
+    },
+    {
+      "game_id": 12818,
+      "title": "Octopath Traveler II",
+      "console": "Switch",
+      "new_price": 32,
+      "old_price": 35.0,
+      "variation_pct": -8.57
+    },
+    {
+      "game_id": 12819,
+      "title": "Octopath Traveller",
+      "console": "Switch",
+      "new_price": 35,
+      "old_price": 40.0,
+      "variation_pct": -12.5
+    },
+    {
+      "game_id": 12824,
+      "title": "One Piece Pirate Warriors 4",
+      "console": "Switch",
+      "new_price": 40,
+      "old_price": 38.0,
+      "variation_pct": 5.26
+    },
+    {
+      "game_id": 12826,
+      "title": "One Piece: Unlimited World Red Deluxe Edition",
+      "console": "Switch",
+      "new_price": 35,
+      "old_price": 30.0,
+      "variation_pct": 16.67
+    },
+    {
+      "game_id": 12846,
+      "title": "Pikmin 3 Deluxe",
+      "console": "Switch",
+      "new_price": 45,
+      "old_price": 42.0,
+      "variation_pct": 7.14
+    },
+    {
+      "game_id": 12858,
+      "title": "Pokemon Scarlatto",
+      "console": "Switch",
+      "new_price": 35,
+      "old_price": 30.0,
+      "variation_pct": 16.67
+    },
+    {
+      "game_id": 12859,
+      "title": "Pokemon Scudo",
+      "console": "Switch",
+      "new_price": 35,
+      "old_price": 32.0,
+      "variation_pct": 9.38
+    },
+    {
+      "game_id": 12864,
+      "title": "Pokemon: Let's Go, Pikachu!",
+      "console": "Switch",
+      "new_price": 40,
+      "old_price": 35.0,
+      "variation_pct": 14.29
+    },
+    {
+      "game_id": 12876,
+      "title": "Puffi Missione Vilfoglia, I",
+      "console": "Switch",
+      "new_price": 32,
+      "old_price": 35.0,
+      "variation_pct": -8.57
+    },
+    {
+      "game_id": 12885,
+      "title": "Red Dead Redemption",
+      "console": "Switch",
+      "new_price": 45,
+      "old_price": 42.0,
+      "variation_pct": 7.14
+    },
+    {
+      "game_id": 12895,
+      "title": "Road Redemption",
+      "console": "Switch",
+      "new_price": 35,
+      "old_price": 32.0,
+      "variation_pct": 9.38
+    },
+    {
+      "game_id": 12958,
+      "title": "Star Wars Heritage Pack (Senza DLC)",
+      "console": "Switch",
+      "new_price": 35,
+      "old_price": 38.0,
+      "variation_pct": -7.89
+    },
+    {
+      "game_id": 12964,
+      "title": "Stray",
+      "console": "Switch",
+      "new_price": 40,
+      "old_price": 38.0,
+      "variation_pct": 5.26
+    },
+    {
+      "game_id": 12968,
+      "title": "Subnautica + Subnautica: Below Zero",
+      "console": "Switch",
+      "new_price": 45,
+      "old_price": 42.0,
+      "variation_pct": 7.14
+    },
+    {
+      "game_id": 12983,
+      "title": "Super Smash Bros. Ultimate",
+      "console": "Switch",
+      "new_price": 42,
+      "old_price": 40.0,
+      "variation_pct": 5.0
+    },
+    {
+      "game_id": 12999,
+      "title": "Teenage Mutant Ninja Turtles The Cowabunga Collection",
+      "console": "Switch",
+      "new_price": 35,
+      "old_price": 30.0,
+      "variation_pct": 16.67
+    },
+    {
+      "game_id": 13531,
+      "title": "Tokyo Mirage Sessions FE Encore",
+      "console": "Switch",
+      "new_price": 40,
+      "old_price": 38.0,
+      "variation_pct": 5.26
+    },
+    {
+      "game_id": 13048,
+      "title": "Witcher 3: Wild Hunt",
+      "console": "Switch",
+      "new_price": 45,
+      "old_price": 50.0,
+      "variation_pct": -10.0
+    },
+    {
+      "game_id": 13050,
+      "title": "Wonder Boy Collection",
+      "console": "Switch",
+      "new_price": 35,
+      "old_price": 32.0,
+      "variation_pct": 9.38
+    },
+    {
+      "game_id": 13063,
+      "title": "Xenoblade Chronicles X: Definitive Edition",
+      "console": "Switch",
+      "new_price": 38,
+      "old_price": 42.0,
+      "variation_pct": -9.52
+    }
+  ],
   "availability_changes": [
     {
       "game_id": 2699,
