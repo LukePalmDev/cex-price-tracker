@@ -1,18 +1,49 @@
 {
   "metadata": {
-    "generated_at": "2026-12-16T10:54:57.686939",
+    "generated_at": "2026-12-16T16:52:57.865367",
     "date": "2026-12-16",
-    "duration_sec": 120.7,
-    "total_scraped": 55400
+    "duration_sec": 186.6,
+    "total_scraped": 69255
   },
   "summary": {
-    "new_games": 0,
+    "new_games": 5,
     "price_changes": 355,
-    "availability_changes": 25,
-    "unchanged": 55020,
+    "availability_changes": 97,
+    "unchanged": 68798,
     "errors": 0
   },
-  "new_games": [],
+  "new_games": [
+    {
+      "game_id": 13854,
+      "title": "Rayman Legends Retold (No DLC)",
+      "console": "PS5",
+      "price": 38
+    },
+    {
+      "game_id": 13855,
+      "title": "Animal Crossing",
+      "console": "GameCube",
+      "price": 65
+    },
+    {
+      "game_id": 13856,
+      "title": "Gli Incredibili: L'Ascesa del Minatore",
+      "console": "GameCube",
+      "price": 12
+    },
+    {
+      "game_id": 13857,
+      "title": "Teenage Mutant Ninja Turtles",
+      "console": "GameCube",
+      "price": 25
+    },
+    {
+      "game_id": 13858,
+      "title": "Vexx",
+      "console": "GameCube",
+      "price": 15
+    }
+  ],
   "price_changes": [
     {
       "game_id": 8399,
@@ -3030,6 +3061,510 @@
       "console": "Switch",
       "new_status": "Disponibile",
       "old_status": "Esaurito"
+    },
+    {
+      "game_id": 12,
+      "title": "Amped",
+      "console": "Xbox",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 155,
+      "title": "Far Cry Instincts",
+      "console": "Xbox",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 217,
+      "title": "Hitman 2",
+      "console": "Xbox",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 279,
+      "title": "Mechassault",
+      "console": "Xbox",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 546,
+      "title": "True Crime - New York City",
+      "console": "Xbox",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 560,
+      "title": "Urbz Sims In The City",
+      "console": "Xbox",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 650,
+      "title": "Blitz: The League",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1559,
+      "title": "Grand Slam Tennis 2",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1393,
+      "title": "Arcana Heart 3",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1428,
+      "title": "Bladestorm La Guerra Dei Cent'anni",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1705,
+      "title": "Rayman Legends",
+      "console": "Xbox 360",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 1905,
+      "title": "Ben 10",
+      "console": "Xbox One",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 2414,
+      "title": "Sine Mora Ex",
+      "console": "Xbox One",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 3023,
+      "title": "Bloody Roar 4",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 3330,
+      "title": "Guitar Hero",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 3663,
+      "title": "Resident Evil: Code Veronica X",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 5314,
+      "title": "Mini Ninjas",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 5365,
+      "title": "NBA 2K18",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 5514,
+      "title": "Singstar A Tutto Pop",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 5984,
+      "title": "Prince of Persia Trilogy",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6137,
+      "title": "Alien Syndrome",
+      "console": "PSP",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6314,
+      "title": "Guilty Gear Judgment",
+      "console": "PSP",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6351,
+      "title": "Key of Heaven",
+      "console": "PSP",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 7073,
+      "title": "Gigantosaurus: Il Gioco",
+      "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 7868,
+      "title": "Death Stranding Collector's Edition w/ BB Pod, Key Ring, Case, Steelbook",
+      "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 7913,
+      "title": "EA Sports FC 27",
+      "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 8086,
+      "title": "Mutant Year Zero: Road to Eden",
+      "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 7362,
+      "title": "Ni No Kuni: La Minaccia della Strega Cinerea Remastered",
+      "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 8476,
+      "title": "Biomutant",
+      "console": "PS5",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 8730,
+      "title": "Greyhill Incident",
+      "console": "PS5",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 9281,
+      "title": "1080° Avalanche",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9285,
+      "title": "Animal Crossing (Without Memory)",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9297,
+      "title": "Bloody Roar Primal Fury",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9299,
+      "title": "Bomberman Generation",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9307,
+      "title": "Chicken Little",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9321,
+      "title": "Disney party",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9324,
+      "title": "Disney: Chi è pk?",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9339,
+      "title": "F-Zero GX",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9350,
+      "title": "Final Fantasy Crystal Chronicles",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9373,
+      "title": "International Superstar Soccer 2",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9391,
+      "title": "Luigi's Mansion w/Manual",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9394,
+      "title": "Magical Mirror Starring Mickey Mouse",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9407,
+      "title": "Medal Of Honor: Rising Sun",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9409,
+      "title": "Metroid Prime",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9410,
+      "title": "Metroid Prime 2: Echoes w/Manual",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9431,
+      "title": "Odama (with Microphone), + Manual",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9436,
+      "title": "Pikmin 2",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9437,
+      "title": "Pikmin w/Manual",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9462,
+      "title": "Scooby-Doo Night of 100 Frights",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9474,
+      "title": "Sonic Adventure 2 Battle",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9475,
+      "title": "Sonic Adventure DX - Director's Cut",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9478,
+      "title": "Soul Calibur II/2",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9481,
+      "title": "Spider-Man 2",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9482,
+      "title": "Spiderman",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9489,
+      "title": "Spyro - Enter The Dragonfly",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9492,
+      "title": "STAR WARS Bounty Hunter",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9494,
+      "title": "Star Wars Rebel Strike",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9509,
+      "title": "Timesplitters 2",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9512,
+      "title": "Tom clancy's splinter cell",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9520,
+      "title": "Turok evolution",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9521,
+      "title": "Ty La Tigre Della Tasmania",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9530,
+      "title": "Viewtiful Joe w/Manual",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9534,
+      "title": "Wave Race Bluestorm",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9537,
+      "title": "WWE Day of Reckoning",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9987,
+      "title": "Nerf N-Strike (Only Game)",
+      "console": "Wii",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 10621,
+      "title": "Disney Epic Mickey 2",
+      "console": "Wii U",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 10695,
+      "title": "Planes: Missione Antincendio",
+      "console": "Wii U",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11182,
+      "title": "Prova Del Cuoco, La",
+      "console": "DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 12144,
+      "title": "Hyrule Warriors Legends",
+      "console": "3DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 12781,
+      "title": "My Universe: Puppies & Kittens",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13594,
+      "title": "Zombie Army Trilogy",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13189,
+      "title": "Dave the Diver: Anniversary Edition (Senza DLC)",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
     }
   ],
   "errors": []
