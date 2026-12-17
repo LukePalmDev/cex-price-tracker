@@ -1,15 +1,15 @@
 {
   "metadata": {
-    "generated_at": "2026-12-17T12:37:26.708047",
+    "generated_at": "2026-12-17T17:39:03.058932",
     "date": "2026-12-17",
-    "duration_sec": 128.0,
-    "total_scraped": 27710
+    "duration_sec": 122.7,
+    "total_scraped": 41565
   },
   "summary": {
     "new_games": 0,
     "price_changes": 65,
-    "availability_changes": 23,
-    "unchanged": 27622,
+    "availability_changes": 53,
+    "unchanged": 41447,
     "errors": 0
   },
   "new_games": [],
@@ -693,6 +693,216 @@
     {
       "game_id": 12797,
       "title": "NBA 2K26",
+      "console": "Switch",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 7,
+      "title": "Alias",
+      "console": "Xbox",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13,
+      "title": "Amped 2",
+      "console": "Xbox",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 177,
+      "title": "Full Spectrum Warrior",
+      "console": "Xbox",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 299,
+      "title": "Minority Report",
+      "console": "Xbox",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 331,
+      "title": "Need For Speed Hot Pursuit 2",
+      "console": "Xbox",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 442,
+      "title": "Signore Degli Anelli La Compagnia Dell'Anello, Il",
+      "console": "Xbox",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 483,
+      "title": "Star Wars Obi-Wan",
+      "console": "Xbox",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 498,
+      "title": "SWAT: Global Strike Team",
+      "console": "Xbox",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 546,
+      "title": "True Crime - New York City",
+      "console": "Xbox",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 560,
+      "title": "Urbz Sims In The City",
+      "console": "Xbox",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 1549,
+      "title": "Full Auto",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1792,
+      "title": "Tony Hawk's American Wasteland",
+      "console": "Xbox 360",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 1623,
+      "title": "Madagascar 3 - Ricercati In Europa",
+      "console": "Xbox 360",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 1193,
+      "title": "Shrek Terzo",
+      "console": "Xbox 360",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 2053,
+      "title": "Far Cry 3 Classic Edition",
+      "console": "Xbox One",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 3307,
+      "title": "Gradius III and IV",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 3568,
+      "title": "Obscure",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 5556,
+      "title": "Star Trek",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 7125,
+      "title": "Hunting Simulator 2",
+      "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 8089,
+      "title": "MXGP: The Ufficiale Motocross Videogame",
+      "console": "PS4",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 7142,
+      "title": "JoJo's Bizarre Adventure: Eyes of Heaven",
+      "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 8724,
+      "title": "Granblue Fantasy: Relink",
+      "console": "PS5",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9671,
+      "title": "Crazy Mini Golf",
+      "console": "Wii",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9881,
+      "title": "Lego Harry Potter Anni 5-7",
+      "console": "Wii",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 10655,
+      "title": "Legend of Zelda: Twilight Princess HD",
+      "console": "Wii U",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11498,
+      "title": "Fantastici 4 E Silver Surfer",
+      "console": "DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 11658,
+      "title": "Madagascar",
+      "console": "DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 11296,
+      "title": "Turbo: Acrobazie In Pista",
+      "console": "DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13160,
+      "title": "Caveman Warriors (Senza DLC)",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13348,
+      "title": "Mandragora: Whispers Of The Witch Tree",
       "console": "Switch",
       "new_status": "Disponibile",
       "old_status": "Esaurito"
