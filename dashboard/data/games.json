@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "exported_at": "2026-12-18T03:47:17.635500",
+    "exported_at": "2026-12-18T12:14:43.203767",
     "total_games": 13858,
-    "version": "20261218_034717",
+    "version": "20261218_121443",
     "statistics": {
       "total_games": 13858,
       "available_games": 8189,
@@ -30,8 +30,8 @@
       "daily_summary": {
         "new_games": 0,
         "price_changes": 1,
-        "availability_changes": 1,
-        "unchanged": 13853,
+        "availability_changes": 21,
+        "unchanged": 27688,
         "errors": 0
       }
     }
@@ -63,8 +63,8 @@
     "daily_summary": {
       "new_games": 0,
       "price_changes": 1,
-      "availability_changes": 1,
-      "unchanged": 13853,
+      "availability_changes": 21,
+      "unchanged": 27688,
       "errors": 0
     }
   },
@@ -220,8 +220,8 @@
       "current_price": 8.0,
       "cash_price": 2.0,
       "exchange_price": 4.0,
-      "ecom_quantity": 1,
-      "collection_quantity": 1,
+      "ecom_quantity": 0,
+      "collection_quantity": 0,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -235,13 +235,13 @@
         "The Wow Side",
         "Le Corti Venete"
       ],
-      "is_available": 1,
+      "is_available": 0,
       "condition": null,
       "url": "https://it.webuy.com/product-detail/?id=045496528225",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-18",
       "last_price_change": null,
-      "last_availability_change": "2026-12-12",
+      "last_availability_change": "2026-12-18",
       "image_url": null,
       "box_id": "045496528225",
       "price_history_30d": [],
@@ -6447,14 +6447,15 @@
       "current_price": 5.0,
       "cash_price": 1.5,
       "exchange_price": 2.0,
-      "ecom_quantity": 4,
-      "collection_quantity": 4,
+      "ecom_quantity": 3,
+      "collection_quantity": 3,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
         "Reggio Emilia San Pietro",
         "Parma Repubblica",
         "Milano Viale Tunisia",
+        "Gran Roma",
         "La Romanina",
         "The Wow Side",
         "Le Corti Venete",
@@ -6749,8 +6750,8 @@
       "current_price": 3.0,
       "cash_price": 0.4,
       "exchange_price": 0.9,
-      "ecom_quantity": 23,
-      "collection_quantity": 23,
+      "ecom_quantity": 24,
+      "collection_quantity": 24,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -8628,8 +8629,8 @@
       "current_price": 20.0,
       "cash_price": 6.0,
       "exchange_price": 10.0,
-      "ecom_quantity": 22,
-      "collection_quantity": 22,
+      "ecom_quantity": 23,
+      "collection_quantity": 23,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -9456,8 +9457,8 @@
       "current_price": 8.0,
       "cash_price": 2.0,
       "exchange_price": 4.0,
-      "ecom_quantity": 5,
-      "collection_quantity": 5,
+      "ecom_quantity": 6,
+      "collection_quantity": 6,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -9659,8 +9660,8 @@
       "current_price": 28.0,
       "cash_price": 8.0,
       "exchange_price": 14.0,
-      "ecom_quantity": 21,
-      "collection_quantity": 21,
+      "ecom_quantity": 20,
+      "collection_quantity": 20,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -9822,8 +9823,8 @@
       "current_price": 25.0,
       "cash_price": 7.0,
       "exchange_price": 12.0,
-      "ecom_quantity": 5,
-      "collection_quantity": 5,
+      "ecom_quantity": 6,
+      "collection_quantity": 6,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -9832,8 +9833,7 @@
         "Parma Repubblica",
         "Milano Viale Tunisia",
         "La Romanina",
-        "Le Corti Venete",
-        "Merlata Bloom"
+        "Le Corti Venete"
       ],
       "is_available": 1,
       "condition": null,
@@ -9961,8 +9961,8 @@
       "current_price": 45.0,
       "cash_price": 13.0,
       "exchange_price": 22.0,
-      "ecom_quantity": 19,
-      "collection_quantity": 19,
+      "ecom_quantity": 20,
+      "collection_quantity": 20,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -12632,8 +12632,8 @@
       "current_price": 12.0,
       "cash_price": 3.0,
       "exchange_price": 6.0,
-      "ecom_quantity": 44,
-      "collection_quantity": 44,
+      "ecom_quantity": 43,
+      "collection_quantity": 43,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -12765,13 +12765,14 @@
       "current_price": 12.0,
       "cash_price": 3.0,
       "exchange_price": 6.0,
-      "ecom_quantity": 11,
-      "collection_quantity": 11,
+      "ecom_quantity": 10,
+      "collection_quantity": 10,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
         "Reggio Emilia San Pietro",
         "Gran Roma",
+        "La Romanina",
         "The Wow Side"
       ],
       "is_available": 1,
@@ -13933,8 +13934,8 @@
       "current_price": 12.0,
       "cash_price": 3.0,
       "exchange_price": 6.0,
-      "ecom_quantity": 9,
-      "collection_quantity": 9,
+      "ecom_quantity": 10,
+      "collection_quantity": 10,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -23727,8 +23728,8 @@
       "current_price": 5.0,
       "cash_price": 1.5,
       "exchange_price": 2.0,
-      "ecom_quantity": 4,
-      "collection_quantity": 4,
+      "ecom_quantity": 3,
+      "collection_quantity": 3,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -41703,6 +41704,7 @@
         "Milano Viale Tunisia",
         "Gran Roma",
         "La Romanina",
+        "The Wow Side",
         "Le Corti Venete",
         "Merlata Bloom"
       ],
@@ -42319,8 +42321,8 @@
       "current_price": 5.0,
       "cash_price": 1.5,
       "exchange_price": 2.0,
-      "ecom_quantity": 21,
-      "collection_quantity": 21,
+      "ecom_quantity": 20,
+      "collection_quantity": 20,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -45315,15 +45317,16 @@
       "current_price": 90.0,
       "cash_price": 52.0,
       "exchange_price": 63.0,
-      "ecom_quantity": 10,
-      "collection_quantity": 10,
+      "ecom_quantity": 9,
+      "collection_quantity": 9,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
         "IT Ecommerce",
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
-        "Milano Viale Tunisia"
+        "Milano Viale Tunisia",
+        "Merlata Bloom"
       ],
       "is_available": 1,
       "condition": null,
@@ -60754,8 +60757,8 @@
       "current_price": 52.0,
       "cash_price": 30.0,
       "exchange_price": 36.0,
-      "ecom_quantity": 1,
-      "collection_quantity": 1,
+      "ecom_quantity": 0,
+      "collection_quantity": 0,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -60764,18 +60767,19 @@
         "Reggio Emilia San Pietro",
         "Parma Repubblica",
         "Milano Viale Tunisia",
+        "Gran Roma",
         "La Romanina",
         "The Wow Side",
         "Le Corti Venete",
         "Merlata Bloom"
       ],
-      "is_available": 1,
+      "is_available": 0,
       "condition": null,
       "url": "https://it.webuy.com/product-detail/?id=045496391478",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-18",
       "last_price_change": "2026-12-04",
-      "last_availability_change": "2026-12-16",
+      "last_availability_change": "2026-12-18",
       "image_url": null,
       "box_id": "045496391478",
       "price_history_30d": [
@@ -66122,6 +66126,7 @@
         "Reggio Emilia San Pietro",
         "Parma Repubblica",
         "Milano Viale Tunisia",
+        "Gran Roma",
         "La Romanina",
         "The Wow Side",
         "Le Corti Venete",
@@ -66408,6 +66413,7 @@
         "Reggio Emilia San Pietro",
         "Parma Repubblica",
         "Milano Viale Tunisia",
+        "Gran Roma",
         "La Romanina",
         "The Wow Side",
         "Le Corti Venete",
@@ -66657,8 +66663,8 @@
       "current_price": 45.0,
       "cash_price": 22.0,
       "exchange_price": 30.0,
-      "ecom_quantity": 13,
-      "collection_quantity": 13,
+      "ecom_quantity": 14,
+      "collection_quantity": 14,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -69314,8 +69320,8 @@
       "current_price": 12.0,
       "cash_price": 2.0,
       "exchange_price": 4.0,
-      "ecom_quantity": 2,
-      "collection_quantity": 2,
+      "ecom_quantity": 1,
+      "collection_quantity": 1,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -69326,6 +69332,7 @@
         "Gran Roma",
         "La Romanina",
         "The Wow Side",
+        "Le Corti Venete",
         "Merlata Bloom"
       ],
       "is_available": 1,
@@ -72093,8 +72100,8 @@
       "current_price": 1.5,
       "cash_price": 0.2,
       "exchange_price": 0.4,
-      "ecom_quantity": 9,
-      "collection_quantity": 9,
+      "ecom_quantity": 8,
+      "collection_quantity": 8,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -84550,15 +84557,14 @@
       "current_price": 5.0,
       "cash_price": 1.0,
       "exchange_price": 1.7,
-      "ecom_quantity": 14,
-      "collection_quantity": 14,
+      "ecom_quantity": 15,
+      "collection_quantity": 15,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
         "IT Ecommerce",
         "Bologna San Felice",
-        "Reggio Emilia San Pietro",
-        "Milano Viale Tunisia"
+        "Reggio Emilia San Pietro"
       ],
       "is_available": 1,
       "condition": null,
@@ -86359,8 +86365,8 @@
       "current_price": 1.0,
       "cash_price": 0.1,
       "exchange_price": 0.3,
-      "ecom_quantity": 6,
-      "collection_quantity": 6,
+      "ecom_quantity": 5,
+      "collection_quantity": 5,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -91589,8 +91595,8 @@
       "current_price": 20.0,
       "cash_price": 4.0,
       "exchange_price": 7.0,
-      "ecom_quantity": 11,
-      "collection_quantity": 11,
+      "ecom_quantity": 10,
+      "collection_quantity": 10,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -93688,8 +93694,8 @@
       "current_price": 10.0,
       "cash_price": 2.0,
       "exchange_price": 3.0,
-      "ecom_quantity": 15,
-      "collection_quantity": 15,
+      "ecom_quantity": 14,
+      "collection_quantity": 14,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -93858,13 +93864,14 @@
       "current_price": 20.0,
       "cash_price": 4.0,
       "exchange_price": 7.0,
-      "ecom_quantity": 35,
-      "collection_quantity": 35,
+      "ecom_quantity": 32,
+      "collection_quantity": 32,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
         "Reggio Emilia San Pietro",
-        "Parma Repubblica"
+        "Parma Repubblica",
+        "Milano Viale Tunisia"
       ],
       "is_available": 1,
       "condition": null,
@@ -94551,8 +94558,8 @@
       "current_price": 6.0,
       "cash_price": 1.2,
       "exchange_price": 2.0,
-      "ecom_quantity": 1,
-      "collection_quantity": 1,
+      "ecom_quantity": 0,
+      "collection_quantity": 0,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -94566,13 +94573,13 @@
         "The Wow Side",
         "Merlata Bloom"
       ],
-      "is_available": 1,
+      "is_available": 0,
       "condition": null,
       "url": "https://it.webuy.com/product-detail/?id=5030917041532",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-18",
       "last_price_change": null,
-      "last_availability_change": "2026-11-20",
+      "last_availability_change": "2026-12-18",
       "image_url": null,
       "box_id": "5030917041532",
       "price_history_30d": [],
@@ -95375,27 +95382,29 @@
       "current_price": 30.0,
       "cash_price": 15.0,
       "exchange_price": 20.0,
-      "ecom_quantity": 1,
-      "collection_quantity": 1,
+      "ecom_quantity": 0,
+      "collection_quantity": 0,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
         "IT Ecommerce",
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
+        "Parma Repubblica",
         "Milano Viale Tunisia",
         "Gran Roma",
         "La Romanina",
+        "The Wow Side",
         "Le Corti Venete",
         "Merlata Bloom"
       ],
-      "is_available": 1,
+      "is_available": 0,
       "condition": null,
       "url": "https://it.webuy.com/product-detail/?id=3348542136878",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-18",
       "last_price_change": null,
-      "last_availability_change": "2026-11-20",
+      "last_availability_change": "2026-12-18",
       "image_url": null,
       "box_id": "3348542136878",
       "price_history_30d": [],
@@ -95941,8 +95950,8 @@
       "current_price": 15.0,
       "cash_price": 3.0,
       "exchange_price": 5.0,
-      "ecom_quantity": 13,
-      "collection_quantity": 13,
+      "ecom_quantity": 14,
+      "collection_quantity": 14,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -97385,15 +97394,14 @@
       "current_price": 5.0,
       "cash_price": 1.0,
       "exchange_price": 1.7,
-      "ecom_quantity": 5,
-      "collection_quantity": 5,
+      "ecom_quantity": 6,
+      "collection_quantity": 6,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
         "IT Ecommerce",
         "Reggio Emilia San Pietro",
         "Parma Repubblica",
-        "Milano Viale Tunisia",
         "Gran Roma",
         "Le Corti Venete"
       ],
@@ -100376,8 +100384,8 @@
       "current_price": 8.0,
       "cash_price": 1.6,
       "exchange_price": 2.0,
-      "ecom_quantity": 17,
-      "collection_quantity": 17,
+      "ecom_quantity": 16,
+      "collection_quantity": 16,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -104823,8 +104831,8 @@
       "current_price": 8.0,
       "cash_price": 1.6,
       "exchange_price": 2.0,
-      "ecom_quantity": 4,
-      "collection_quantity": 4,
+      "ecom_quantity": 5,
+      "collection_quantity": 5,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -120998,8 +121006,8 @@
       "current_price": 2.5,
       "cash_price": 0.5,
       "exchange_price": 0.8,
-      "ecom_quantity": 1,
-      "collection_quantity": 1,
+      "ecom_quantity": 0,
+      "collection_quantity": 0,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -121008,18 +121016,19 @@
         "Reggio Emilia San Pietro",
         "Parma Repubblica",
         "Milano Viale Tunisia",
+        "Gran Roma",
         "La Romanina",
         "The Wow Side",
         "Le Corti Venete",
         "Merlata Bloom"
       ],
-      "is_available": 1,
+      "is_available": 0,
       "condition": null,
       "url": "https://it.webuy.com/product-detail/?id=5060073300549",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-18",
       "last_price_change": null,
-      "last_availability_change": "2026-12-04",
+      "last_availability_change": "2026-12-18",
       "image_url": null,
       "box_id": "5060073300549",
       "price_history_30d": [],
@@ -131840,8 +131849,8 @@
       "current_price": 12.0,
       "cash_price": 2.0,
       "exchange_price": 4.0,
-      "ecom_quantity": 5,
-      "collection_quantity": 5,
+      "ecom_quantity": 4,
+      "collection_quantity": 4,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -135241,15 +135250,14 @@
       "current_price": 4.0,
       "cash_price": 0.8,
       "exchange_price": 1.4,
-      "ecom_quantity": 4,
-      "collection_quantity": 4,
+      "ecom_quantity": 5,
+      "collection_quantity": 5,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
         "IT Ecommerce",
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
-        "Milano Viale Tunisia",
         "Gran Roma",
         "La Romanina",
         "Merlata Bloom"
@@ -137705,8 +137713,8 @@
       "current_price": 3.5,
       "cash_price": 0.7,
       "exchange_price": 1.2,
-      "ecom_quantity": 8,
-      "collection_quantity": 8,
+      "ecom_quantity": 7,
+      "collection_quantity": 7,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -148662,12 +148670,11 @@
       "current_price": 5.0,
       "cash_price": 1.5,
       "exchange_price": 2.0,
-      "ecom_quantity": 28,
-      "collection_quantity": 28,
+      "ecom_quantity": 29,
+      "collection_quantity": 29,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
-        "Bologna San Felice",
         "Reggio Emilia San Pietro"
       ],
       "is_available": 1,
@@ -150055,8 +150062,8 @@
       "current_price": 10.0,
       "cash_price": 3.0,
       "exchange_price": 5.0,
-      "ecom_quantity": 0,
-      "collection_quantity": 0,
+      "ecom_quantity": 1,
+      "collection_quantity": 1,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -150068,16 +150075,15 @@
         "Gran Roma",
         "La Romanina",
         "The Wow Side",
-        "Le Corti Venete",
-        "Merlata Bloom"
+        "Le Corti Venete"
       ],
-      "is_available": 0,
+      "is_available": 1,
       "condition": null,
       "url": "https://it.webuy.com/product-detail/?id=4017244029298",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-18",
       "last_price_change": null,
-      "last_availability_change": "2026-12-16",
+      "last_availability_change": "2026-12-18",
       "image_url": null,
       "box_id": "4017244029298",
       "price_history_30d": [],
@@ -152030,8 +152036,8 @@
       "current_price": 6.0,
       "cash_price": 1.8,
       "exchange_price": 3.0,
-      "ecom_quantity": 13,
-      "collection_quantity": 13,
+      "ecom_quantity": 14,
+      "collection_quantity": 14,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -153049,16 +153055,15 @@
       "current_price": 2.5,
       "cash_price": 0.6,
       "exchange_price": 1.0,
-      "ecom_quantity": 6,
-      "collection_quantity": 6,
+      "ecom_quantity": 7,
+      "collection_quantity": 7,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
         "Reggio Emilia San Pietro",
         "Milano Viale Tunisia",
         "Gran Roma",
-        "La Romanina",
-        "Merlata Bloom"
+        "La Romanina"
       ],
       "is_available": 1,
       "condition": null,
@@ -154701,8 +154706,8 @@
       "current_price": 8.0,
       "cash_price": 2.0,
       "exchange_price": 4.0,
-      "ecom_quantity": 19,
-      "collection_quantity": 19,
+      "ecom_quantity": 20,
+      "collection_quantity": 20,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -155814,8 +155819,8 @@
       "current_price": 10.0,
       "cash_price": 3.0,
       "exchange_price": 5.0,
-      "ecom_quantity": 14,
-      "collection_quantity": 14,
+      "ecom_quantity": 13,
+      "collection_quantity": 13,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -156474,8 +156479,8 @@
       "current_price": 4.0,
       "cash_price": 1.0,
       "exchange_price": 1.6,
-      "ecom_quantity": 35,
-      "collection_quantity": 35,
+      "ecom_quantity": 34,
+      "collection_quantity": 34,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -157107,8 +157112,8 @@
       "current_price": 6.0,
       "cash_price": 1.8,
       "exchange_price": 3.0,
-      "ecom_quantity": 19,
-      "collection_quantity": 19,
+      "ecom_quantity": 18,
+      "collection_quantity": 18,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -158176,8 +158181,8 @@
       "current_price": 18.0,
       "cash_price": 5.0,
       "exchange_price": 9.0,
-      "ecom_quantity": 22,
-      "collection_quantity": 22,
+      "ecom_quantity": 23,
+      "collection_quantity": 23,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -158285,8 +158290,8 @@
       "current_price": 10.0,
       "cash_price": 3.0,
       "exchange_price": 5.0,
-      "ecom_quantity": 45,
-      "collection_quantity": 45,
+      "ecom_quantity": 46,
+      "collection_quantity": 46,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -158626,8 +158631,8 @@
       "current_price": 15.0,
       "cash_price": 4.0,
       "exchange_price": 7.0,
-      "ecom_quantity": 10,
-      "collection_quantity": 10,
+      "ecom_quantity": 11,
+      "collection_quantity": 11,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -160138,8 +160143,8 @@
       "current_price": 3.5,
       "cash_price": 0.9,
       "exchange_price": 1.4,
-      "ecom_quantity": 8,
-      "collection_quantity": 8,
+      "ecom_quantity": 7,
+      "collection_quantity": 7,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -160611,8 +160616,8 @@
       "current_price": 15.0,
       "cash_price": 4.0,
       "exchange_price": 7.0,
-      "ecom_quantity": 26,
-      "collection_quantity": 26,
+      "ecom_quantity": 25,
+      "collection_quantity": 25,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -163654,8 +163659,8 @@
       "current_price": 6.0,
       "cash_price": 1.8,
       "exchange_price": 3.0,
-      "ecom_quantity": 28,
-      "collection_quantity": 28,
+      "ecom_quantity": 27,
+      "collection_quantity": 27,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -165320,8 +165325,8 @@
       "current_price": 3.0,
       "cash_price": 0.7,
       "exchange_price": 1.2,
-      "ecom_quantity": 18,
-      "collection_quantity": 18,
+      "ecom_quantity": 16,
+      "collection_quantity": 16,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -166031,8 +166036,8 @@
       "current_price": 10.0,
       "cash_price": 3.0,
       "exchange_price": 5.0,
-      "ecom_quantity": 48,
-      "collection_quantity": 48,
+      "ecom_quantity": 50,
+      "collection_quantity": 50,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -167005,6 +167010,7 @@
         "RMA CENTRE",
         "IT Ecommerce",
         "Reggio Emilia San Pietro",
+        "Gran Roma",
         "The Wow Side",
         "Merlata Bloom"
       ],
@@ -168895,8 +168901,8 @@
       "current_price": 3.5,
       "cash_price": 0.9,
       "exchange_price": 1.4,
-      "ecom_quantity": 11,
-      "collection_quantity": 11,
+      "ecom_quantity": 10,
+      "collection_quantity": 10,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -170752,8 +170758,8 @@
       "current_price": 10.0,
       "cash_price": 3.0,
       "exchange_price": 5.0,
-      "ecom_quantity": 27,
-      "collection_quantity": 27,
+      "ecom_quantity": 26,
+      "collection_quantity": 26,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -181625,6 +181631,7 @@
         "RMA CENTRE",
         "Bologna Amendola",
         "IT Ecommerce",
+        "Bologna San Felice",
         "Reggio Emilia San Pietro"
       ],
       "is_available": 1,
@@ -183677,8 +183684,8 @@
       "current_price": 3.5,
       "cash_price": 0.9,
       "exchange_price": 1.4,
-      "ecom_quantity": 46,
-      "collection_quantity": 46,
+      "ecom_quantity": 45,
+      "collection_quantity": 45,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -189863,11 +189870,10 @@
       "current_price": 10.0,
       "cash_price": 4.0,
       "exchange_price": 5.0,
-      "ecom_quantity": 8,
-      "collection_quantity": 8,
+      "ecom_quantity": 9,
+      "collection_quantity": 9,
       "out_of_stock_stores": [
         "RMA CENTRE",
-        "Bologna Amendola",
         "IT Ecommerce",
         "Reggio Emilia San Pietro",
         "Gran Roma",
@@ -190213,8 +190219,8 @@
       "current_price": 15.0,
       "cash_price": 6.0,
       "exchange_price": 8.0,
-      "ecom_quantity": 34,
-      "collection_quantity": 34,
+      "ecom_quantity": 33,
+      "collection_quantity": 33,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -190247,8 +190253,8 @@
       "current_price": 10.0,
       "cash_price": 4.0,
       "exchange_price": 5.0,
-      "ecom_quantity": 10,
-      "collection_quantity": 10,
+      "ecom_quantity": 9,
+      "collection_quantity": 9,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -191210,8 +191216,8 @@
       "current_price": 15.0,
       "cash_price": 6.0,
       "exchange_price": 8.0,
-      "ecom_quantity": 10,
-      "collection_quantity": 10,
+      "ecom_quantity": 9,
+      "collection_quantity": 9,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -191713,8 +191719,8 @@
       "current_price": 12.0,
       "cash_price": 4.0,
       "exchange_price": 6.0,
-      "ecom_quantity": 19,
-      "collection_quantity": 19,
+      "ecom_quantity": 21,
+      "collection_quantity": 21,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -191850,14 +191856,15 @@
       "current_price": 10.0,
       "cash_price": 4.0,
       "exchange_price": 5.0,
-      "ecom_quantity": 11,
-      "collection_quantity": 11,
+      "ecom_quantity": 10,
+      "collection_quantity": 10,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
         "Gran Roma",
+        "La Romanina",
         "Merlata Bloom"
       ],
       "is_available": 1,
@@ -193153,13 +193160,14 @@
       "current_price": 25.0,
       "cash_price": 10.0,
       "exchange_price": 13.0,
-      "ecom_quantity": 11,
-      "collection_quantity": 11,
+      "ecom_quantity": 10,
+      "collection_quantity": 10,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
         "IT Ecommerce",
         "Reggio Emilia San Pietro",
+        "Parma Repubblica",
         "Milano Viale Tunisia",
         "The Wow Side"
       ],
@@ -193801,13 +193809,12 @@
       "current_price": 25.0,
       "cash_price": 10.0,
       "exchange_price": 13.0,
-      "ecom_quantity": 14,
-      "collection_quantity": 14,
+      "ecom_quantity": 15,
+      "collection_quantity": 15,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
-        "Reggio Emilia San Pietro",
-        "Gran Roma"
+        "Reggio Emilia San Pietro"
       ],
       "is_available": 1,
       "condition": null,
@@ -195086,8 +195093,8 @@
       "current_price": 15.0,
       "cash_price": 6.0,
       "exchange_price": 8.0,
-      "ecom_quantity": 24,
-      "collection_quantity": 24,
+      "ecom_quantity": 23,
+      "collection_quantity": 23,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -195184,8 +195191,8 @@
       "current_price": 15.0,
       "cash_price": 6.0,
       "exchange_price": 8.0,
-      "ecom_quantity": 23,
-      "collection_quantity": 23,
+      "ecom_quantity": 24,
+      "collection_quantity": 24,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -199818,8 +199825,8 @@
       "current_price": 20.0,
       "cash_price": 8.0,
       "exchange_price": 11.0,
-      "ecom_quantity": 38,
-      "collection_quantity": 38,
+      "ecom_quantity": 39,
+      "collection_quantity": 39,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -203168,15 +203175,14 @@
       "current_price": 10.0,
       "cash_price": 2.0,
       "exchange_price": 4.0,
-      "ecom_quantity": 22,
-      "collection_quantity": 22,
+      "ecom_quantity": 24,
+      "collection_quantity": 24,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
         "IT Ecommerce",
         "Bologna San Felice",
-        "Reggio Emilia San Pietro",
-        "Merlata Bloom"
+        "Reggio Emilia San Pietro"
       ],
       "is_available": 1,
       "condition": null,
@@ -203225,8 +203231,8 @@
       "current_price": 35.0,
       "cash_price": 9.0,
       "exchange_price": 14.0,
-      "ecom_quantity": 6,
-      "collection_quantity": 6,
+      "ecom_quantity": 5,
+      "collection_quantity": 5,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -203234,6 +203240,7 @@
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
         "Parma Repubblica",
+        "Milano Viale Tunisia",
         "Merlata Bloom"
       ],
       "is_available": 1,
@@ -203256,8 +203263,8 @@
       "current_price": 65.0,
       "cash_price": 26.0,
       "exchange_price": 35.0,
-      "ecom_quantity": 1,
-      "collection_quantity": 1,
+      "ecom_quantity": 0,
+      "collection_quantity": 0,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -203267,17 +203274,18 @@
         "Parma Repubblica",
         "Milano Viale Tunisia",
         "Gran Roma",
+        "La Romanina",
         "The Wow Side",
         "Le Corti Venete",
         "Merlata Bloom"
       ],
-      "is_available": 1,
+      "is_available": 0,
       "condition": null,
       "url": "https://it.webuy.com/product-detail/?id=5030932125545",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-18",
       "last_price_change": "2026-11-27",
-      "last_availability_change": "2026-12-16",
+      "last_availability_change": "2026-12-18",
       "image_url": null,
       "box_id": "5030932125545",
       "price_history_30d": [
@@ -204727,8 +204735,8 @@
       "current_price": 15.0,
       "cash_price": 6.0,
       "exchange_price": 8.0,
-      "ecom_quantity": 16,
-      "collection_quantity": 16,
+      "ecom_quantity": 18,
+      "collection_quantity": 18,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -204765,8 +204773,8 @@
       "current_price": 15.0,
       "cash_price": 6.0,
       "exchange_price": 8.0,
-      "ecom_quantity": 8,
-      "collection_quantity": 8,
+      "ecom_quantity": 10,
+      "collection_quantity": 10,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -204801,16 +204809,15 @@
       "current_price": 15.0,
       "cash_price": 6.0,
       "exchange_price": 8.0,
-      "ecom_quantity": 8,
-      "collection_quantity": 8,
+      "ecom_quantity": 10,
+      "collection_quantity": 10,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
         "Parma Repubblica",
-        "Milano Viale Tunisia",
-        "Merlata Bloom"
+        "Milano Viale Tunisia"
       ],
       "is_available": 1,
       "condition": null,
@@ -207094,8 +207101,8 @@
       "current_price": 8.0,
       "cash_price": 3.0,
       "exchange_price": 4.0,
-      "ecom_quantity": 4,
-      "collection_quantity": 4,
+      "ecom_quantity": 3,
+      "collection_quantity": 3,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -208719,8 +208726,8 @@
       "current_price": 25.0,
       "cash_price": 10.0,
       "exchange_price": 13.0,
-      "ecom_quantity": 33,
-      "collection_quantity": 33,
+      "ecom_quantity": 32,
+      "collection_quantity": 32,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -209056,8 +209063,8 @@
       "current_price": 10.0,
       "cash_price": 4.0,
       "exchange_price": 5.0,
-      "ecom_quantity": 1,
-      "collection_quantity": 1,
+      "ecom_quantity": 0,
+      "collection_quantity": 0,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -209066,18 +209073,19 @@
         "Reggio Emilia San Pietro",
         "Parma Repubblica",
         "Milano Viale Tunisia",
+        "Gran Roma",
         "La Romanina",
         "The Wow Side",
         "Le Corti Venete",
         "Merlata Bloom"
       ],
-      "is_available": 1,
+      "is_available": 0,
       "condition": null,
       "url": "https://it.webuy.com/product-detail/?id=813633016801",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-18",
       "last_price_change": null,
-      "last_availability_change": "2026-12-06",
+      "last_availability_change": "2026-12-18",
       "image_url": null,
       "box_id": "813633016801",
       "price_history_30d": [],
@@ -210905,8 +210913,8 @@
       "current_price": 6.0,
       "cash_price": 2.0,
       "exchange_price": 3.0,
-      "ecom_quantity": 45,
-      "collection_quantity": 45,
+      "ecom_quantity": 46,
+      "collection_quantity": 46,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -211591,8 +211599,8 @@
       "current_price": 10.0,
       "cash_price": 4.0,
       "exchange_price": 5.0,
-      "ecom_quantity": 35,
-      "collection_quantity": 35,
+      "ecom_quantity": 36,
+      "collection_quantity": 36,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -212451,12 +212459,11 @@
       "current_price": 15.0,
       "cash_price": 6.0,
       "exchange_price": 8.0,
-      "ecom_quantity": 30,
-      "collection_quantity": 30,
+      "ecom_quantity": 32,
+      "collection_quantity": 32,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
-        "Bologna San Felice",
         "Reggio Emilia San Pietro",
         "Gran Roma"
       ],
@@ -212486,8 +212493,8 @@
       "current_price": 12.0,
       "cash_price": 4.0,
       "exchange_price": 6.0,
-      "ecom_quantity": 14,
-      "collection_quantity": 14,
+      "ecom_quantity": 16,
+      "collection_quantity": 16,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -213216,8 +213223,8 @@
       "current_price": 6.0,
       "cash_price": 2.0,
       "exchange_price": 3.0,
-      "ecom_quantity": 12,
-      "collection_quantity": 12,
+      "ecom_quantity": 11,
+      "collection_quantity": 11,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -214363,8 +214370,8 @@
       "current_price": 8.0,
       "cash_price": 3.0,
       "exchange_price": 4.0,
-      "ecom_quantity": 14,
-      "collection_quantity": 14,
+      "ecom_quantity": 13,
+      "collection_quantity": 13,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -215622,8 +215629,8 @@
       "current_price": 5.0,
       "cash_price": 2.0,
       "exchange_price": 2.0,
-      "ecom_quantity": 19,
-      "collection_quantity": 19,
+      "ecom_quantity": 18,
+      "collection_quantity": 18,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -216966,8 +216973,8 @@
       "current_price": 8.0,
       "cash_price": 3.0,
       "exchange_price": 4.0,
-      "ecom_quantity": 5,
-      "collection_quantity": 5,
+      "ecom_quantity": 4,
+      "collection_quantity": 4,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -217679,8 +217686,8 @@
       "current_price": 30.0,
       "cash_price": 12.0,
       "exchange_price": 16.0,
-      "ecom_quantity": 30,
-      "collection_quantity": 30,
+      "ecom_quantity": 31,
+      "collection_quantity": 31,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -218441,13 +218448,12 @@
       "current_price": 12.0,
       "cash_price": 4.0,
       "exchange_price": 6.0,
-      "ecom_quantity": 10,
-      "collection_quantity": 10,
+      "ecom_quantity": 11,
+      "collection_quantity": 11,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
         "Reggio Emilia San Pietro",
-        "La Romanina",
         "The Wow Side"
       ],
       "is_available": 1,
@@ -220112,13 +220118,14 @@
       "current_price": 10.0,
       "cash_price": 4.0,
       "exchange_price": 5.0,
-      "ecom_quantity": 17,
-      "collection_quantity": 17,
+      "ecom_quantity": 16,
+      "collection_quantity": 16,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
         "Reggio Emilia San Pietro",
-        "Parma Repubblica"
+        "Parma Repubblica",
+        "Milano Viale Tunisia"
       ],
       "is_available": 1,
       "condition": null,
@@ -220436,11 +220443,10 @@
       "current_price": 5.0,
       "cash_price": 1.3,
       "exchange_price": 2.0,
-      "ecom_quantity": 13,
-      "collection_quantity": 13,
+      "ecom_quantity": 14,
+      "collection_quantity": 14,
       "out_of_stock_stores": [
         "RMA CENTRE",
-        "Bologna Amendola",
         "IT Ecommerce",
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
@@ -220902,8 +220908,8 @@
       "current_price": 12.0,
       "cash_price": 4.0,
       "exchange_price": 6.0,
-      "ecom_quantity": 9,
-      "collection_quantity": 9,
+      "ecom_quantity": 10,
+      "collection_quantity": 10,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -221491,8 +221497,8 @@
       "current_price": 4.0,
       "cash_price": 1.0,
       "exchange_price": 1.6,
-      "ecom_quantity": 34,
-      "collection_quantity": 34,
+      "ecom_quantity": 35,
+      "collection_quantity": 35,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -221637,13 +221643,14 @@
       "current_price": 20.0,
       "cash_price": 8.0,
       "exchange_price": 11.0,
-      "ecom_quantity": 9,
-      "collection_quantity": 9,
+      "ecom_quantity": 8,
+      "collection_quantity": 8,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
         "Reggio Emilia San Pietro",
         "Parma Repubblica",
+        "The Wow Side",
         "Le Corti Venete"
       ],
       "is_available": 1,
@@ -222111,8 +222118,8 @@
       "current_price": 18.0,
       "cash_price": 7.0,
       "exchange_price": 9.0,
-      "ecom_quantity": 7,
-      "collection_quantity": 7,
+      "ecom_quantity": 8,
+      "collection_quantity": 8,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -222420,13 +222427,12 @@
       "current_price": 10.0,
       "cash_price": 4.0,
       "exchange_price": 5.0,
-      "ecom_quantity": 6,
-      "collection_quantity": 6,
+      "ecom_quantity": 7,
+      "collection_quantity": 7,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
         "IT Ecommerce",
-        "Bologna San Felice",
         "Reggio Emilia San Pietro",
         "Parma Repubblica",
         "Milano Viale Tunisia",
@@ -224142,14 +224148,15 @@
       "current_price": 18.0,
       "cash_price": 7.0,
       "exchange_price": 9.0,
-      "ecom_quantity": 6,
-      "collection_quantity": 6,
+      "ecom_quantity": 5,
+      "collection_quantity": 5,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
         "Parma Repubblica",
+        "The Wow Side",
         "Le Corti Venete",
         "Merlata Bloom"
       ],
@@ -225491,8 +225498,8 @@
       "current_price": 40.0,
       "cash_price": 16.0,
       "exchange_price": 22.0,
-      "ecom_quantity": 1,
-      "collection_quantity": 1,
+      "ecom_quantity": 2,
+      "collection_quantity": 2,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -225502,7 +225509,6 @@
         "Milano Viale Tunisia",
         "Gran Roma",
         "La Romanina",
-        "The Wow Side",
         "Le Corti Venete",
         "Merlata Bloom"
       ],
@@ -226890,8 +226896,8 @@
       "current_price": 10.0,
       "cash_price": 4.0,
       "exchange_price": 5.0,
-      "ecom_quantity": 6,
-      "collection_quantity": 6,
+      "ecom_quantity": 7,
+      "collection_quantity": 7,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -227667,8 +227673,8 @@
       "current_price": 20.0,
       "cash_price": 8.0,
       "exchange_price": 11.0,
-      "ecom_quantity": 8,
-      "collection_quantity": 8,
+      "ecom_quantity": 7,
+      "collection_quantity": 7,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -227809,14 +227815,15 @@
       "current_price": 12.0,
       "cash_price": 4.0,
       "exchange_price": 6.0,
-      "ecom_quantity": 2,
-      "collection_quantity": 2,
+      "ecom_quantity": 1,
+      "collection_quantity": 1,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
         "IT Ecommerce",
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
+        "Milano Viale Tunisia",
         "Gran Roma",
         "La Romanina",
         "The Wow Side",
@@ -228246,13 +228253,14 @@
       "current_price": 12.0,
       "cash_price": 4.0,
       "exchange_price": 6.0,
-      "ecom_quantity": 7,
-      "collection_quantity": 7,
+      "ecom_quantity": 5,
+      "collection_quantity": 5,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
         "IT Ecommerce",
         "Reggio Emilia San Pietro",
+        "Parma Repubblica",
         "Gran Roma",
         "Le Corti Venete",
         "Merlata Bloom"
@@ -230042,12 +230050,11 @@
       "current_price": 8.0,
       "cash_price": 1.2,
       "exchange_price": 2.0,
-      "ecom_quantity": 14,
-      "collection_quantity": 14,
+      "ecom_quantity": 16,
+      "collection_quantity": 16,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
-        "Bologna San Felice",
         "Reggio Emilia San Pietro",
         "The Wow Side",
         "Merlata Bloom"
@@ -230879,10 +230886,11 @@
       "current_price": 4.0,
       "cash_price": 1.0,
       "exchange_price": 1.6,
-      "ecom_quantity": 10,
-      "collection_quantity": 10,
+      "ecom_quantity": 9,
+      "collection_quantity": 9,
       "out_of_stock_stores": [
         "RMA CENTRE",
+        "Bologna Amendola",
         "IT Ecommerce",
         "Reggio Emilia San Pietro",
         "La Romanina",
@@ -234866,8 +234874,8 @@
       "current_price": 20.0,
       "cash_price": 8.0,
       "exchange_price": 11.0,
-      "ecom_quantity": 30,
-      "collection_quantity": 30,
+      "ecom_quantity": 31,
+      "collection_quantity": 31,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -237106,6 +237114,7 @@
         "IT Ecommerce",
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
+        "Parma Repubblica",
         "Milano Viale Tunisia",
         "Gran Roma",
         "La Romanina",
@@ -242962,6 +242971,7 @@
       "collection_quantity": 0,
       "out_of_stock_stores": [
         "RMA CENTRE",
+        "Bologna Amendola",
         "IT Ecommerce",
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
@@ -243314,8 +243324,8 @@
       "current_price": 8.0,
       "cash_price": 3.0,
       "exchange_price": 4.0,
-      "ecom_quantity": 20,
-      "collection_quantity": 20,
+      "ecom_quantity": 21,
+      "collection_quantity": 21,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -244941,8 +244951,8 @@
       "current_price": 22.0,
       "cash_price": 8.0,
       "exchange_price": 12.0,
-      "ecom_quantity": 18,
-      "collection_quantity": 18,
+      "ecom_quantity": 17,
+      "collection_quantity": 17,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -245571,8 +245581,8 @@
       "current_price": 10.0,
       "cash_price": 4.0,
       "exchange_price": 5.0,
-      "ecom_quantity": 4,
-      "collection_quantity": 4,
+      "ecom_quantity": 5,
+      "collection_quantity": 5,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -247205,13 +247215,12 @@
       "current_price": 12.0,
       "cash_price": 4.0,
       "exchange_price": 6.0,
-      "ecom_quantity": 11,
-      "collection_quantity": 11,
+      "ecom_quantity": 13,
+      "collection_quantity": 13,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
         "IT Ecommerce",
-        "Bologna San Felice",
         "Reggio Emilia San Pietro",
         "Parma Repubblica",
         "Milano Viale Tunisia",
@@ -248835,8 +248844,8 @@
       "current_price": 12.0,
       "cash_price": 6.0,
       "exchange_price": 8.0,
-      "ecom_quantity": 31,
-      "collection_quantity": 31,
+      "ecom_quantity": 30,
+      "collection_quantity": 30,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -249866,8 +249875,8 @@
       "current_price": 25.0,
       "cash_price": 12.0,
       "exchange_price": 16.0,
-      "ecom_quantity": 49,
-      "collection_quantity": 49,
+      "ecom_quantity": 48,
+      "collection_quantity": 48,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -250296,8 +250305,8 @@
       "current_price": 55.0,
       "cash_price": 27.0,
       "exchange_price": 36.0,
-      "ecom_quantity": 15,
-      "collection_quantity": 15,
+      "ecom_quantity": 14,
+      "collection_quantity": 14,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -250892,14 +250901,15 @@
       "current_price": 72.0,
       "cash_price": 36.0,
       "exchange_price": 48.0,
-      "ecom_quantity": 12,
-      "collection_quantity": 12,
+      "ecom_quantity": 11,
+      "collection_quantity": 11,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
         "IT Ecommerce",
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
+        "The Wow Side",
         "Le Corti Venete"
       ],
       "is_available": 1,
@@ -251099,8 +251109,8 @@
       "current_price": 25.0,
       "cash_price": 12.0,
       "exchange_price": 16.0,
-      "ecom_quantity": 1,
-      "collection_quantity": 1,
+      "ecom_quantity": 2,
+      "collection_quantity": 2,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -251109,7 +251119,6 @@
         "Reggio Emilia San Pietro",
         "Parma Repubblica",
         "Milano Viale Tunisia",
-        "La Romanina",
         "The Wow Side",
         "Le Corti Venete",
         "Merlata Bloom"
@@ -253431,14 +253440,15 @@
       "current_price": 20.0,
       "cash_price": 10.0,
       "exchange_price": 13.0,
-      "ecom_quantity": 11,
-      "collection_quantity": 11,
+      "ecom_quantity": 10,
+      "collection_quantity": 10,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
         "Reggio Emilia San Pietro",
         "Parma Repubblica",
         "Gran Roma",
+        "The Wow Side",
         "Le Corti Venete"
       ],
       "is_available": 1,
@@ -254365,8 +254375,8 @@
       "current_price": 12.0,
       "cash_price": 6.0,
       "exchange_price": 8.0,
-      "ecom_quantity": 13,
-      "collection_quantity": 13,
+      "ecom_quantity": 12,
+      "collection_quantity": 12,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -256187,13 +256197,14 @@
       "current_price": 42.0,
       "cash_price": 21.0,
       "exchange_price": 28.0,
-      "ecom_quantity": 18,
-      "collection_quantity": 18,
+      "ecom_quantity": 17,
+      "collection_quantity": 17,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
         "Reggio Emilia San Pietro",
-        "La Romanina"
+        "La Romanina",
+        "The Wow Side"
       ],
       "is_available": 1,
       "condition": null,
@@ -256317,8 +256328,8 @@
       "current_price": 3.0,
       "cash_price": 0.7,
       "exchange_price": 1.2,
-      "ecom_quantity": 4,
-      "collection_quantity": 4,
+      "ecom_quantity": 5,
+      "collection_quantity": 5,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -256349,12 +256360,11 @@
       "current_price": 3.0,
       "cash_price": 0.7,
       "exchange_price": 1.2,
-      "ecom_quantity": 15,
-      "collection_quantity": 15,
+      "ecom_quantity": 16,
+      "collection_quantity": 16,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
-        "Bologna San Felice",
         "Reggio Emilia San Pietro",
         "Gran Roma",
         "The Wow Side"
@@ -256925,6 +256935,7 @@
         "IT Ecommerce",
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
+        "Parma Repubblica",
         "Milano Viale Tunisia",
         "Gran Roma",
         "The Wow Side",
@@ -257100,8 +257111,8 @@
       "current_price": 15.0,
       "cash_price": 7.0,
       "exchange_price": 10.0,
-      "ecom_quantity": 27,
-      "collection_quantity": 27,
+      "ecom_quantity": 28,
+      "collection_quantity": 28,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -258778,8 +258789,8 @@
       "current_price": 38.0,
       "cash_price": 19.0,
       "exchange_price": 25.0,
-      "ecom_quantity": 38,
-      "collection_quantity": 38,
+      "ecom_quantity": 37,
+      "collection_quantity": 37,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -262099,8 +262110,8 @@
       "current_price": 20.0,
       "cash_price": 10.0,
       "exchange_price": 13.0,
-      "ecom_quantity": 18,
-      "collection_quantity": 18,
+      "ecom_quantity": 19,
+      "collection_quantity": 19,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -262133,8 +262144,8 @@
       "current_price": 20.0,
       "cash_price": 10.0,
       "exchange_price": 13.0,
-      "ecom_quantity": 23,
-      "collection_quantity": 23,
+      "ecom_quantity": 22,
+      "collection_quantity": 22,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -263916,8 +263927,7 @@
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
-        "Reggio Emilia San Pietro",
-        "The Wow Side"
+        "Reggio Emilia San Pietro"
       ],
       "is_available": 1,
       "condition": null,
@@ -265326,12 +265336,13 @@
       "current_price": 20.0,
       "cash_price": 10.0,
       "exchange_price": 13.0,
-      "ecom_quantity": 17,
-      "collection_quantity": 17,
+      "ecom_quantity": 16,
+      "collection_quantity": 16,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
         "Reggio Emilia San Pietro",
+        "Gran Roma",
         "The Wow Side"
       ],
       "is_available": 1,
@@ -266060,8 +266071,8 @@
       "current_price": 28.0,
       "cash_price": 14.0,
       "exchange_price": 18.0,
-      "ecom_quantity": 23,
-      "collection_quantity": 23,
+      "ecom_quantity": 24,
+      "collection_quantity": 24,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -266230,11 +266241,12 @@
       "current_price": 12.0,
       "cash_price": 6.0,
       "exchange_price": 8.0,
-      "ecom_quantity": 17,
-      "collection_quantity": 17,
+      "ecom_quantity": 16,
+      "collection_quantity": 16,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
+        "Bologna San Felice",
         "Reggio Emilia San Pietro",
         "Le Corti Venete",
         "Merlata Bloom"
@@ -270142,8 +270154,8 @@
       "current_price": 20.0,
       "cash_price": 10.0,
       "exchange_price": 13.0,
-      "ecom_quantity": 23,
-      "collection_quantity": 23,
+      "ecom_quantity": 22,
+      "collection_quantity": 22,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -271316,14 +271328,13 @@
       "current_price": 32.0,
       "cash_price": 16.0,
       "exchange_price": 21.0,
-      "ecom_quantity": 22,
-      "collection_quantity": 22,
+      "ecom_quantity": 26,
+      "collection_quantity": 26,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
         "Reggio Emilia San Pietro",
         "La Romanina",
-        "Le Corti Venete",
         "Merlata Bloom"
       ],
       "is_available": 1,
@@ -271450,8 +271461,8 @@
       "current_price": 38.0,
       "cash_price": 19.0,
       "exchange_price": 25.0,
-      "ecom_quantity": 13,
-      "collection_quantity": 13,
+      "ecom_quantity": 12,
+      "collection_quantity": 12,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -272006,8 +272017,8 @@
       "current_price": 12.0,
       "cash_price": 6.0,
       "exchange_price": 8.0,
-      "ecom_quantity": 13,
-      "collection_quantity": 13,
+      "ecom_quantity": 14,
+      "collection_quantity": 14,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -272646,8 +272657,8 @@
       "current_price": 20.0,
       "cash_price": 10.0,
       "exchange_price": 13.0,
-      "ecom_quantity": 1,
-      "collection_quantity": 1,
+      "ecom_quantity": 0,
+      "collection_quantity": 0,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -272658,16 +272669,17 @@
         "Milano Viale Tunisia",
         "Gran Roma",
         "La Romanina",
+        "The Wow Side",
         "Le Corti Venete",
         "Merlata Bloom"
       ],
-      "is_available": 1,
+      "is_available": 0,
       "condition": null,
       "url": "https://it.webuy.com/product-detail/?id=9120131600427",
       "first_seen": "2026-12-13",
       "last_updated": "2026-12-18",
       "last_price_change": null,
-      "last_availability_change": null,
+      "last_availability_change": "2026-12-18",
       "image_url": null,
       "box_id": "9120131600427",
       "price_history_30d": [
@@ -274370,12 +274382,11 @@
       "current_price": 28.0,
       "cash_price": 14.0,
       "exchange_price": 18.0,
-      "ecom_quantity": 28,
-      "collection_quantity": 28,
+      "ecom_quantity": 29,
+      "collection_quantity": 29,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
-        "Bologna San Felice",
         "Reggio Emilia San Pietro",
         "Merlata Bloom"
       ],
@@ -295291,8 +295302,8 @@
       "current_price": 10.0,
       "cash_price": 2.0,
       "exchange_price": 3.0,
-      "ecom_quantity": 0,
-      "collection_quantity": 0,
+      "ecom_quantity": 1,
+      "collection_quantity": 1,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -295304,16 +295315,15 @@
         "Gran Roma",
         "La Romanina",
         "The Wow Side",
-        "Le Corti Venete",
-        "Merlata Bloom"
+        "Le Corti Venete"
       ],
-      "is_available": 0,
+      "is_available": 1,
       "condition": null,
       "url": "https://it.webuy.com/product-detail/?id=5030917043819",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-18",
       "last_price_change": null,
-      "last_availability_change": null,
+      "last_availability_change": "2026-12-18",
       "image_url": null,
       "box_id": "5030917043819",
       "price_history_30d": [],
@@ -296865,8 +296875,8 @@
       "current_price": 10.0,
       "cash_price": 2.0,
       "exchange_price": 3.0,
-      "ecom_quantity": 13,
-      "collection_quantity": 13,
+      "ecom_quantity": 14,
+      "collection_quantity": 14,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -300090,8 +300100,8 @@
       "current_price": 30.0,
       "cash_price": 15.0,
       "exchange_price": 20.0,
-      "ecom_quantity": 11,
-      "collection_quantity": 11,
+      "ecom_quantity": 10,
+      "collection_quantity": 10,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -300273,14 +300283,15 @@
       "current_price": 20.0,
       "cash_price": 10.0,
       "exchange_price": 13.0,
-      "ecom_quantity": 8,
-      "collection_quantity": 8,
+      "ecom_quantity": 7,
+      "collection_quantity": 7,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
         "Reggio Emilia San Pietro",
         "Parma Repubblica",
         "The Wow Side",
+        "Le Corti Venete",
         "Merlata Bloom"
       ],
       "is_available": 1,
@@ -305252,8 +305263,8 @@
       "current_price": 28.0,
       "cash_price": 14.0,
       "exchange_price": 18.0,
-      "ecom_quantity": 29,
-      "collection_quantity": 29,
+      "ecom_quantity": 28,
+      "collection_quantity": 28,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -306640,8 +306651,8 @@
       "current_price": 25.0,
       "cash_price": 12.0,
       "exchange_price": 16.0,
-      "ecom_quantity": 26,
-      "collection_quantity": 26,
+      "ecom_quantity": 24,
+      "collection_quantity": 24,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -307374,14 +307385,15 @@
       "current_price": 15.0,
       "cash_price": 7.0,
       "exchange_price": 10.0,
-      "ecom_quantity": 9,
-      "collection_quantity": 9,
+      "ecom_quantity": 8,
+      "collection_quantity": 8,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
         "Parma Repubblica",
+        "Gran Roma",
         "La Romanina",
         "Le Corti Venete"
       ],
@@ -307482,10 +307494,11 @@
       "current_price": 45.0,
       "cash_price": 22.0,
       "exchange_price": 30.0,
-      "ecom_quantity": 3,
-      "collection_quantity": 3,
+      "ecom_quantity": 2,
+      "collection_quantity": 2,
       "out_of_stock_stores": [
         "RMA CENTRE",
+        "Bologna Amendola",
         "IT Ecommerce",
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
@@ -308060,8 +308073,8 @@
       "current_price": 18.0,
       "cash_price": 9.0,
       "exchange_price": 12.0,
-      "ecom_quantity": 2,
-      "collection_quantity": 2,
+      "ecom_quantity": 1,
+      "collection_quantity": 1,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -308069,6 +308082,7 @@
         "Reggio Emilia San Pietro",
         "Parma Repubblica",
         "Milano Viale Tunisia",
+        "Gran Roma",
         "La Romanina",
         "The Wow Side",
         "Le Corti Venete",
@@ -310257,8 +310271,8 @@
       "current_price": 12.0,
       "cash_price": 3.0,
       "exchange_price": 4.0,
-      "ecom_quantity": 48,
-      "collection_quantity": 48,
+      "ecom_quantity": 49,
+      "collection_quantity": 49,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -310312,8 +310326,8 @@
       "current_price": 30.0,
       "cash_price": 7.0,
       "exchange_price": 12.0,
-      "ecom_quantity": 16,
-      "collection_quantity": 16,
+      "ecom_quantity": 15,
+      "collection_quantity": 15,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -311095,8 +311109,8 @@
       "current_price": 15.0,
       "cash_price": 7.0,
       "exchange_price": 10.0,
-      "ecom_quantity": 2,
-      "collection_quantity": 2,
+      "ecom_quantity": 4,
+      "collection_quantity": 4,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -311136,8 +311150,8 @@
       "current_price": 6.0,
       "cash_price": 3.0,
       "exchange_price": 4.0,
-      "ecom_quantity": 10,
-      "collection_quantity": 10,
+      "ecom_quantity": 12,
+      "collection_quantity": 12,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -311197,8 +311211,8 @@
       "current_price": 6.0,
       "cash_price": 1.5,
       "exchange_price": 2.0,
-      "ecom_quantity": 9,
-      "collection_quantity": 9,
+      "ecom_quantity": 10,
+      "collection_quantity": 10,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -311228,8 +311242,8 @@
       "current_price": 5.0,
       "cash_price": 2.0,
       "exchange_price": 3.0,
-      "ecom_quantity": 19,
-      "collection_quantity": 19,
+      "ecom_quantity": 21,
+      "collection_quantity": 21,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -311258,8 +311272,8 @@
       "current_price": 10.0,
       "cash_price": 2.0,
       "exchange_price": 4.0,
-      "ecom_quantity": 35,
-      "collection_quantity": 35,
+      "ecom_quantity": 36,
+      "collection_quantity": 36,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -315249,8 +315263,8 @@
       "current_price": 15.0,
       "cash_price": 7.0,
       "exchange_price": 10.0,
-      "ecom_quantity": 6,
-      "collection_quantity": 6,
+      "ecom_quantity": 7,
+      "collection_quantity": 7,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -315258,8 +315272,7 @@
         "Milano Viale Tunisia",
         "Gran Roma",
         "La Romanina",
-        "Le Corti Venete",
-        "Merlata Bloom"
+        "Le Corti Venete"
       ],
       "is_available": 1,
       "condition": null,
@@ -315399,8 +315412,8 @@
       "current_price": 28.0,
       "cash_price": 14.0,
       "exchange_price": 18.0,
-      "ecom_quantity": 10,
-      "collection_quantity": 10,
+      "ecom_quantity": 11,
+      "collection_quantity": 11,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -315469,8 +315482,8 @@
       "current_price": 35.0,
       "cash_price": 17.0,
       "exchange_price": 23.0,
-      "ecom_quantity": 3,
-      "collection_quantity": 3,
+      "ecom_quantity": 4,
+      "collection_quantity": 4,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -317208,13 +317221,14 @@
       "current_price": 15.0,
       "cash_price": 7.0,
       "exchange_price": 10.0,
-      "ecom_quantity": 5,
-      "collection_quantity": 5,
+      "ecom_quantity": 4,
+      "collection_quantity": 4,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
         "IT Ecommerce",
         "Reggio Emilia San Pietro",
+        "Parma Repubblica",
         "La Romanina",
         "The Wow Side",
         "Le Corti Venete",
@@ -317240,8 +317254,8 @@
       "current_price": 28.0,
       "cash_price": 14.0,
       "exchange_price": 18.0,
-      "ecom_quantity": 5,
-      "collection_quantity": 5,
+      "ecom_quantity": 4,
+      "collection_quantity": 4,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -317398,14 +317412,15 @@
       "current_price": 12.0,
       "cash_price": 6.0,
       "exchange_price": 8.0,
-      "ecom_quantity": 14,
-      "collection_quantity": 14,
+      "ecom_quantity": 13,
+      "collection_quantity": 13,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
-        "The Wow Side"
+        "The Wow Side",
+        "Le Corti Venete"
       ],
       "is_available": 1,
       "condition": null,
@@ -319440,16 +319455,16 @@
       "current_price": 45.0,
       "cash_price": 22.0,
       "exchange_price": 30.0,
-      "ecom_quantity": 11,
-      "collection_quantity": 11,
+      "ecom_quantity": 10,
+      "collection_quantity": 10,
       "out_of_stock_stores": [
         "RMA CENTRE",
-        "Bologna Amendola",
         "IT Ecommerce",
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
         "Parma Repubblica",
         "Milano Viale Tunisia",
+        "La Romanina",
         "The Wow Side",
         "Le Corti Venete",
         "Merlata Bloom"
@@ -319749,8 +319764,8 @@
       "current_price": 40.0,
       "cash_price": 20.0,
       "exchange_price": 26.0,
-      "ecom_quantity": 31,
-      "collection_quantity": 31,
+      "ecom_quantity": 32,
+      "collection_quantity": 32,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -319778,8 +319793,8 @@
       "current_price": 48.0,
       "cash_price": 24.0,
       "exchange_price": 32.0,
-      "ecom_quantity": 28,
-      "collection_quantity": 28,
+      "ecom_quantity": 29,
+      "collection_quantity": 29,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -319840,8 +319855,8 @@
       "current_price": 10.0,
       "cash_price": 5.0,
       "exchange_price": 6.0,
-      "ecom_quantity": 11,
-      "collection_quantity": 11,
+      "ecom_quantity": 10,
+      "collection_quantity": 10,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -321550,8 +321565,8 @@
       "current_price": 15.0,
       "cash_price": 7.0,
       "exchange_price": 10.0,
-      "ecom_quantity": 27,
-      "collection_quantity": 27,
+      "ecom_quantity": 26,
+      "collection_quantity": 26,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -321615,8 +321630,8 @@
       "current_price": 15.0,
       "cash_price": 7.0,
       "exchange_price": 10.0,
-      "ecom_quantity": 23,
-      "collection_quantity": 23,
+      "ecom_quantity": 22,
+      "collection_quantity": 22,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -321701,8 +321716,8 @@
       "current_price": 35.0,
       "cash_price": 17.0,
       "exchange_price": 23.0,
-      "ecom_quantity": 16,
-      "collection_quantity": 16,
+      "ecom_quantity": 15,
+      "collection_quantity": 15,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -321730,8 +321745,8 @@
       "current_price": 32.0,
       "cash_price": 16.0,
       "exchange_price": 21.0,
-      "ecom_quantity": 27,
-      "collection_quantity": 27,
+      "ecom_quantity": 26,
+      "collection_quantity": 26,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -322255,8 +322270,8 @@
       "current_price": 35.0,
       "cash_price": 17.0,
       "exchange_price": 23.0,
-      "ecom_quantity": 2,
-      "collection_quantity": 2,
+      "ecom_quantity": 3,
+      "collection_quantity": 3,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -322266,8 +322281,7 @@
         "Gran Roma",
         "La Romanina",
         "The Wow Side",
-        "Le Corti Venete",
-        "Merlata Bloom"
+        "Le Corti Venete"
       ],
       "is_available": 1,
       "condition": null,
@@ -322397,7 +322411,8 @@
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
-        "Reggio Emilia San Pietro"
+        "Reggio Emilia San Pietro",
+        "Le Corti Venete"
       ],
       "is_available": 1,
       "condition": null,
@@ -322960,8 +322975,8 @@
       "current_price": 22.0,
       "cash_price": 11.0,
       "exchange_price": 14.0,
-      "ecom_quantity": 8,
-      "collection_quantity": 8,
+      "ecom_quantity": 7,
+      "collection_quantity": 7,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -322970,6 +322985,7 @@
         "Reggio Emilia San Pietro",
         "La Romanina",
         "The Wow Side",
+        "Le Corti Venete",
         "Merlata Bloom"
       ],
       "is_available": 1,
@@ -323303,8 +323319,8 @@
       "current_price": 22.0,
       "cash_price": 11.0,
       "exchange_price": 14.0,
-      "ecom_quantity": 3,
-      "collection_quantity": 3,
+      "ecom_quantity": 2,
+      "collection_quantity": 2,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -323313,6 +323329,7 @@
         "Reggio Emilia San Pietro",
         "Milano Viale Tunisia",
         "La Romanina",
+        "The Wow Side",
         "Le Corti Venete",
         "Merlata Bloom"
       ],
@@ -324968,8 +324985,8 @@
       "current_price": 20.0,
       "cash_price": 10.0,
       "exchange_price": 13.0,
-      "ecom_quantity": 4,
-      "collection_quantity": 4,
+      "ecom_quantity": 3,
+      "collection_quantity": 3,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -324978,6 +324995,7 @@
         "Parma Repubblica",
         "Milano Viale Tunisia",
         "Gran Roma",
+        "La Romanina",
         "The Wow Side",
         "Merlata Bloom"
       ],
@@ -326044,8 +326062,8 @@
       "current_price": 35.0,
       "cash_price": 17.0,
       "exchange_price": 23.0,
-      "ecom_quantity": 48,
-      "collection_quantity": 48,
+      "ecom_quantity": 47,
+      "collection_quantity": 47,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -328687,8 +328705,8 @@
       "current_price": 38.0,
       "cash_price": 19.0,
       "exchange_price": 25.0,
-      "ecom_quantity": 25,
-      "collection_quantity": 25,
+      "ecom_quantity": 24,
+      "collection_quantity": 24,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -331962,11 +331980,12 @@
       "current_price": 10.0,
       "cash_price": 5.0,
       "exchange_price": 6.0,
-      "ecom_quantity": 2,
-      "collection_quantity": 2,
+      "ecom_quantity": 1,
+      "collection_quantity": 1,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
+        "Bologna San Felice",
         "Reggio Emilia San Pietro",
         "Parma Repubblica",
         "Milano Viale Tunisia",
@@ -335940,11 +335959,12 @@
       "current_price": 55.0,
       "cash_price": 27.0,
       "exchange_price": 36.0,
-      "ecom_quantity": 16,
-      "collection_quantity": 16,
+      "ecom_quantity": 15,
+      "collection_quantity": 15,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
+        "Bologna San Felice",
         "Reggio Emilia San Pietro",
         "Parma Repubblica",
         "Milano Viale Tunisia"
@@ -338540,8 +338560,8 @@
       "current_price": 30.0,
       "cash_price": 15.0,
       "exchange_price": 20.0,
-      "ecom_quantity": 4,
-      "collection_quantity": 4,
+      "ecom_quantity": 3,
+      "collection_quantity": 3,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -338550,6 +338570,7 @@
         "Parma Repubblica",
         "Milano Viale Tunisia",
         "Gran Roma",
+        "La Romanina",
         "Le Corti Venete",
         "Merlata Bloom"
       ],
@@ -339032,8 +339053,8 @@
       "current_price": 12.0,
       "cash_price": 6.0,
       "exchange_price": 8.0,
-      "ecom_quantity": 12,
-      "collection_quantity": 12,
+      "ecom_quantity": 11,
+      "collection_quantity": 11,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -342535,8 +342556,8 @@
       "current_price": 40.0,
       "cash_price": 20.0,
       "exchange_price": 26.0,
-      "ecom_quantity": 0,
-      "collection_quantity": 0,
+      "ecom_quantity": 1,
+      "collection_quantity": 1,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -342548,16 +342569,15 @@
         "Gran Roma",
         "La Romanina",
         "The Wow Side",
-        "Le Corti Venete",
-        "Merlata Bloom"
+        "Le Corti Venete"
       ],
-      "is_available": 0,
+      "is_available": 1,
       "condition": null,
       "url": "https://it.webuy.com/product-detail/?id=810023030775",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-18",
       "last_price_change": null,
-      "last_availability_change": null,
+      "last_availability_change": "2026-12-18",
       "image_url": null,
       "box_id": "810023030775",
       "price_history_30d": [],
@@ -347546,8 +347566,8 @@
       "current_price": 3.5,
       "cash_price": 1.0,
       "exchange_price": 1.9,
-      "ecom_quantity": 9,
-      "collection_quantity": 9,
+      "ecom_quantity": 10,
+      "collection_quantity": 10,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -347583,8 +347603,8 @@
       "current_price": 6.0,
       "cash_price": 1.8,
       "exchange_price": 3.0,
-      "ecom_quantity": 6,
-      "collection_quantity": 6,
+      "ecom_quantity": 7,
+      "collection_quantity": 7,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -350665,8 +350685,8 @@
       "current_price": 8.0,
       "cash_price": 2.0,
       "exchange_price": 4.0,
-      "ecom_quantity": 17,
-      "collection_quantity": 17,
+      "ecom_quantity": 16,
+      "collection_quantity": 16,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -352785,8 +352805,8 @@
       "current_price": 4.0,
       "cash_price": 0.6,
       "exchange_price": 1.3,
-      "ecom_quantity": 10,
-      "collection_quantity": 10,
+      "ecom_quantity": 11,
+      "collection_quantity": 11,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -352991,15 +353011,14 @@
       "current_price": 15.0,
       "cash_price": 4.0,
       "exchange_price": 8.0,
-      "ecom_quantity": 2,
-      "collection_quantity": 2,
+      "ecom_quantity": 3,
+      "collection_quantity": 3,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
         "IT Ecommerce",
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
-        "Parma Repubblica",
         "Milano Viale Tunisia",
         "Gran Roma",
         "The Wow Side",
@@ -355014,14 +355033,13 @@
       "current_price": 15.0,
       "cash_price": 4.0,
       "exchange_price": 8.0,
-      "ecom_quantity": 7,
-      "collection_quantity": 7,
+      "ecom_quantity": 8,
+      "collection_quantity": 8,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
         "IT Ecommerce",
         "Reggio Emilia San Pietro",
-        "Parma Repubblica",
         "Le Corti Venete",
         "Merlata Bloom"
       ],
@@ -357983,6 +358001,7 @@
         "Milano Viale Tunisia",
         "Gran Roma",
         "La Romanina",
+        "The Wow Side",
         "Le Corti Venete"
       ],
       "is_available": 1,
@@ -358108,8 +358127,8 @@
       "current_price": 3.0,
       "cash_price": 0.4,
       "exchange_price": 0.9,
-      "ecom_quantity": 21,
-      "collection_quantity": 21,
+      "ecom_quantity": 22,
+      "collection_quantity": 22,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -359450,6 +359469,7 @@
         "Parma Repubblica",
         "Milano Viale Tunisia",
         "Gran Roma",
+        "La Romanina",
         "The Wow Side",
         "Merlata Bloom"
       ],
@@ -359750,8 +359770,8 @@
       "current_price": 2.5,
       "cash_price": 0.1,
       "exchange_price": 0.2,
-      "ecom_quantity": 2,
-      "collection_quantity": 2,
+      "ecom_quantity": 1,
+      "collection_quantity": 1,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -359759,6 +359779,7 @@
         "Reggio Emilia San Pietro",
         "Parma Repubblica",
         "Milano Viale Tunisia",
+        "Gran Roma",
         "La Romanina",
         "The Wow Side",
         "Le Corti Venete",
@@ -360904,8 +360925,8 @@
       "current_price": 5.0,
       "cash_price": 1.5,
       "exchange_price": 2.0,
-      "ecom_quantity": 5,
-      "collection_quantity": 5,
+      "ecom_quantity": 6,
+      "collection_quantity": 6,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -361190,8 +361211,8 @@
       "current_price": 15.0,
       "cash_price": 3.0,
       "exchange_price": 6.0,
-      "ecom_quantity": 29,
-      "collection_quantity": 29,
+      "ecom_quantity": 30,
+      "collection_quantity": 30,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -361490,13 +361511,12 @@
       "current_price": 2.0,
       "cash_price": 0.1,
       "exchange_price": 0.2,
-      "ecom_quantity": 14,
-      "collection_quantity": 14,
+      "ecom_quantity": 15,
+      "collection_quantity": 15,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
-        "Reggio Emilia San Pietro",
-        "Parma Repubblica"
+        "Reggio Emilia San Pietro"
       ],
       "is_available": 1,
       "condition": null,
@@ -363043,8 +363063,8 @@
       "current_price": 2.5,
       "cash_price": 0.1,
       "exchange_price": 0.2,
-      "ecom_quantity": 7,
-      "collection_quantity": 7,
+      "ecom_quantity": 8,
+      "collection_quantity": 8,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -367861,15 +367881,14 @@
       "current_price": 3.5,
       "cash_price": 0.5,
       "exchange_price": 1.1,
-      "ecom_quantity": 0,
-      "collection_quantity": 0,
+      "ecom_quantity": 1,
+      "collection_quantity": 1,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
         "IT Ecommerce",
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
-        "Parma Repubblica",
         "Milano Viale Tunisia",
         "Gran Roma",
         "La Romanina",
@@ -367877,13 +367896,13 @@
         "Le Corti Venete",
         "Merlata Bloom"
       ],
-      "is_available": 0,
+      "is_available": 1,
       "condition": null,
       "url": "https://it.webuy.com/product-detail/?id=3307212322690",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-18",
       "last_price_change": null,
-      "last_availability_change": null,
+      "last_availability_change": "2026-12-18",
       "image_url": null,
       "box_id": "3307212322690",
       "price_history_30d": [],
@@ -368315,14 +368334,15 @@
       "current_price": 8.0,
       "cash_price": 2.0,
       "exchange_price": 4.0,
-      "ecom_quantity": 6,
-      "collection_quantity": 6,
+      "ecom_quantity": 5,
+      "collection_quantity": 5,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
         "IT Ecommerce",
         "Reggio Emilia San Pietro",
         "Milano Viale Tunisia",
+        "Gran Roma",
         "La Romanina",
         "Merlata Bloom"
       ],
@@ -368638,8 +368658,8 @@
       "current_price": 4.0,
       "cash_price": 1.2,
       "exchange_price": 2.0,
-      "ecom_quantity": 7,
-      "collection_quantity": 7,
+      "ecom_quantity": 8,
+      "collection_quantity": 8,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -371686,14 +371706,13 @@
       "current_price": 4.0,
       "cash_price": 0.6,
       "exchange_price": 1.3,
-      "ecom_quantity": 5,
-      "collection_quantity": 5,
+      "ecom_quantity": 6,
+      "collection_quantity": 6,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
-        "Parma Repubblica",
         "The Wow Side",
         "Le Corti Venete",
         "Merlata Bloom"
@@ -377125,13 +377144,12 @@
       "current_price": 12.0,
       "cash_price": 3.0,
       "exchange_price": 6.0,
-      "ecom_quantity": 21,
-      "collection_quantity": 21,
+      "ecom_quantity": 22,
+      "collection_quantity": 22,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
         "Reggio Emilia San Pietro",
-        "Parma Repubblica",
         "La Romanina"
       ],
       "is_available": 1,
@@ -377254,7 +377272,6 @@
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
-        "Bologna San Felice",
         "Reggio Emilia San Pietro"
       ],
       "is_available": 1,
@@ -381309,8 +381326,8 @@
       "current_price": 2.5,
       "cash_price": 0.1,
       "exchange_price": 0.2,
-      "ecom_quantity": 9,
-      "collection_quantity": 9,
+      "ecom_quantity": 8,
+      "collection_quantity": 8,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -381917,8 +381934,8 @@
       "current_price": 6.0,
       "cash_price": 1.8,
       "exchange_price": 3.0,
-      "ecom_quantity": 1,
-      "collection_quantity": 1,
+      "ecom_quantity": 0,
+      "collection_quantity": 0,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -381932,13 +381949,13 @@
         "Le Corti Venete",
         "Merlata Bloom"
       ],
-      "is_available": 1,
+      "is_available": 0,
       "condition": null,
       "url": "https://it.webuy.com/product-detail/?id=5030944110355",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-18",
       "last_price_change": "2026-11-26",
-      "last_availability_change": "2026-12-15",
+      "last_availability_change": "2026-12-18",
       "image_url": null,
       "box_id": "5030944110355",
       "price_history_30d": [
@@ -382028,8 +382045,8 @@
       "current_price": 12.0,
       "cash_price": 3.0,
       "exchange_price": 6.0,
-      "ecom_quantity": 0,
-      "collection_quantity": 0,
+      "ecom_quantity": 2,
+      "collection_quantity": 2,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -382043,13 +382060,13 @@
         "Le Corti Venete",
         "Merlata Bloom"
       ],
-      "is_available": 0,
+      "is_available": 1,
       "condition": null,
       "url": "https://it.webuy.com/product-detail/?id=045496336325",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-18",
       "last_price_change": "2026-11-26",
-      "last_availability_change": "2026-12-16",
+      "last_availability_change": "2026-12-18",
       "image_url": null,
       "box_id": "045496336325",
       "price_history_30d": [
@@ -406733,6 +406750,7 @@
         "IT Ecommerce",
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
+        "Parma Repubblica",
         "Le Corti Venete",
         "Merlata Bloom"
       ],
@@ -407079,8 +407097,8 @@
       "current_price": 20.0,
       "cash_price": 6.0,
       "exchange_price": 10.0,
-      "ecom_quantity": 5,
-      "collection_quantity": 5,
+      "ecom_quantity": 4,
+      "collection_quantity": 4,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -410601,8 +410619,8 @@
       "current_price": 25.0,
       "cash_price": 7.0,
       "exchange_price": 12.0,
-      "ecom_quantity": 1,
-      "collection_quantity": 1,
+      "ecom_quantity": 2,
+      "collection_quantity": 2,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -410613,7 +410631,6 @@
         "Milano Viale Tunisia",
         "Gran Roma",
         "La Romanina",
-        "The Wow Side",
         "Le Corti Venete"
       ],
       "is_available": 1,
@@ -416652,8 +416669,8 @@
       "current_price": 8.0,
       "cash_price": 2.0,
       "exchange_price": 4.0,
-      "ecom_quantity": 2,
-      "collection_quantity": 2,
+      "ecom_quantity": 1,
+      "collection_quantity": 1,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -426393,16 +426410,15 @@
       "current_price": 4.0,
       "cash_price": 1.0,
       "exchange_price": 1.6,
-      "ecom_quantity": 8,
-      "collection_quantity": 8,
+      "ecom_quantity": 9,
+      "collection_quantity": 9,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
         "IT Ecommerce",
         "Reggio Emilia San Pietro",
         "Parma Repubblica",
-        "The Wow Side",
-        "Merlata Bloom"
+        "The Wow Side"
       ],
       "is_available": 1,
       "condition": null,
@@ -426940,8 +426956,8 @@
       "current_price": 8.0,
       "cash_price": 2.0,
       "exchange_price": 4.0,
-      "ecom_quantity": 14,
-      "collection_quantity": 14,
+      "ecom_quantity": 15,
+      "collection_quantity": 15,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -427012,8 +427028,8 @@
       "current_price": 6.0,
       "cash_price": 1.8,
       "exchange_price": 3.0,
-      "ecom_quantity": 10,
-      "collection_quantity": 10,
+      "ecom_quantity": 11,
+      "collection_quantity": 11,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -427643,8 +427659,8 @@
       "current_price": 6.0,
       "cash_price": 1.8,
       "exchange_price": 3.0,
-      "ecom_quantity": 10,
-      "collection_quantity": 10,
+      "ecom_quantity": 9,
+      "collection_quantity": 9,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -428500,8 +428516,8 @@
       "current_price": 6.0,
       "cash_price": 1.8,
       "exchange_price": 3.0,
-      "ecom_quantity": 2,
-      "collection_quantity": 2,
+      "ecom_quantity": 3,
+      "collection_quantity": 3,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -428509,7 +428525,6 @@
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
         "Parma Repubblica",
-        "Milano Viale Tunisia",
         "Gran Roma",
         "Le Corti Venete",
         "Merlata Bloom"
@@ -430450,8 +430465,8 @@
       "current_price": 3.0,
       "cash_price": 0.7,
       "exchange_price": 1.2,
-      "ecom_quantity": 12,
-      "collection_quantity": 12,
+      "ecom_quantity": 11,
+      "collection_quantity": 11,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -430522,8 +430537,8 @@
       "current_price": 4.0,
       "cash_price": 1.0,
       "exchange_price": 1.6,
-      "ecom_quantity": 10,
-      "collection_quantity": 10,
+      "ecom_quantity": 9,
+      "collection_quantity": 9,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -433973,12 +433988,13 @@
       "current_price": 3.0,
       "cash_price": 0.7,
       "exchange_price": 1.2,
-      "ecom_quantity": 4,
-      "collection_quantity": 4,
+      "ecom_quantity": 3,
+      "collection_quantity": 3,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
         "IT Ecommerce",
+        "Bologna San Felice",
         "Reggio Emilia San Pietro",
         "Parma Repubblica",
         "Gran Roma",
@@ -436508,8 +436524,8 @@
       "current_price": 6.0,
       "cash_price": 1.8,
       "exchange_price": 3.0,
-      "ecom_quantity": 9,
-      "collection_quantity": 9,
+      "ecom_quantity": 8,
+      "collection_quantity": 8,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -438251,8 +438267,8 @@
       "current_price": 8.0,
       "cash_price": 2.0,
       "exchange_price": 4.0,
-      "ecom_quantity": 15,
-      "collection_quantity": 15,
+      "ecom_quantity": 13,
+      "collection_quantity": 13,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -440411,8 +440427,8 @@
       "current_price": 3.0,
       "cash_price": 0.7,
       "exchange_price": 1.2,
-      "ecom_quantity": 14,
-      "collection_quantity": 14,
+      "ecom_quantity": 13,
+      "collection_quantity": 13,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -450887,14 +450903,8 @@
       "last_availability_change": "2026-12-04",
       "image_url": null,
       "box_id": "9120080078407",
-      "price_history_30d": [
-        {
-          "old_price": 15.0,
-          "new_price": 12.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2595,
@@ -451039,14 +451049,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5016488138161",
-      "price_history_30d": [
-        {
-          "old_price": 8.0,
-          "new_price": 6.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -25.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2599,
@@ -451115,14 +451119,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3391892027440",
-      "price_history_30d": [
-        {
-          "old_price": 25.0,
-          "new_price": 22.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -12.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2601,
@@ -451255,14 +451253,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5056635603289",
-      "price_history_30d": [
-        {
-          "old_price": 18.0,
-          "new_price": 15.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -16.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2605,
@@ -451344,15 +451336,17 @@
       "current_price": 10.0,
       "cash_price": 4.0,
       "exchange_price": 5.0,
-      "ecom_quantity": 5,
-      "collection_quantity": 5,
+      "ecom_quantity": 3,
+      "collection_quantity": 3,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
         "IT Ecommerce",
         "Reggio Emilia San Pietro",
         "Milano Viale Tunisia",
+        "Gran Roma",
         "La Romanina",
+        "The Wow Side",
         "Le Corti Venete",
         "Merlata Bloom"
       ],
@@ -451504,14 +451498,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5026555361484",
-      "price_history_30d": [
-        {
-          "old_price": 6.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": 33.33
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2612,
@@ -451679,14 +451667,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5030917295683",
-      "price_history_30d": [
-        {
-          "old_price": 22.0,
-          "new_price": 20.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -9.09
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2617,
@@ -451719,14 +451701,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3665962014822",
-      "price_history_30d": [
-        {
-          "old_price": 5.0,
-          "new_price": 4.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2618,
@@ -451760,14 +451736,8 @@
       "last_availability_change": "2026-11-21",
       "image_url": null,
       "box_id": "4020628711573",
-      "price_history_30d": [
-        {
-          "old_price": 6.0,
-          "new_price": 5.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -16.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2619,
@@ -451870,14 +451840,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3307216269434",
-      "price_history_30d": [
-        {
-          "old_price": 28.0,
-          "new_price": 25.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -10.71
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2622,
@@ -451946,11 +451910,6 @@
           "old_price": 20.0,
           "new_price": 22.0,
           "changed_at": "2026-12-17 04:28:07"
-        },
-        {
-          "old_price": 18.0,
-          "new_price": 20.0,
-          "changed_at": "2026-11-18 05:43:23"
         }
       ],
       "price_trend_pct": 10.0
@@ -452058,14 +452017,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3391892023329",
-      "price_history_30d": [
-        {
-          "old_price": 22.0,
-          "new_price": 25.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": 13.64
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2627,
@@ -452206,14 +452159,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "4020628682132",
-      "price_history_30d": [
-        {
-          "old_price": 10.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2631,
@@ -452283,14 +452230,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5055277053438",
-      "price_history_30d": [
-        {
-          "old_price": 30.0,
-          "new_price": 28.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -6.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2633,
@@ -452323,14 +452264,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5055277045563",
-      "price_history_30d": [
-        {
-          "old_price": 12.0,
-          "new_price": 15.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": 25.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2634,
@@ -452441,14 +452376,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5021290094130",
-      "price_history_30d": [
-        {
-          "old_price": 10.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2637,
@@ -452558,14 +452487,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "4020628678203",
-      "price_history_30d": [
-        {
-          "old_price": 6.0,
-          "new_price": 5.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -16.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2639,
@@ -452651,13 +452574,12 @@
       "current_price": 12.0,
       "cash_price": 4.0,
       "exchange_price": 6.0,
-      "ecom_quantity": 8,
-      "collection_quantity": 8,
+      "ecom_quantity": 9,
+      "collection_quantity": 9,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
         "IT Ecommerce",
-        "Bologna San Felice",
         "Reggio Emilia San Pietro",
         "Gran Roma",
         "La Romanina",
@@ -452720,8 +452642,8 @@
       "current_price": 5.0,
       "cash_price": 2.0,
       "exchange_price": 2.0,
-      "ecom_quantity": 20,
-      "collection_quantity": 20,
+      "ecom_quantity": 19,
+      "collection_quantity": 19,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -452839,14 +452761,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3391892017762",
-      "price_history_30d": [
-        {
-          "old_price": 25.0,
-          "new_price": 28.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": 12.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2646,
@@ -452879,14 +452795,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3391892034899",
-      "price_history_30d": [
-        {
-          "old_price": 25.0,
-          "new_price": 22.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -12.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2647,
@@ -452920,14 +452830,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "9120080077172",
-      "price_history_30d": [
-        {
-          "old_price": 6.0,
-          "new_price": 5.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -16.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2648,
@@ -452961,14 +452865,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "9120131601349",
-      "price_history_30d": [
-        {
-          "old_price": 22.0,
-          "new_price": 20.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -9.09
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2649,
@@ -453037,14 +452935,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3512899958456",
-      "price_history_30d": [
-        {
-          "old_price": 10.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2651,
@@ -453186,14 +453078,8 @@
       "last_availability_change": "2026-12-05",
       "image_url": null,
       "box_id": "5030949125347",
-      "price_history_30d": [
-        {
-          "old_price": 25.0,
-          "new_price": 20.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2655,
@@ -453225,14 +453111,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5056208822420",
-      "price_history_30d": [
-        {
-          "old_price": 6.0,
-          "new_price": 5.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -16.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2656,
@@ -453375,14 +453255,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "4064635510057",
-      "price_history_30d": [
-        {
-          "old_price": 22.0,
-          "new_price": 20.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -9.09
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2660,
@@ -453417,14 +453291,8 @@
       "last_availability_change": "2026-11-14",
       "image_url": null,
       "box_id": "5016488139397",
-      "price_history_30d": [
-        {
-          "old_price": 28.0,
-          "new_price": 30.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": 7.14
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2661,
@@ -453453,14 +453321,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "0889842392470",
-      "price_history_30d": [
-        {
-          "old_price": 30.0,
-          "new_price": 25.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -16.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2662,
@@ -453566,14 +453428,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3665962024852",
-      "price_history_30d": [
-        {
-          "old_price": 8.0,
-          "new_price": 6.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -25.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2665,
@@ -453605,14 +453461,8 @@
       "last_availability_change": "2026-12-04",
       "image_url": null,
       "box_id": "889842519174",
-      "price_history_30d": [
-        {
-          "old_price": 18.0,
-          "new_price": 20.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": 11.11
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2666,
@@ -453759,14 +453609,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5026555366007",
-      "price_history_30d": [
-        {
-          "old_price": 22.0,
-          "new_price": 28.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": 27.27
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2670,
@@ -453836,14 +453680,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5030946124923",
-      "price_history_30d": [
-        {
-          "old_price": 10.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2672,
@@ -453986,11 +453824,6 @@
           "old_price": 22.0,
           "new_price": 25.0,
           "changed_at": "2026-12-17 04:28:07"
-        },
-        {
-          "old_price": 18.0,
-          "new_price": 22.0,
-          "changed_at": "2026-11-18 05:43:23"
         }
       ],
       "price_trend_pct": 13.64
@@ -454028,14 +453861,8 @@
       "last_availability_change": "2026-12-16",
       "image_url": null,
       "box_id": "5060760887469",
-      "price_history_30d": [
-        {
-          "old_price": 10.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2677,
@@ -454276,11 +454103,6 @@
           "old_price": 25.0,
           "new_price": 20.0,
           "changed_at": "2026-12-17 04:28:07"
-        },
-        {
-          "old_price": 28.0,
-          "new_price": 25.0,
-          "changed_at": "2026-11-18 05:43:23"
         }
       ],
       "price_trend_pct": -20.0
@@ -454349,14 +454171,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3307216210689",
-      "price_history_30d": [
-        {
-          "old_price": 15.0,
-          "new_price": 12.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2686,
@@ -454426,14 +454242,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5056208817877",
-      "price_history_30d": [
-        {
-          "old_price": 15.0,
-          "new_price": 12.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2689,
@@ -454468,14 +454278,8 @@
       "last_availability_change": "2026-11-21",
       "image_url": null,
       "box_id": "3391892022483",
-      "price_history_30d": [
-        {
-          "old_price": 6.0,
-          "new_price": 5.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -16.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2690,
@@ -454613,14 +454417,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5056208821652",
-      "price_history_30d": [
-        {
-          "old_price": 40.0,
-          "new_price": 35.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -12.5
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2693,
@@ -454654,14 +454452,8 @@
       "last_availability_change": "2026-11-11",
       "image_url": null,
       "box_id": "505527704921",
-      "price_history_30d": [
-        {
-          "old_price": 15.0,
-          "new_price": 18.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": 20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2694,
@@ -454696,14 +454488,8 @@
       "last_availability_change": "2026-11-25",
       "image_url": null,
       "box_id": "3391892010992",
-      "price_history_30d": [
-        {
-          "old_price": 12.0,
-          "new_price": 10.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -16.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2695,
@@ -454777,14 +454563,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5055277044306",
-      "price_history_30d": [
-        {
-          "old_price": 22.0,
-          "new_price": 20.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -9.09
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2697,
@@ -454816,14 +454596,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "4020628729554",
-      "price_history_30d": [
-        {
-          "old_price": 8.0,
-          "new_price": 6.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -25.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2698,
@@ -454863,11 +454637,6 @@
           "old_price": 25.0,
           "new_price": 35.0,
           "changed_at": "2026-12-17 04:28:07"
-        },
-        {
-          "old_price": 20.0,
-          "new_price": 25.0,
-          "changed_at": "2026-11-18 05:43:23"
         }
       ],
       "price_trend_pct": 40.0
@@ -454940,14 +454709,8 @@
       "last_availability_change": "2026-12-06",
       "image_url": null,
       "box_id": "4020628696771",
-      "price_history_30d": [
-        {
-          "old_price": 18.0,
-          "new_price": 15.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -16.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 13851,
@@ -455023,11 +454786,6 @@
           "old_price": 28.0,
           "new_price": 25.0,
           "changed_at": "2026-12-17 04:28:07"
-        },
-        {
-          "old_price": 30.0,
-          "new_price": 28.0,
-          "changed_at": "2026-11-18 05:43:23"
         }
       ],
       "price_trend_pct": -10.71
@@ -455403,14 +455161,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3665962018035",
-      "price_history_30d": [
-        {
-          "old_price": 8.0,
-          "new_price": 6.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -25.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2711,
@@ -455444,14 +455196,8 @@
       "last_availability_change": "2026-11-21",
       "image_url": null,
       "box_id": "5061005352766",
-      "price_history_30d": [
-        {
-          "old_price": 30.0,
-          "new_price": 28.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -6.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2712,
@@ -455699,14 +455445,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5055277051526",
-      "price_history_30d": [
-        {
-          "old_price": 12.0,
-          "new_price": 10.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -16.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2719,
@@ -455739,14 +455479,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5056208808509",
-      "price_history_30d": [
-        {
-          "old_price": 8.0,
-          "new_price": 6.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -25.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2720,
@@ -456084,14 +455818,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5055060974124",
-      "price_history_30d": [
-        {
-          "old_price": 12.0,
-          "new_price": 10.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -16.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2730,
@@ -456297,14 +456025,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3391892013443",
-      "price_history_30d": [
-        {
-          "old_price": 8.0,
-          "new_price": 6.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -25.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2736,
@@ -456518,14 +456240,8 @@
       "last_availability_change": "2026-11-21",
       "image_url": null,
       "box_id": "5026555369244",
-      "price_history_30d": [
-        {
-          "old_price": 42.0,
-          "new_price": 38.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -9.52
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2741,
@@ -456559,14 +456275,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5056208814012",
-      "price_history_30d": [
-        {
-          "old_price": 25.0,
-          "new_price": 20.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2742,
@@ -456596,14 +456306,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5055277048489",
-      "price_history_30d": [
-        {
-          "old_price": 25.0,
-          "new_price": 22.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -12.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2743,
@@ -456708,14 +456412,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5055277054374",
-      "price_history_30d": [
-        {
-          "old_price": 38.0,
-          "new_price": 35.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -7.89
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2746,
@@ -456825,14 +456523,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5021290094451",
-      "price_history_30d": [
-        {
-          "old_price": 20.0,
-          "new_price": 18.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -10.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2749,
@@ -457086,14 +456778,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3665962020274",
-      "price_history_30d": [
-        {
-          "old_price": 18.0,
-          "new_price": 15.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -16.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2761,
@@ -457162,14 +456848,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3391892006544",
-      "price_history_30d": [
-        {
-          "old_price": 15.0,
-          "new_price": 12.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 13825,
@@ -457288,14 +456968,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5026555369008",
-      "price_history_30d": [
-        {
-          "old_price": 15.0,
-          "new_price": 12.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2758,
@@ -457442,14 +457116,8 @@
       "last_availability_change": "2026-12-04",
       "image_url": null,
       "box_id": "3701403100850",
-      "price_history_30d": [
-        {
-          "old_price": 18.0,
-          "new_price": 15.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -16.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2763,
@@ -457661,14 +457329,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3307216135388",
-      "price_history_30d": [
-        {
-          "old_price": 5.0,
-          "new_price": 6.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": 20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2767,
@@ -457703,14 +457365,8 @@
       "last_availability_change": "2026-11-06",
       "image_url": null,
       "box_id": "850942007212",
-      "price_history_30d": [
-        {
-          "old_price": 10.0,
-          "new_price": 15.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": 50.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2768,
@@ -459732,8 +459388,8 @@
       "current_price": 4.0,
       "cash_price": 1.0,
       "exchange_price": 1.6,
-      "ecom_quantity": 11,
-      "collection_quantity": 11,
+      "ecom_quantity": 12,
+      "collection_quantity": 12,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -459762,8 +459418,8 @@
       "current_price": 8.0,
       "cash_price": 3.0,
       "exchange_price": 4.0,
-      "ecom_quantity": 3,
-      "collection_quantity": 3,
+      "ecom_quantity": 4,
+      "collection_quantity": 4,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -459773,8 +459429,7 @@
         "Parma Repubblica",
         "Milano Viale Tunisia",
         "Gran Roma",
-        "La Romanina",
-        "Merlata Bloom"
+        "La Romanina"
       ],
       "is_available": 1,
       "condition": null,
@@ -459956,8 +459611,8 @@
       "current_price": 8.0,
       "cash_price": 3.0,
       "exchange_price": 4.0,
-      "ecom_quantity": 0,
-      "collection_quantity": 0,
+      "ecom_quantity": 1,
+      "collection_quantity": 1,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -459969,16 +459624,15 @@
         "Gran Roma",
         "La Romanina",
         "The Wow Side",
-        "Le Corti Venete",
-        "Merlata Bloom"
+        "Le Corti Venete"
       ],
-      "is_available": 0,
+      "is_available": 1,
       "condition": null,
       "url": "https://it.webuy.com/product-detail/?id=4020628694937",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-18",
       "last_price_change": null,
-      "last_availability_change": null,
+      "last_availability_change": "2026-12-18",
       "image_url": null,
       "box_id": "4020628694937",
       "price_history_30d": [],
@@ -460605,8 +460259,8 @@
       "current_price": 5.0,
       "cash_price": 2.0,
       "exchange_price": 2.0,
-      "ecom_quantity": 11,
-      "collection_quantity": 11,
+      "ecom_quantity": 12,
+      "collection_quantity": 12,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -460764,8 +460418,8 @@
       "current_price": 6.0,
       "cash_price": 2.0,
       "exchange_price": 3.0,
-      "ecom_quantity": 16,
-      "collection_quantity": 16,
+      "ecom_quantity": 15,
+      "collection_quantity": 15,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -463931,8 +463585,8 @@
       "current_price": 12.0,
       "cash_price": 4.0,
       "exchange_price": 6.0,
-      "ecom_quantity": 5,
-      "collection_quantity": 5,
+      "ecom_quantity": 6,
+      "collection_quantity": 6,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -463940,8 +463594,7 @@
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
         "Gran Roma",
-        "Le Corti Venete",
-        "Merlata Bloom"
+        "Le Corti Venete"
       ],
       "is_available": 1,
       "condition": null,
@@ -464036,6 +463689,7 @@
         "RMA CENTRE",
         "IT Ecommerce",
         "Reggio Emilia San Pietro",
+        "Parma Repubblica",
         "Milano Viale Tunisia",
         "Le Corti Venete"
       ],
@@ -464094,8 +463748,8 @@
       "current_price": 5.0,
       "cash_price": 2.0,
       "exchange_price": 2.0,
-      "ecom_quantity": 3,
-      "collection_quantity": 3,
+      "ecom_quantity": 2,
+      "collection_quantity": 2,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -464103,6 +463757,7 @@
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
         "Milano Viale Tunisia",
+        "Gran Roma",
         "La Romanina",
         "Le Corti Venete",
         "Merlata Bloom"
@@ -464953,13 +464608,12 @@
       "current_price": 2.0,
       "cash_price": 0.3,
       "exchange_price": 0.6,
-      "ecom_quantity": 27,
-      "collection_quantity": 27,
+      "ecom_quantity": 28,
+      "collection_quantity": 28,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
-        "Reggio Emilia San Pietro",
-        "Gran Roma"
+        "Reggio Emilia San Pietro"
       ],
       "is_available": 1,
       "condition": null,
@@ -464981,14 +464635,13 @@
       "current_price": 1.0,
       "cash_price": 0.01,
       "exchange_price": 0.1,
-      "ecom_quantity": 21,
-      "collection_quantity": 21,
+      "ecom_quantity": 22,
+      "collection_quantity": 22,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
         "IT Ecommerce",
-        "Reggio Emilia San Pietro",
-        "Gran Roma"
+        "Reggio Emilia San Pietro"
       ],
       "is_available": 1,
       "condition": null,
@@ -465010,8 +464663,8 @@
       "current_price": 1.0,
       "cash_price": 0.01,
       "exchange_price": 0.1,
-      "ecom_quantity": 21,
-      "collection_quantity": 21,
+      "ecom_quantity": 22,
+      "collection_quantity": 22,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -465040,8 +464693,8 @@
       "current_price": 1.0,
       "cash_price": 0.01,
       "exchange_price": 0.1,
-      "ecom_quantity": 46,
-      "collection_quantity": 46,
+      "ecom_quantity": 47,
+      "collection_quantity": 47,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -465756,8 +465409,8 @@
       "current_price": 8.0,
       "cash_price": 3.0,
       "exchange_price": 4.0,
-      "ecom_quantity": 0,
-      "collection_quantity": 0,
+      "ecom_quantity": 1,
+      "collection_quantity": 1,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -465769,16 +465422,15 @@
         "Gran Roma",
         "La Romanina",
         "The Wow Side",
-        "Le Corti Venete",
-        "Merlata Bloom"
+        "Le Corti Venete"
       ],
-      "is_available": 0,
+      "is_available": 1,
       "condition": null,
       "url": "https://it.webuy.com/product-detail/?id=3391892009187",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-18",
       "last_price_change": null,
-      "last_availability_change": null,
+      "last_availability_change": "2026-12-18",
       "image_url": null,
       "box_id": "3391892009187",
       "price_history_30d": [],
@@ -466143,15 +465795,14 @@
       "current_price": 15.0,
       "cash_price": 6.0,
       "exchange_price": 8.0,
-      "ecom_quantity": 17,
-      "collection_quantity": 17,
+      "ecom_quantity": 18,
+      "collection_quantity": 18,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
         "IT Ecommerce",
         "Reggio Emilia San Pietro",
-        "Gran Roma",
-        "Merlata Bloom"
+        "Gran Roma"
       ],
       "is_available": 1,
       "condition": null,
@@ -466410,6 +466061,7 @@
         "Parma Repubblica",
         "Milano Viale Tunisia",
         "Gran Roma",
+        "La Romanina",
         "The Wow Side",
         "Le Corti Venete",
         "Merlata Bloom"
@@ -466547,19 +466199,17 @@
       "current_price": 8.0,
       "cash_price": 3.0,
       "exchange_price": 4.0,
-      "ecom_quantity": 3,
-      "collection_quantity": 3,
+      "ecom_quantity": 5,
+      "collection_quantity": 5,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
         "IT Ecommerce",
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
-        "Gran Roma",
         "La Romanina",
         "The Wow Side",
-        "Le Corti Venete",
-        "Merlata Bloom"
+        "Le Corti Venete"
       ],
       "is_available": 1,
       "condition": null,
@@ -466581,8 +466231,8 @@
       "current_price": 3.5,
       "cash_price": 0.9,
       "exchange_price": 1.4,
-      "ecom_quantity": 9,
-      "collection_quantity": 9,
+      "ecom_quantity": 10,
+      "collection_quantity": 10,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -467589,8 +467239,8 @@
       "current_price": 4.0,
       "cash_price": 1.0,
       "exchange_price": 1.6,
-      "ecom_quantity": 2,
-      "collection_quantity": 2,
+      "ecom_quantity": 3,
+      "collection_quantity": 3,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -467598,7 +467248,6 @@
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
         "Milano Viale Tunisia",
-        "Gran Roma",
         "La Romanina",
         "Le Corti Venete",
         "Merlata Bloom"
@@ -470487,8 +470136,8 @@
       "current_price": 5.0,
       "cash_price": 2.0,
       "exchange_price": 2.0,
-      "ecom_quantity": 0,
-      "collection_quantity": 0,
+      "ecom_quantity": 1,
+      "collection_quantity": 1,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -470497,19 +470146,18 @@
         "Reggio Emilia San Pietro",
         "Parma Repubblica",
         "Milano Viale Tunisia",
-        "Gran Roma",
         "La Romanina",
         "The Wow Side",
         "Le Corti Venete",
         "Merlata Bloom"
       ],
-      "is_available": 0,
+      "is_available": 1,
       "condition": null,
       "url": "https://it.webuy.com/product-detail/?id=5030949111326",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-18",
       "last_price_change": null,
-      "last_availability_change": null,
+      "last_availability_change": "2026-12-18",
       "image_url": null,
       "box_id": "5030949111326",
       "price_history_30d": [],
@@ -470523,14 +470171,13 @@
       "current_price": 10.0,
       "cash_price": 4.0,
       "exchange_price": 5.0,
-      "ecom_quantity": 10,
-      "collection_quantity": 10,
+      "ecom_quantity": 11,
+      "collection_quantity": 11,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
         "Reggio Emilia San Pietro",
         "Milano Viale Tunisia",
-        "Gran Roma",
         "La Romanina",
         "The Wow Side"
       ],
@@ -471533,15 +471180,14 @@
       "current_price": 8.0,
       "cash_price": 3.0,
       "exchange_price": 4.0,
-      "ecom_quantity": 9,
-      "collection_quantity": 9,
+      "ecom_quantity": 10,
+      "collection_quantity": 10,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
-        "Milano Viale Tunisia",
-        "Gran Roma"
+        "Milano Viale Tunisia"
       ],
       "is_available": 1,
       "condition": null,
@@ -472894,8 +472540,8 @@
       "current_price": 4.0,
       "cash_price": 1.0,
       "exchange_price": 1.6,
-      "ecom_quantity": 1,
-      "collection_quantity": 1,
+      "ecom_quantity": 2,
+      "collection_quantity": 2,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -472903,7 +472549,6 @@
         "Reggio Emilia San Pietro",
         "Parma Repubblica",
         "Milano Viale Tunisia",
-        "Gran Roma",
         "La Romanina",
         "The Wow Side",
         "Le Corti Venete",
@@ -473216,8 +472861,8 @@
       "current_price": 10.0,
       "cash_price": 4.0,
       "exchange_price": 5.0,
-      "ecom_quantity": 3,
-      "collection_quantity": 3,
+      "ecom_quantity": 4,
+      "collection_quantity": 4,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -473225,7 +472870,6 @@
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
         "Milano Viale Tunisia",
-        "Gran Roma",
         "The Wow Side",
         "Merlata Bloom"
       ],
@@ -473281,8 +472925,8 @@
       "current_price": 5.0,
       "cash_price": 2.0,
       "exchange_price": 2.0,
-      "ecom_quantity": 9,
-      "collection_quantity": 9,
+      "ecom_quantity": 10,
+      "collection_quantity": 10,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -473930,8 +473574,8 @@
       "current_price": 5.0,
       "cash_price": 2.0,
       "exchange_price": 2.0,
-      "ecom_quantity": 0,
-      "collection_quantity": 0,
+      "ecom_quantity": 1,
+      "collection_quantity": 1,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -473940,19 +473584,18 @@
         "Reggio Emilia San Pietro",
         "Parma Repubblica",
         "Milano Viale Tunisia",
-        "Gran Roma",
         "La Romanina",
         "The Wow Side",
         "Le Corti Venete",
         "Merlata Bloom"
       ],
-      "is_available": 0,
+      "is_available": 1,
       "condition": null,
       "url": "https://it.webuy.com/product-detail/?id=4020628773960",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-18",
       "last_price_change": null,
-      "last_availability_change": null,
+      "last_availability_change": "2026-12-18",
       "image_url": null,
       "box_id": "4020628773960",
       "price_history_30d": [],
@@ -475137,8 +474780,8 @@
       "current_price": 8.0,
       "cash_price": 3.0,
       "exchange_price": 4.0,
-      "ecom_quantity": 11,
-      "collection_quantity": 11,
+      "ecom_quantity": 12,
+      "collection_quantity": 12,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -475574,8 +475217,8 @@
       "current_price": 18.0,
       "cash_price": 7.0,
       "exchange_price": 9.0,
-      "ecom_quantity": 9,
-      "collection_quantity": 9,
+      "ecom_quantity": 10,
+      "collection_quantity": 10,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -476224,8 +475867,8 @@
       "current_price": 3.0,
       "cash_price": 0.7,
       "exchange_price": 1.2,
-      "ecom_quantity": 3,
-      "collection_quantity": 3,
+      "ecom_quantity": 2,
+      "collection_quantity": 2,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -476233,6 +475876,7 @@
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
         "Milano Viale Tunisia",
+        "Gran Roma",
         "La Romanina",
         "The Wow Side",
         "Merlata Bloom"
@@ -477558,8 +477202,8 @@
       "current_price": 5.0,
       "cash_price": 2.0,
       "exchange_price": 2.0,
-      "ecom_quantity": 1,
-      "collection_quantity": 1,
+      "ecom_quantity": 0,
+      "collection_quantity": 0,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -477573,13 +477217,13 @@
         "Le Corti Venete",
         "Merlata Bloom"
       ],
-      "is_available": 1,
+      "is_available": 0,
       "condition": null,
       "url": "https://it.webuy.com/product-detail/?id=9120080070562",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-18",
       "last_price_change": null,
-      "last_availability_change": "2026-12-16",
+      "last_availability_change": "2026-12-18",
       "image_url": null,
       "box_id": "9120080070562",
       "price_history_30d": [],
@@ -478538,16 +478182,15 @@
       "current_price": 4.0,
       "cash_price": 1.0,
       "exchange_price": 1.6,
-      "ecom_quantity": 8,
-      "collection_quantity": 8,
+      "ecom_quantity": 9,
+      "collection_quantity": 9,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
         "IT Ecommerce",
         "Reggio Emilia San Pietro",
         "Milano Viale Tunisia",
-        "The Wow Side",
-        "Merlata Bloom"
+        "The Wow Side"
       ],
       "is_available": 1,
       "condition": null,
@@ -478569,16 +478212,15 @@
       "current_price": 8.0,
       "cash_price": 3.0,
       "exchange_price": 4.0,
-      "ecom_quantity": 7,
-      "collection_quantity": 7,
+      "ecom_quantity": 8,
+      "collection_quantity": 8,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
         "Milano Viale Tunisia",
-        "Le Corti Venete",
-        "Merlata Bloom"
+        "Le Corti Venete"
       ],
       "is_available": 1,
       "condition": null,
@@ -479841,15 +479483,14 @@
       "current_price": 18.0,
       "cash_price": 7.0,
       "exchange_price": 9.0,
-      "ecom_quantity": 12,
-      "collection_quantity": 12,
+      "ecom_quantity": 13,
+      "collection_quantity": 13,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
         "IT Ecommerce",
         "Reggio Emilia San Pietro",
-        "Le Corti Venete",
-        "Merlata Bloom"
+        "Le Corti Venete"
       ],
       "is_available": 1,
       "condition": null,
@@ -480047,6 +479688,7 @@
         "IT Ecommerce",
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
+        "Parma Repubblica",
         "Gran Roma",
         "La Romanina",
         "The Wow Side",
@@ -481806,8 +481448,8 @@
       "current_price": 12.0,
       "cash_price": 4.0,
       "exchange_price": 6.0,
-      "ecom_quantity": 0,
-      "collection_quantity": 0,
+      "ecom_quantity": 1,
+      "collection_quantity": 1,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -481821,13 +481463,13 @@
         "Le Corti Venete",
         "Merlata Bloom"
       ],
-      "is_available": 0,
+      "is_available": 1,
       "condition": null,
       "url": "https://it.webuy.com/product-detail/?id=3499550375718",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-18",
       "last_price_change": "2026-12-02",
-      "last_availability_change": "2026-12-17",
+      "last_availability_change": "2026-12-18",
       "image_url": null,
       "box_id": "3499550375718",
       "price_history_30d": [
@@ -484167,14 +483809,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3701529508783",
-      "price_history_30d": [
-        {
-          "old_price": 35.0,
-          "new_price": 38.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": 8.57
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2775,
@@ -484208,14 +483844,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3701529505249",
-      "price_history_30d": [
-        {
-          "old_price": 12.0,
-          "new_price": 10.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -16.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2776,
@@ -484249,14 +483879,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5056635609441",
-      "price_history_30d": [
-        {
-          "old_price": 48.0,
-          "new_price": 42.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -12.5
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2777,
@@ -484329,14 +483953,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5061078710579",
-      "price_history_30d": [
-        {
-          "old_price": 40.0,
-          "new_price": 35.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -12.5
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2779,
@@ -484371,14 +483989,8 @@
       "last_availability_change": "2026-11-25",
       "image_url": null,
       "box_id": "3307216262565",
-      "price_history_30d": [
-        {
-          "old_price": 12.0,
-          "new_price": 10.0,
-          "changed_at": "2026-11-18 05:43:23"
-        }
-      ],
-      "price_trend_pct": -16.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2780,
@@ -484447,14 +484059,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3307216294214",
-      "price_history_30d": [
-        {
-          "old_price": 35.0,
-          "new_price": 30.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -14.29
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2782,
@@ -484486,14 +484092,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3512899959217",
-      "price_history_30d": [
-        {
-          "old_price": 12.0,
-          "new_price": 10.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -16.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2783,
@@ -484525,14 +484125,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3512899959491",
-      "price_history_30d": [
-        {
-          "old_price": 20.0,
-          "new_price": 18.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -10.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2784,
@@ -484563,14 +484157,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3307216253983",
-      "price_history_30d": [
-        {
-          "old_price": 12.0,
-          "new_price": 10.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -16.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2785,
@@ -484638,14 +484226,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3512899967007",
-      "price_history_30d": [
-        {
-          "old_price": 22.0,
-          "new_price": 20.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -9.09
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2787,
@@ -484705,11 +484287,6 @@
           "old_price": 28.0,
           "new_price": 25.0,
           "changed_at": "2026-12-17 04:28:07"
-        },
-        {
-          "old_price": 35.0,
-          "new_price": 28.0,
-          "changed_at": "2026-11-18 05:43:24"
         }
       ],
       "price_trend_pct": -10.71
@@ -484849,14 +484426,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5026555369619",
-      "price_history_30d": [
-        {
-          "old_price": 40.0,
-          "new_price": 38.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -5.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2793,
@@ -484886,14 +484457,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "196388433797",
-      "price_history_30d": [
-        {
-          "old_price": 28.0,
-          "new_price": 25.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -10.71
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2794,
@@ -485143,14 +484708,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "8023171046679",
-      "price_history_30d": [
-        {
-          "old_price": 10.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2801,
@@ -485290,14 +484849,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5055060955116",
-      "price_history_30d": [
-        {
-          "old_price": 25.0,
-          "new_price": 20.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2805,
@@ -485330,14 +484883,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5035223124689",
-      "price_history_30d": [
-        {
-          "old_price": 12.0,
-          "new_price": 15.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": 25.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2806,
@@ -485371,14 +484918,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "9120080077387",
-      "price_history_30d": [
-        {
-          "old_price": 6.0,
-          "new_price": 5.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -16.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2807,
@@ -485448,14 +484989,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3391892037432",
-      "price_history_30d": [
-        {
-          "old_price": 48.0,
-          "new_price": 42.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -12.5
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2809,
@@ -485489,14 +485024,8 @@
       "last_availability_change": "2026-11-21",
       "image_url": null,
       "box_id": "196388561070",
-      "price_history_30d": [
-        {
-          "old_price": 32.0,
-          "new_price": 35.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": 9.38
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2810,
@@ -485683,14 +485212,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3391892031072",
-      "price_history_30d": [
-        {
-          "old_price": 28.0,
-          "new_price": 25.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -10.71
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2815,
@@ -485724,14 +485247,8 @@
       "last_availability_change": "2026-12-04",
       "image_url": null,
       "box_id": "5016488140355",
-      "price_history_30d": [
-        {
-          "old_price": 30.0,
-          "new_price": 28.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -6.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2816,
@@ -485796,14 +485313,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5030944125380",
-      "price_history_30d": [
-        {
-          "old_price": 38.0,
-          "new_price": 35.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -7.89
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2819,
@@ -485922,14 +485433,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "4064635510538",
-      "price_history_30d": [
-        {
-          "old_price": 22.0,
-          "new_price": 25.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": 13.64
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2822,
@@ -485963,14 +485468,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5056208825797",
-      "price_history_30d": [
-        {
-          "old_price": 40.0,
-          "new_price": 35.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -12.5
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2823,
@@ -486329,14 +485828,8 @@
       "last_availability_change": "2026-11-21",
       "image_url": null,
       "box_id": "9120080078643",
-      "price_history_30d": [
-        {
-          "old_price": 55.0,
-          "new_price": 50.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -9.09
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2833,
@@ -486346,8 +485839,8 @@
       "current_price": 22.0,
       "cash_price": 11.0,
       "exchange_price": 14.0,
-      "ecom_quantity": 4,
-      "collection_quantity": 4,
+      "ecom_quantity": 5,
+      "collection_quantity": 5,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -486356,7 +485849,6 @@
         "Reggio Emilia San Pietro",
         "Parma Repubblica",
         "Milano Viale Tunisia",
-        "La Romanina",
         "The Wow Side"
       ],
       "is_available": 1,
@@ -486402,14 +485894,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5056208811820",
-      "price_history_30d": [
-        {
-          "old_price": 12.0,
-          "new_price": 10.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -16.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2835,
@@ -486477,14 +485963,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3665962033106",
-      "price_history_30d": [
-        {
-          "old_price": 50.0,
-          "new_price": 45.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -10.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2837,
@@ -486693,11 +486173,6 @@
           "old_price": 38.0,
           "new_price": 40.0,
           "changed_at": "2026-12-17 04:28:07"
-        },
-        {
-          "old_price": 35.0,
-          "new_price": 38.0,
-          "changed_at": "2026-11-18 05:43:24"
         }
       ],
       "price_trend_pct": 5.26
@@ -486805,14 +486280,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "9120131600946",
-      "price_history_30d": [
-        {
-          "old_price": 8.0,
-          "new_price": 6.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -25.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2846,
@@ -486846,14 +486315,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5055277042500",
-      "price_history_30d": [
-        {
-          "old_price": 18.0,
-          "new_price": 15.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -16.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2847,
@@ -486887,14 +486350,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "4020628675745",
-      "price_history_30d": [
-        {
-          "old_price": 18.0,
-          "new_price": 20.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": 11.11
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2848,
@@ -486926,14 +486383,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "4020628578596",
-      "price_history_30d": [
-        {
-          "old_price": 40.0,
-          "new_price": 38.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -5.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2849,
@@ -487039,14 +486490,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5055277052462",
-      "price_history_30d": [
-        {
-          "old_price": 28.0,
-          "new_price": 25.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -10.71
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2852,
@@ -487120,14 +486565,8 @@
       "last_availability_change": "2026-11-21",
       "image_url": null,
       "box_id": "4012927114148",
-      "price_history_30d": [
-        {
-          "old_price": 80.0,
-          "new_price": 75.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -6.25
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 13790,
@@ -487379,14 +486818,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5055277053957",
-      "price_history_30d": [
-        {
-          "old_price": 30.0,
-          "new_price": 28.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -6.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2860,
@@ -487530,14 +486963,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5051891193741",
-      "price_history_30d": [
-        {
-          "old_price": 25.0,
-          "new_price": 20.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2864,
@@ -487604,14 +487031,8 @@
       "last_availability_change": "2026-11-21",
       "image_url": null,
       "box_id": "8056216170312",
-      "price_history_30d": [
-        {
-          "old_price": 30.0,
-          "new_price": 25.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -16.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2866,
@@ -487894,14 +487315,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3391892022346",
-      "price_history_30d": [
-        {
-          "old_price": 15.0,
-          "new_price": 12.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2874,
@@ -487946,8 +487361,8 @@
       "current_price": 15.0,
       "cash_price": 7.0,
       "exchange_price": 10.0,
-      "ecom_quantity": 10,
-      "collection_quantity": 10,
+      "ecom_quantity": 9,
+      "collection_quantity": 9,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "IT Ecommerce",
@@ -487964,14 +487379,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "9120080077547",
-      "price_history_30d": [
-        {
-          "old_price": 18.0,
-          "new_price": 15.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -16.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2876,
@@ -488005,14 +487414,8 @@
       "last_availability_change": "2026-12-04",
       "image_url": null,
       "box_id": "196388599004",
-      "price_history_30d": [
-        {
-          "old_price": 60.0,
-          "new_price": 55.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -8.33
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 13770,
@@ -488082,14 +487485,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3665962022735",
-      "price_history_30d": [
-        {
-          "old_price": 6.0,
-          "new_price": 5.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -16.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2878,
@@ -488164,14 +487561,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "4020628601690",
-      "price_history_30d": [
-        {
-          "old_price": 12.0,
-          "new_price": 10.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -16.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2880,
@@ -488349,14 +487740,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3701529518782",
-      "price_history_30d": [
-        {
-          "old_price": 20.0,
-          "new_price": 18.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -10.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2885,
@@ -488387,14 +487772,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "4064635510637",
-      "price_history_30d": [
-        {
-          "old_price": 50.0,
-          "new_price": 45.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -10.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2886,
@@ -488426,14 +487805,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5026555367035",
-      "price_history_30d": [
-        {
-          "old_price": 18.0,
-          "new_price": 15.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -16.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2887,
@@ -488465,14 +487838,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5056635610904",
-      "price_history_30d": [
-        {
-          "old_price": 20.0,
-          "new_price": 18.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -10.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2888,
@@ -488506,14 +487873,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5056635615633",
-      "price_history_30d": [
-        {
-          "old_price": 48.0,
-          "new_price": 42.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -12.5
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2889,
@@ -488579,14 +487940,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "9120080079886",
-      "price_history_30d": [
-        {
-          "old_price": 18.0,
-          "new_price": 20.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": 11.11
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2891,
@@ -488619,14 +487974,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3665962030792",
-      "price_history_30d": [
-        {
-          "old_price": 40.0,
-          "new_price": 35.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -12.5
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2892,
@@ -488869,14 +488218,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3665962020588",
-      "price_history_30d": [
-        {
-          "old_price": 28.0,
-          "new_price": 22.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -21.43
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2899,
@@ -488947,14 +488290,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "4012927114254",
-      "price_history_30d": [
-        {
-          "old_price": 60.0,
-          "new_price": 55.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -8.33
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2901,
@@ -489100,14 +488437,8 @@
       "last_availability_change": "2026-11-21",
       "image_url": null,
       "box_id": "5030931125393",
-      "price_history_30d": [
-        {
-          "old_price": 42.0,
-          "new_price": 38.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -9.52
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2905,
@@ -489217,14 +488548,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5035225124366",
-      "price_history_30d": [
-        {
-          "old_price": 12.0,
-          "new_price": 10.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -16.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2908,
@@ -489256,14 +488581,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3307216284772",
-      "price_history_30d": [
-        {
-          "old_price": 20.0,
-          "new_price": 18.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -10.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2909,
@@ -489406,14 +488725,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "5051891190702",
-      "price_history_30d": [
-        {
-          "old_price": 8.0,
-          "new_price": 6.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -25.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2913,
@@ -489481,14 +488794,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3701529501913",
-      "price_history_30d": [
-        {
-          "old_price": 95.0,
-          "new_price": 90.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -5.26
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2915,
@@ -489594,14 +488901,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3391892028935",
-      "price_history_30d": [
-        {
-          "old_price": 25.0,
-          "new_price": 22.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -12.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2918,
@@ -489669,14 +488970,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3665962025842",
-      "price_history_30d": [
-        {
-          "old_price": 20.0,
-          "new_price": 18.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -10.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2920,
@@ -489819,14 +489114,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "196388567645",
-      "price_history_30d": [
-        {
-          "old_price": 30.0,
-          "new_price": 25.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -16.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2924,
@@ -489972,14 +489261,8 @@
       "last_availability_change": "2026-11-29",
       "image_url": null,
       "box_id": "5056208822758",
-      "price_history_30d": [
-        {
-          "old_price": 10.0,
-          "new_price": 8.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2928,
@@ -490048,14 +489331,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "4020628586119",
-      "price_history_30d": [
-        {
-          "old_price": 22.0,
-          "new_price": 20.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -9.09
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2930,
@@ -490090,14 +489367,8 @@
       "last_availability_change": "2026-11-16",
       "image_url": null,
       "box_id": "4020628556679",
-      "price_history_30d": [
-        {
-          "old_price": 25.0,
-          "new_price": 30.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": 20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2931,
@@ -490131,14 +489402,8 @@
       "last_availability_change": "2026-11-21",
       "image_url": null,
       "box_id": "3665962012217",
-      "price_history_30d": [
-        {
-          "old_price": 5.0,
-          "new_price": 4.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2932,
@@ -490362,11 +489627,6 @@
           "old_price": 50.0,
           "new_price": 45.0,
           "changed_at": "2026-12-17 04:28:08"
-        },
-        {
-          "old_price": 60.0,
-          "new_price": 50.0,
-          "changed_at": "2026-11-18 05:43:24"
         }
       ],
       "price_trend_pct": -10.0
@@ -490402,14 +489662,8 @@
       "last_availability_change": "2026-11-21",
       "image_url": null,
       "box_id": "5056208817143",
-      "price_history_30d": [
-        {
-          "old_price": 15.0,
-          "new_price": 12.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2934,
@@ -490479,14 +489733,8 @@
       "last_availability_change": "2026-12-04",
       "image_url": null,
       "box_id": "3512899968141",
-      "price_history_30d": [
-        {
-          "old_price": 35.0,
-          "new_price": 32.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -8.57
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2936,
@@ -490591,14 +489839,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3665962004168",
-      "price_history_30d": [
-        {
-          "old_price": 5.0,
-          "new_price": 4.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -20.0
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2939,
@@ -490667,14 +489909,8 @@
       "last_availability_change": null,
       "image_url": null,
       "box_id": "3391892015577",
-      "price_history_30d": [
-        {
-          "old_price": 30.0,
-          "new_price": 28.0,
-          "changed_at": "2026-11-18 05:43:24"
-        }
-      ],
-      "price_trend_pct": -6.67
+      "price_history_30d": [],
+      "price_trend_pct": null
     },
     {
       "id": 2942,
