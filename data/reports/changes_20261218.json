@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-18T03:47:17.486579",
+    "date": "2026-12-18",
+    "duration_sec": 177.8,
+    "total_scraped": 13855
+  },
+  "summary": {
+    "new_games": 0,
+    "price_changes": 1,
+    "availability_changes": 1,
+    "unchanged": 13853,
+    "errors": 0
+  },
+  "new_games": [],
+  "price_changes": [
+    {
+      "game_id": 13809,
+      "title": "Hollow Knight: Silksong",
+      "console": "PS5",
+      "new_price": 45,
+      "old_price": 40.0,
+      "variation_pct": 12.5
+    }
+  ],
+  "availability_changes": [
+    {
+      "game_id": 2625,
+      "title": "Dark Pictures Anthology, The: House of Ashes",
+      "console": "Xbox CrossGen",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    }
+  ],
+  "errors": []
+}
