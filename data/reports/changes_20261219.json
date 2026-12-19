@@ -1,15 +1,15 @@
 {
   "metadata": {
-    "generated_at": "2026-12-19T11:40:33.468738",
+    "generated_at": "2026-12-19T16:30:53.404325",
     "date": "2026-12-19",
-    "duration_sec": 119.5,
-    "total_scraped": 27709
+    "duration_sec": 123.5,
+    "total_scraped": 41566
   },
   "summary": {
-    "new_games": 1,
+    "new_games": 3,
     "price_changes": 0,
-    "availability_changes": 28,
-    "unchanged": 27680,
+    "availability_changes": 85,
+    "unchanged": 41478,
     "errors": 0
   },
   "new_games": [
@@ -18,6 +18,18 @@
       "title": "Touhou Luna Nights",
       "console": "PS5",
       "price": 25
+    },
+    {
+      "game_id": 13860,
+      "title": "Uno Legacy Edition (Senza DLC)",
+      "console": "Switch",
+      "price": 12
+    },
+    {
+      "game_id": 13861,
+      "title": "Yum Yum Cookstar",
+      "console": "Switch",
+      "price": 18
     }
   ],
   "price_changes": [],
@@ -217,6 +229,405 @@
       "console": "Switch",
       "new_status": "Disponibile",
       "old_status": "Esaurito"
+    },
+    {
+      "game_id": 19,
+      "title": "Atari Driver 3",
+      "console": "Xbox",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 177,
+      "title": "Full Spectrum Warrior",
+      "console": "Xbox",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 1323,
+      "title": "Viva Pinata : Trouble In Paradise",
+      "console": "Xbox 360",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 1396,
+      "title": "Assassin Creed Double Pack",
+      "console": "Xbox 360",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 1410,
+      "title": "Batman: Arkham Origins (2 Dichi)",
+      "console": "Xbox 360",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 1546,
+      "title": "Forza Motorsport 3 (2 Disc) Limited Ed. w/USB & Keyring (No DLC)",
+      "console": "Xbox 360",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 1214,
+      "title": "Sonic & All Stars Racing: Transformed",
+      "console": "Xbox 360",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 1859,
+      "title": "Age Of Wonders: Planetfall (Senza DLC)",
+      "console": "Xbox One",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 2097,
+      "title": "Get Even",
+      "console": "Xbox One",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 2191,
+      "title": "Little Nightmares",
+      "console": "Xbox One",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 2421,
+      "title": "Slime Rancher",
+      "console": "Xbox One",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 2426,
+      "title": "Sniper Ghost Warrior Contracts",
+      "console": "Xbox One",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 2427,
+      "title": "Sniper Ghost Warrior Contracts 2",
+      "console": "Xbox One",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 2468,
+      "title": "Syberia 3",
+      "console": "Xbox One",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 2495,
+      "title": "Tomb Raider: Definitive Edition",
+      "console": "Xbox One",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 2752,
+      "title": "Subnautica: Below Zero",
+      "console": "Xbox CrossGen",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4281,
+      "title": "Guitar Hero 5 Solo Software",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 3589,
+      "title": "Phoenix Arcade Action: 30 games",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 4688,
+      "title": "Sitting Ducks",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 4714,
+      "title": "Speed Racer",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 3926,
+      "title": "Total Club Manager 2005",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 3307,
+      "title": "Gradius III and IV",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 3332,
+      "title": "Guitar Hero Metallica Solo Software",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4329,
+      "title": "Iron Sea",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 3695,
+      "title": "Samurai Aces",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4911,
+      "title": "Army Of Two: The Devil's Cartel",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 5019,
+      "title": "Create - La Tua Fantasia Sblocca Un Mondo",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 5987,
+      "title": "Pure Football",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 5995,
+      "title": "Resident Evil 5 Gold (Move Edition)",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 6132,
+      "title": "Ace Combat Joint Assault",
+      "console": "PSP",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 6233,
+      "title": "Echochrome",
+      "console": "PSP",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 6292,
+      "title": "Gangs of London",
+      "console": "PSP",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6310,
+      "title": "Grand Theft Auto: Chinatown Wars",
+      "console": "PSP",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6445,
+      "title": "Naruto Shippuden Ultimate Ninja Impact",
+      "console": "PSP",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 7049,
+      "title": "Fire Pro Wrestling World",
+      "console": "PS4",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 7125,
+      "title": "Hunting Simulator 2",
+      "console": "PS4",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 8149,
+      "title": "Port Royale 4",
+      "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6859,
+      "title": "Cooking Mama: Cookstar",
+      "console": "PS4",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 7374,
+      "title": "On the Road - Truck Simulator",
+      "console": "PS4",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 8955,
+      "title": "Overcooked! All You Can Eat",
+      "console": "PS5",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 13859,
+      "title": "Touhou Luna Nights",
+      "console": "PS5",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9506,
+      "title": "The Legend of Zelda - The Wind Waker Limited Edition",
+      "console": "GameCube",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 10512,
+      "title": "Sakura Wars: So Long, My Love",
+      "console": "Wii",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 11341,
+      "title": "Alieni In Soffitta",
+      "console": "DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 11598,
+      "title": "Jam With The Band",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11841,
+      "title": "Scooby Doo Le Origini Del Mistero",
+      "console": "DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 11862,
+      "title": "Sonic & Sega All Star Racing",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11957,
+      "title": "Ultimate Mortal Kombat",
+      "console": "DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13091,
+      "title": "Alfred Hitchcock: Vertigo",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 12439,
+      "title": "Barbie Dreamhouse Adventures",
+      "console": "Switch",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 12467,
+      "title": "Bratz: Mostra Il Tuo Stile- Edizione Completa",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 12518,
+      "title": "Dog Man: Mission Impawsible",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13456,
+      "title": "Rustler",
+      "console": "Switch",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 13570,
+      "title": "Wild at Heart, The",
+      "console": "Switch",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 12459,
+      "title": "Blue Reflection Second Light",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 12737,
+      "title": "Marvel Cosmic Invasion",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 12922,
+      "title": "Silence",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
     }
   ],
   "errors": []
