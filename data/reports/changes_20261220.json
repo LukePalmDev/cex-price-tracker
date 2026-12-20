@@ -1,18 +1,25 @@
 {
   "metadata": {
-    "generated_at": "2026-12-20T03:27:04.564562",
+    "generated_at": "2026-12-20T11:48:29.430016",
     "date": "2026-12-20",
-    "duration_sec": 118.6,
-    "total_scraped": 13859
+    "duration_sec": 119.6,
+    "total_scraped": 27719
   },
   "summary": {
-    "new_games": 0,
+    "new_games": 1,
     "price_changes": 0,
-    "availability_changes": 1,
-    "unchanged": 13858,
+    "availability_changes": 14,
+    "unchanged": 27704,
     "errors": 0
   },
-  "new_games": [],
+  "new_games": [
+    {
+      "game_id": 13864,
+      "title": "Hot Wheels: Unleashed Collection",
+      "console": "Switch",
+      "price": 30
+    }
+  ],
   "price_changes": [],
   "availability_changes": [
     {
@@ -21,6 +28,97 @@
       "console": "PS3",
       "new_status": "Esaurito",
       "old_status": "Disponibile"
+    },
+    {
+      "game_id": 1784,
+      "title": "Tiger Woods PGA Tour 09",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 3412,
+      "title": "Kessen II",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 5133,
+      "title": "Far Cry 2",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 5006,
+      "title": "Castlevania: Lords of Shadow 2",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 9813,
+      "title": "Hidden mysteries: Titanic",
+      "console": "Wii",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 9963,
+      "title": "Mystery Case Files: The Malgrave Incident",
+      "console": "Wii",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 10565,
+      "title": "Transformers: The Game",
+      "console": "Wii",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11892,
+      "title": "Street Football",
+      "console": "DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13848,
+      "title": "UNA VITA PER I CAVALLI 3D",
+      "console": "3DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 12595,
+      "title": "Gearshifters",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13274,
+      "title": "Grip: Combat Racing",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13508,
+      "title": "Survivalists, The",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13152,
+      "title": "Cadence of Hyrule - Crypt of the NecroDancer",
+      "console": "Switch",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
     }
   ],
   "errors": []
