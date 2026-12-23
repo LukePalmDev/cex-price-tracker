@@ -1,19 +1,244 @@
 {
   "metadata": {
-    "generated_at": "2026-12-23T04:37:51.459861",
+    "generated_at": "2026-12-23T13:20:14.958416",
     "date": "2026-12-23",
-    "duration_sec": 146.9,
-    "total_scraped": 13870
+    "duration_sec": 115.2,
+    "total_scraped": 27740
   },
   "summary": {
     "new_games": 0,
     "price_changes": 0,
-    "availability_changes": 0,
-    "unchanged": 13870,
+    "availability_changes": 32,
+    "unchanged": 27708,
     "errors": 0
   },
   "new_games": [],
   "price_changes": [],
-  "availability_changes": [],
+  "availability_changes": [
+    {
+      "game_id": 1354,
+      "title": "X-Men 3 Il Gioco Ufficiale",
+      "console": "Xbox 360",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 2110,
+      "title": "Halo 5 Guardians",
+      "console": "Xbox One",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 2865,
+      "title": "MotoGP 25 (Senza DLC)",
+      "console": "Xbox Series",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4612,
+      "title": "Rogue Ops",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4697,
+      "title": "Sniper 2, The",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 3975,
+      "title": "Area 51",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4337,
+      "title": "James Bond 007: Everything or Nothing",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4507,
+      "title": "Ninja assault",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4984,
+      "title": "Cabela's Camp Adventure (Move)",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 5180,
+      "title": "Gran Turismo 5 Edizione da Collezione",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 5882,
+      "title": "JASF: Jane's Advanced Strike Fighters",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 5912,
+      "title": "Madagascar 3: Ricercati In Europa",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 5914,
+      "title": "Madden NFL 13",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 5942,
+      "title": "Murdered: Soul Suspect",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6085,
+      "title": "Truck Racer",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 6375,
+      "title": "Loco Roco",
+      "console": "PSP",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 6551,
+      "title": "Sega Megadrive Collection",
+      "console": "PSP",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6689,
+      "title": "World Tour Soccer",
+      "console": "PSP",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 7588,
+      "title": "Surviving Mars",
+      "console": "PS4",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 7505,
+      "title": "Sekiro: Shadows Die Twice (Senza DLC)",
+      "console": "PS4",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 9095,
+      "title": "South Park: Snow Day",
+      "console": "PS5",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 9646,
+      "title": "Cate West: The Vanishing Files",
+      "console": "Wii",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9804,
+      "title": "Harry Potter E I Doni Della Morte 2",
+      "console": "Wii",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 11343,
+      "title": "Alla Ricerca Di Nemo: Fuga Nell Oceano",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11373,
+      "title": "Barbie e le 12 Principesse Danzanti",
+      "console": "DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 11657,
+      "title": "Luxor Pharaoh's Challenge",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11753,
+      "title": "Neopets Puzzle Adventure",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11128,
+      "title": "Picross",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11177,
+      "title": "Professor Layton: E Il Futuro Perduto",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 12736,
+      "title": "Marsupilami: Hoobadventure",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 12918,
+      "title": "Shin Megami Tensei V",
+      "console": "Switch",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 13861,
+      "title": "Yum Yum Cookstar",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    }
+  ],
   "errors": []
 }
