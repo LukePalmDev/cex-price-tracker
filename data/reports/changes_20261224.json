@@ -1,15 +1,15 @@
 {
   "metadata": {
-    "generated_at": "2026-12-24T18:17:44.487305",
+    "generated_at": "2026-12-24T22:40:13.963133",
     "date": "2026-12-24",
-    "duration_sec": 135.8,
-    "total_scraped": 41607
+    "duration_sec": 120.0,
+    "total_scraped": 55476
   },
   "summary": {
     "new_games": 0,
     "price_changes": 0,
-    "availability_changes": 937,
-    "unchanged": 40670,
+    "availability_changes": 942,
+    "unchanged": 54534,
     "errors": 0
   },
   "new_games": [],
@@ -6573,6 +6573,41 @@
       "console": "Switch",
       "new_status": "Esaurito",
       "old_status": "Disponibile"
+    },
+    {
+      "game_id": 5025,
+      "title": "Damnation",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 5220,
+      "title": "Inversion",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 5556,
+      "title": "Star Trek",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 10312,
+      "title": "Bee Movie",
+      "console": "Wii",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 9663,
+      "title": "Colin McRae Dirt 2",
+      "console": "Wii",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
     }
   ],
   "errors": []
