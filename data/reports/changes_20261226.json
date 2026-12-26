@@ -1,15 +1,15 @@
 {
   "metadata": {
-    "generated_at": "2026-12-26T17:18:57.346345",
+    "generated_at": "2026-12-26T21:37:23.485505",
     "date": "2026-12-26",
-    "duration_sec": 133.0,
-    "total_scraped": 41608
+    "duration_sec": 124.9,
+    "total_scraped": 55478
   },
   "summary": {
     "new_games": 1,
     "price_changes": 0,
-    "availability_changes": 44,
-    "unchanged": 41563,
+    "availability_changes": 57,
+    "unchanged": 55420,
     "errors": 0
   },
   "new_games": [
@@ -327,6 +327,97 @@
       "game_id": 13265,
       "title": "Gigantosaurus Il Gioco",
       "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 1444,
+      "title": "Cabela's Survival: Shadows Of Katmai + Fucile",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1954,
+      "title": "Crew 2, The (Senza DLC)",
+      "console": "Xbox One",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1998,
+      "title": "Dirt Rally 2.0 (Senza DLC)",
+      "console": "Xbox One",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 2268,
+      "title": "Naruto to Boruto: Shinobi Striker",
+      "console": "Xbox One",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 2565,
+      "title": "WRC 7",
+      "console": "Xbox One",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 2749,
+      "title": "Star Wars: Squadrons",
+      "console": "Xbox CrossGen",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 3480,
+      "title": "Mercenari Pagati per distruggere",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 5035,
+      "title": "Dark Void",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 5461,
+      "title": "Resonance of Fate",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 5558,
+      "title": "Star Wars Force Unleashed II",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6931,
+      "title": "Disney Classic Games Aladdin & The Lion King",
+      "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 7492,
+      "title": "Saints Row The Third Remastered",
+      "console": "PS4",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 11695,
+      "title": "Micro Machines V4",
+      "console": "DS",
       "new_status": "Esaurito",
       "old_status": "Disponibile"
     }
