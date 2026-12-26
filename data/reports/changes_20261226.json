@@ -1,18 +1,25 @@
 {
   "metadata": {
-    "generated_at": "2026-12-26T12:39:49.074129",
+    "generated_at": "2026-12-26T17:18:57.346345",
     "date": "2026-12-26",
-    "duration_sec": 137.2,
-    "total_scraped": 27738
+    "duration_sec": 133.0,
+    "total_scraped": 41608
   },
   "summary": {
-    "new_games": 0,
+    "new_games": 1,
     "price_changes": 0,
-    "availability_changes": 27,
-    "unchanged": 27711,
+    "availability_changes": 44,
+    "unchanged": 41563,
     "errors": 0
   },
-  "new_games": [],
+  "new_games": [
+    {
+      "game_id": 13875,
+      "title": "Nerf Legends",
+      "console": "PS5",
+      "price": 22
+    }
+  ],
   "price_changes": [],
   "availability_changes": [
     {
@@ -203,6 +210,125 @@
       "console": "Switch",
       "new_status": "Disponibile",
       "old_status": "Esaurito"
+    },
+    {
+      "game_id": 299,
+      "title": "Minority Report",
+      "console": "Xbox",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 541,
+      "title": "Total Immersion Racing",
+      "console": "Xbox",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1991,
+      "title": "Devil May Cry 5 (Senza DLC)",
+      "console": "Xbox One",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 2600,
+      "title": "Armored Core VI: Fires of Rubicon",
+      "console": "Xbox CrossGen",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 3493,
+      "title": "Mini Desktop Racing",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 3056,
+      "title": "Call Of Duty - Finest Hour",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 3130,
+      "title": "Dancing Stage Super Nova 2",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 3903,
+      "title": "Timesplitters",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 3941,
+      "title": "True Crime - Streets Of LA",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 4885,
+      "title": "007: GoldenEye",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 7400,
+      "title": "Persona 5 Royal (Senza DLC)",
+      "console": "PS4",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 8491,
+      "title": "Bye Sweet Carole",
+      "console": "PS5",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 8550,
+      "title": "Dakar Desert Rally",
+      "console": "PS5",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9675,
+      "title": "Cruciverba Per",
+      "console": "Wii",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 10350,
+      "title": "Cursed Mountain",
+      "console": "Wii",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 11986,
+      "title": "X-men il gioco ufficiale",
+      "console": "DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13265,
+      "title": "Gigantosaurus Il Gioco",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
     }
   ],
   "errors": []
