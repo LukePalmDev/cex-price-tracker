@@ -1,15 +1,15 @@
 {
   "metadata": {
-    "generated_at": "2026-12-27T17:48:21.312476",
+    "generated_at": "2026-12-27T22:02:14.628165",
     "date": "2026-12-27",
-    "duration_sec": 145.9,
-    "total_scraped": 41611
+    "duration_sec": 125.8,
+    "total_scraped": 55482
   },
   "summary": {
     "new_games": 1,
     "price_changes": 0,
-    "availability_changes": 497,
-    "unchanged": 41113,
+    "availability_changes": 504,
+    "unchanged": 54977,
     "errors": 0
   },
   "new_games": [
@@ -3498,6 +3498,55 @@
       "game_id": 13590,
       "title": "Ys VIII: Lacrimosa Of Dana",
       "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 38,
+      "title": "Bicycle Casino",
+      "console": "Xbox",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 949,
+      "title": "Kung Fu Panda",
+      "console": "Xbox 360",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 1959,
+      "title": "Crysis Remastered Trilogy",
+      "console": "Xbox One",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 3597,
+      "title": "Pool Master",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4754,
+      "title": "Suffering, The: Ties That Bind",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 4844,
+      "title": "Winx Club",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6020,
+      "title": "SingStar Dance (Game Only)",
+      "console": "PS3",
       "new_status": "Esaurito",
       "old_status": "Disponibile"
     }
