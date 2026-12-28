@@ -1,18 +1,31 @@
 {
   "metadata": {
-    "generated_at": "2026-12-28T04:31:50.281465",
+    "generated_at": "2026-12-28T15:52:35.910481",
     "date": "2026-12-28",
-    "duration_sec": 137.0,
-    "total_scraped": 13871
+    "duration_sec": 148.1,
+    "total_scraped": 27744
   },
   "summary": {
-    "new_games": 0,
+    "new_games": 2,
     "price_changes": 0,
-    "availability_changes": 2,
-    "unchanged": 13869,
+    "availability_changes": 71,
+    "unchanged": 27671,
     "errors": 0
   },
-  "new_games": [],
+  "new_games": [
+    {
+      "game_id": 13877,
+      "title": "Call of Duty: Modern Warfare 4 (Senza DLC)",
+      "console": "Xbox Series",
+      "price": 65
+    },
+    {
+      "game_id": 13878,
+      "title": "SpongeBob SquarePants: The Patrick Star Game",
+      "console": "PS4",
+      "price": 25
+    }
+  ],
   "price_changes": [],
   "availability_changes": [
     {
@@ -26,6 +39,489 @@
       "game_id": 13749,
       "title": "WRC Generations",
       "console": "PS4",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 195,
+      "title": "Grand Theft Auto San Andreas",
+      "console": "Xbox",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 253,
+      "title": "Legacy of Kain: Defiance",
+      "console": "Xbox",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 493,
+      "title": "Sudeki",
+      "console": "Xbox",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 1467,
+      "title": "Command & Conquer 3 Tiberium Wars",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1373,
+      "title": "AC/DC Live RockBand",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 702,
+      "title": "Crash Il Dominio Sui Mutanti",
+      "console": "Xbox 360",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 725,
+      "title": "Darkness 2",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1533,
+      "title": "Fallout 3 - Operation Anchorage/The Pitt",
+      "console": "Xbox 360",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 1036,
+      "title": "Mortal Kombat",
+      "console": "Xbox 360",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 1709,
+      "title": "Remember Me",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1154,
+      "title": "Resident Evil Revelations",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1743,
+      "title": "Skate",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1822,
+      "title": "Walking Dead, The",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1831,
+      "title": "Witcher 2: Assassins of Kings (2 Dichi)",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1909,
+      "title": "Bioshock: The Collection (2 Dichi)",
+      "console": "Xbox One",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 1991,
+      "title": "Devil May Cry 5 (Senza DLC)",
+      "console": "Xbox One",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 2102,
+      "title": "Giochi Olimpici Tokyo 2020",
+      "console": "Xbox One",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 2110,
+      "title": "Halo 5 Guardians",
+      "console": "Xbox One",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 2373,
+      "title": "Resident Evil Revelations HD",
+      "console": "Xbox One",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 2480,
+      "title": "Terminator: Resistance",
+      "console": "Xbox One",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 2693,
+      "title": "Like a Dragon: Ishin!",
+      "console": "Xbox CrossGen",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 4089,
+      "title": "Cold Winter",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 3977,
+      "title": "Armored Core 2",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 3017,
+      "title": "Beyond Good & Evil",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 3101,
+      "title": "Constantine",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4509,
+      "title": "No One Lives Forever",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 5716,
+      "title": "Arcana Heart 3: Love Max",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 5829,
+      "title": "F.E.A.R. 3",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 5884,
+      "title": "Just Dance 2017",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 5308,
+      "title": "Metro Last Light",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 5485,
+      "title": "Saints Row IV Game Of The Century Edition",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 5544,
+      "title": "Soulcalibur V",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 5738,
+      "title": "Back To The Future: The Game",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 5239,
+      "title": "Killer Is Dead",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 5504,
+      "title": "Short Peace Ranko Tsukigime's Longest Day",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6123,
+      "title": "Yakuza: Dead Souls",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6345,
+      "title": "Juiced 2 Hot Import Nights",
+      "console": "PSP",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 6639,
+      "title": "Tom Clancy's Endwar",
+      "console": "PSP",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 7914,
+      "title": "Eagle Flight (PSVR)",
+      "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 8057,
+      "title": "Madden NFL 25",
+      "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 13709,
+      "title": "Wolfenstein: Cyberpilot (PSVR)",
+      "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6812,
+      "title": "Broken Sword 5: La Maledizione del Serpente",
+      "console": "PS4",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 6873,
+      "title": "Crysis Remastered Trilogy",
+      "console": "PS4",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 7505,
+      "title": "Sekiro: Shadows Die Twice (Senza DLC)",
+      "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 8679,
+      "title": "Five Nights at Freddy's Into the Pit",
+      "console": "PS5",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 8924,
+      "title": "NBA 2K27",
+      "console": "PS5",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13853,
+      "title": "Spongebob Squarepants: The Cosmic Shake",
+      "console": "PS5",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9345,
+      "title": "Fifa Football 2004",
+      "console": "GameCube",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 9439,
+      "title": "Pokemon Colosseum",
+      "console": "GameCube",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 10335,
+      "title": "Cars Toon Mania",
+      "console": "Wii",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 10340,
+      "title": "Chronicles of Narnia: Prince Caspian",
+      "console": "Wii",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 10349,
+      "title": "Cuccioli Da Accudire",
+      "console": "Wii",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 10352,
+      "title": "Dance Dance Revolution Hottest Party 2",
+      "console": "Wii",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 10355,
+      "title": "Dave Mirra BMX Challenge",
+      "console": "Wii",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 10393,
+      "title": "Ghost Squad",
+      "console": "Wii",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 10439,
+      "title": "Lego Indiana Jones 2",
+      "console": "Wii",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 10561,
+      "title": "Tom Clancy's Splinter Cell Double Agent",
+      "console": "Wii",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 10652,
+      "title": "Kung Fu Panda: Scontro Finale Delle Leggende Leggendarie",
+      "console": "Wii U",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 11685,
+      "title": "Meteos",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11617,
+      "title": "Kirby Power Paintbrush",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11949,
+      "title": "Trauma Center: Under the Knife",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 12144,
+      "title": "Hyrule Warriors Legends",
+      "console": "3DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 12344,
+      "title": "Sonic Generations",
+      "console": "3DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 12438,
+      "title": "Bakugan: Campioni di Vestroia",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13876,
+      "title": "Legacy of Kain: Soul Reaver 1 & 2 Remastered",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13803,
+      "title": "My Fantastic Ranch",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13375,
+      "title": "Namco Museum Arcade Pac",
+      "console": "Switch",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 13504,
+      "title": "Super Monkey Ball Banana Mania",
+      "console": "Switch",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 12457,
+      "title": "Bioshock: The Collection",
+      "console": "Switch",
       "new_status": "Esaurito",
       "old_status": "Disponibile"
     }
