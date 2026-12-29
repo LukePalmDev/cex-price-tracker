@@ -1,15 +1,15 @@
 {
   "metadata": {
-    "generated_at": "2026-12-29T05:45:33.781122",
+    "generated_at": "2026-12-29T14:45:28.570370",
     "date": "2026-12-29",
-    "duration_sec": 116.3,
-    "total_scraped": 27746
+    "duration_sec": 191.8,
+    "total_scraped": 41619
   },
   "summary": {
     "new_games": 0,
     "price_changes": 1,
-    "availability_changes": 3,
-    "unchanged": 27742,
+    "availability_changes": 35,
+    "unchanged": 41583,
     "errors": 0
   },
   "new_games": [],
@@ -41,6 +41,230 @@
     {
       "game_id": 12680,
       "title": "Legend of Zelda: Breath of the Wild",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 125,
+      "title": "Die Hard Vendetta",
+      "console": "Xbox",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 905,
+      "title": "Hasbro Family Party 3",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1282,
+      "title": "Tom Clancy's Splinter Cell Double Agent",
+      "console": "Xbox 360",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 1299,
+      "title": "Tropico 5",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1512,
+      "title": "Driver San Francisco",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1242,
+      "title": "Street Fighter IV",
+      "console": "Xbox 360",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 2110,
+      "title": "Halo 5 Guardians",
+      "console": "Xbox One",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 2647,
+      "title": "Elex II",
+      "console": "Xbox CrossGen",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 2823,
+      "title": "Forza Horizon 6",
+      "console": "Xbox Series",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 2944,
+      "title": "WWE 2K23",
+      "console": "Xbox Series",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 3272,
+      "title": "Full Spectrum Warrior",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4256,
+      "title": "Gene Troopers",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 4612,
+      "title": "Rogue Ops",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 4046,
+      "title": "Buzz Junior - Jungle Party",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4105,
+      "title": "Curioso Come George",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 4205,
+      "title": "Evolution GT",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 3679,
+      "title": "Rogue Galaxy",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 4925,
+      "title": "Baja Edge Of Control",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 5308,
+      "title": "Metro Last Light",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6019,
+      "title": "Singstar Cantautori Italiani",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 6123,
+      "title": "Yakuza: Dead Souls",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 6314,
+      "title": "Guilty Gear Judgment",
+      "console": "PSP",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 8155,
+      "title": "Project Highrise",
+      "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6817,
+      "title": "Bus Simulator 21",
+      "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 8380,
+      "title": "WWI Isonzo: Italian Front",
+      "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 8924,
+      "title": "NBA 2K27",
+      "console": "PS5",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9521,
+      "title": "Ty La Tigre Della Tasmania",
+      "console": "GameCube",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 10856,
+      "title": "De Blob 2",
+      "console": "DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 11457,
+      "title": "Deep Labyrinth",
+      "console": "DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13288,
+      "title": "Hotel Transylvania 3",
+      "console": "Switch",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 12636,
+      "title": "Inspector Gadget: Mad Time Party",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 12869,
+      "title": "Prince of Persia: The Lost Crown",
       "console": "Switch",
       "new_status": "Esaurito",
       "old_status": "Disponibile"
