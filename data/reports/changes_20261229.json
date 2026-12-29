@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-29T01:40:49.416101",
+    "date": "2026-12-29",
+    "duration_sec": 140.5,
+    "total_scraped": 13873
+  },
+  "summary": {
+    "new_games": 0,
+    "price_changes": 0,
+    "availability_changes": 3,
+    "unchanged": 13870,
+    "errors": 0
+  },
+  "new_games": [],
+  "price_changes": [],
+  "availability_changes": [
+    {
+      "game_id": 1608,
+      "title": "Legend of Spyro, The: L'Alba del Drago",
+      "console": "Xbox 360",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 1628,
+      "title": "Marvel La Grande Alleanza 2",
+      "console": "Xbox 360",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 12680,
+      "title": "Legend of Zelda: Breath of the Wild",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    }
+  ],
+  "errors": []
+}
