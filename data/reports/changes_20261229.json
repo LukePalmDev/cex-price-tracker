@@ -1,18 +1,25 @@
 {
   "metadata": {
-    "generated_at": "2026-12-29T14:45:28.570370",
+    "generated_at": "2026-12-29T19:36:59.853533",
     "date": "2026-12-29",
-    "duration_sec": 191.8,
-    "total_scraped": 41619
+    "duration_sec": 108.7,
+    "total_scraped": 55493
   },
   "summary": {
-    "new_games": 0,
+    "new_games": 1,
     "price_changes": 1,
-    "availability_changes": 35,
-    "unchanged": 41583,
+    "availability_changes": 69,
+    "unchanged": 55422,
     "errors": 0
   },
-  "new_games": [],
+  "new_games": [
+    {
+      "game_id": 13879,
+      "title": "Back to the Future: The Game",
+      "console": "PS4",
+      "price": 95
+    }
+  ],
   "price_changes": [
     {
       "game_id": 6316,
@@ -265,6 +272,244 @@
     {
       "game_id": 12869,
       "title": "Prince of Persia: The Lost Crown",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 114,
+      "title": "Dead or Aive Ultimate",
+      "console": "Xbox",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 1723,
+      "title": "Rock Revolution",
+      "console": "Xbox 360",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 1868,
+      "title": "Arslan: The Warriors Of Legend",
+      "console": "Xbox One",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 2439,
+      "title": "Spongebob Squarepants: Battle for Bikini Bottom Rehydrated",
+      "console": "Xbox One",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4104,
+      "title": "Crusty Demons",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 4778,
+      "title": "Tiger Woods PGA Tour 2001",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 3975,
+      "title": "Area 51",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 3941,
+      "title": "True Crime - Streets Of LA",
+      "console": "PS2",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6101,
+      "title": "Warriors 3 Orochi",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6091,
+      "title": "Ultra Street Fighter IV",
+      "console": "PS3",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6340,
+      "title": "Invizimals: Le Tribu' Scomparse Con Telecamera",
+      "console": "PSP",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 6389,
+      "title": "Marvel La Grande Alleanza 2",
+      "console": "PSP",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 7976,
+      "title": "Grand Kingdom",
+      "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 7284,
+      "title": "Monster Truck Championship",
+      "console": "PS4",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 8196,
+      "title": "RPGMaker MV",
+      "console": "PS4",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 13716,
+      "title": "WRC 10",
+      "console": "PS4",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 8584,
+      "title": "Dirt 5",
+      "console": "PS5",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 8731,
+      "title": "Grid Legends",
+      "console": "PS5",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 8993,
+      "title": "Prodeus",
+      "console": "PS5",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 9394,
+      "title": "Magical Mirror Starring Mickey Mouse",
+      "console": "GameCube",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 10396,
+      "title": "Giulia Passione Avventure Nella Prateria",
+      "console": "Wii",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 10519,
+      "title": "Sea Monsters: A Prehistoric Adventure",
+      "console": "Wii",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 10480,
+      "title": "Nights Journey Of Dreams",
+      "console": "Wii",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 10668,
+      "title": "Mario & Sonic Ai Giochi Olimpici Invernali Di Sochi 2014",
+      "console": "Wii U",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 11000,
+      "title": "Kung Fu Panda 2",
+      "console": "DS",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 11313,
+      "title": "Womens Murder Club: Games Of Passion",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11404,
+      "title": "Broken Sword: Shadow Of Templars",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11508,
+      "title": "Final Fantasy XII: Revenant Wings",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 11174,
+      "title": "Professor Layton & The Curious Village",
+      "console": "DS",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 12441,
+      "title": "Bass Pro Shops The Strike: Championship Edition",
+      "console": "Switch",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 13175,
+      "title": "Cris Tales",
+      "console": "Switch",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 12932,
+      "title": "SNK Heroines Tag Team Frenzy",
+      "console": "Switch",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 13044,
+      "title": "Warriors Orochi 4",
+      "console": "Switch",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
+    },
+    {
+      "game_id": 12965,
+      "title": "Street Fighter 30th Anniversary Collection",
       "console": "Switch",
       "new_status": "Esaurito",
       "old_status": "Disponibile"
