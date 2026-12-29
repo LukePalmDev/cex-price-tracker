@@ -1,15 +1,15 @@
 {
   "metadata": {
-    "generated_at": "2026-12-29T19:36:59.853533",
+    "generated_at": "2026-12-29T23:20:25.750041",
     "date": "2026-12-29",
-    "duration_sec": 108.7,
-    "total_scraped": 55493
+    "duration_sec": 122.3,
+    "total_scraped": 69367
   },
   "summary": {
     "new_games": 1,
     "price_changes": 1,
-    "availability_changes": 69,
-    "unchanged": 55422,
+    "availability_changes": 70,
+    "unchanged": 69295,
     "errors": 0
   },
   "new_games": [
@@ -513,6 +513,13 @@
       "console": "Switch",
       "new_status": "Esaurito",
       "old_status": "Disponibile"
+    },
+    {
+      "game_id": 13160,
+      "title": "Caveman Warriors (Senza DLC)",
+      "console": "Switch",
+      "new_status": "Disponibile",
+      "old_status": "Esaurito"
     }
   ],
   "errors": []
