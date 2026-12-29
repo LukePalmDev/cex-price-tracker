@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "exported_at": "2026-12-29T01:40:49.615015",
+    "exported_at": "2026-12-29T05:45:33.904560",
     "total_games": 13878,
-    "version": "20261229_014049",
+    "version": "20261229_054533",
     "statistics": {
       "total_games": 13878,
       "available_games": 8164,
@@ -29,9 +29,9 @@
       "last_update": "2026-12-29",
       "daily_summary": {
         "new_games": 0,
-        "price_changes": 0,
+        "price_changes": 1,
         "availability_changes": 3,
-        "unchanged": 13870,
+        "unchanged": 27742,
         "errors": 0
       }
     }
@@ -62,9 +62,9 @@
     "last_update": "2026-12-29",
     "daily_summary": {
       "new_games": 0,
-      "price_changes": 0,
+      "price_changes": 1,
       "availability_changes": 3,
-      "unchanged": 13870,
+      "unchanged": 27742,
       "errors": 0
     }
   },
@@ -162852,6 +162852,7 @@
       "collection_quantity": 1,
       "out_of_stock_stores": [
         "RMA CENTRE",
+        "Bologna Amendola",
         "IT Ecommerce",
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
@@ -285437,9 +285438,9 @@
       "title": "Gunpey",
       "console": "PSP",
       "category": "PlayStation",
-      "current_price": 2.0,
-      "cash_price": 0.3,
-      "exchange_price": 0.6,
+      "current_price": 3.0,
+      "cash_price": 0.4,
+      "exchange_price": 0.9,
       "ecom_quantity": 1,
       "collection_quantity": 1,
       "out_of_stock_stores": [
@@ -285460,12 +285461,18 @@
       "url": "https://it.webuy.com/product-detail/?id=3296580803187",
       "first_seen": "2026-11-04",
       "last_updated": "2026-12-29",
-      "last_price_change": null,
+      "last_price_change": "2026-12-29",
       "last_availability_change": "2026-12-27",
       "image_url": null,
       "box_id": "3296580803187",
-      "price_history_30d": [],
-      "price_trend_pct": null
+      "price_history_30d": [
+        {
+          "old_price": 2.0,
+          "new_price": 3.0,
+          "changed_at": "2026-12-29 05:45:04"
+        }
+      ],
+      "price_trend_pct": 50.0
     },
     {
       "id": 6317,
@@ -406754,6 +406761,7 @@
         "Parma Repubblica",
         "Milano Viale Tunisia",
         "Gran Roma",
+        "The Wow Side",
         "Le Corti Venete"
       ],
       "is_available": 1,
@@ -407328,8 +407336,8 @@
       "current_price": 4.0,
       "cash_price": 0.6,
       "exchange_price": 1.3,
-      "ecom_quantity": 31,
-      "collection_quantity": 31,
+      "ecom_quantity": 30,
+      "collection_quantity": 30,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -427069,7 +427077,8 @@
         "Gran Roma",
         "La Romanina",
         "The Wow Side",
-        "Le Corti Venete"
+        "Le Corti Venete",
+        "Merlata Bloom"
       ],
       "is_available": 0,
       "condition": null,
@@ -430315,6 +430324,7 @@
         "IT Ecommerce",
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
+        "La Romanina",
         "The Wow Side",
         "Le Corti Venete",
         "Merlata Bloom"
@@ -443953,8 +443963,8 @@
       "current_price": 10.0,
       "cash_price": 3.0,
       "exchange_price": 5.0,
-      "ecom_quantity": 4,
-      "collection_quantity": 4,
+      "ecom_quantity": 3,
+      "collection_quantity": 3,
       "out_of_stock_stores": [
         "RMA CENTRE",
         "Bologna Amendola",
@@ -454885,6 +454895,7 @@
         "Parma Repubblica",
         "Milano Viale Tunisia",
         "Gran Roma",
+        "The Wow Side",
         "Le Corti Venete",
         "Merlata Bloom"
       ],
@@ -461629,6 +461640,7 @@
       "collection_quantity": 0,
       "out_of_stock_stores": [
         "RMA CENTRE",
+        "Bologna Amendola",
         "IT Ecommerce",
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
@@ -476266,6 +476278,7 @@
         "Parma Repubblica",
         "Milano Viale Tunisia",
         "Gran Roma",
+        "La Romanina",
         "The Wow Side",
         "Le Corti Venete"
       ],
@@ -478705,6 +478718,7 @@
       "collection_quantity": 0,
       "out_of_stock_stores": [
         "RMA CENTRE",
+        "Bologna Amendola",
         "IT Ecommerce",
         "Bologna San Felice",
         "Reggio Emilia San Pietro",
@@ -479191,6 +479205,7 @@
         "Parma Repubblica",
         "Milano Viale Tunisia",
         "Gran Roma",
+        "The Wow Side",
         "Merlata Bloom"
       ],
       "is_available": 1,
@@ -481800,6 +481815,7 @@
         "Milano Viale Tunisia",
         "Gran Roma",
         "La Romanina",
+        "The Wow Side",
         "Le Corti Venete",
         "Merlata Bloom"
       ],
