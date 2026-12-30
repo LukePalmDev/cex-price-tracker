@@ -1,15 +1,15 @@
 {
   "metadata": {
-    "generated_at": "2026-12-30T19:01:50.714803",
+    "generated_at": "2026-12-30T23:31:14.180353",
     "date": "2026-12-30",
-    "duration_sec": 120.3,
-    "total_scraped": 41625
+    "duration_sec": 122.6,
+    "total_scraped": 55501
   },
   "summary": {
     "new_games": 2,
     "price_changes": 0,
-    "availability_changes": 109,
-    "unchanged": 41514,
+    "availability_changes": 112,
+    "unchanged": 55387,
     "errors": 0
   },
   "new_games": [
@@ -787,6 +787,27 @@
     {
       "game_id": 12825,
       "title": "One Piece: Odyssey",
+      "console": "Switch",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 3593,
+      "title": "Pirati Dei Caraibi 3-Ai Confini Del Mondo",
+      "console": "PS2",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 5393,
+      "title": "One Piece: Pirate Warriors",
+      "console": "PS3",
+      "new_status": "Esaurito",
+      "old_status": "Disponibile"
+    },
+    {
+      "game_id": 12684,
+      "title": "Legend of Zelda: Tears of the Kingdom",
       "console": "Switch",
       "new_status": "Esaurito",
       "old_status": "Disponibile"
